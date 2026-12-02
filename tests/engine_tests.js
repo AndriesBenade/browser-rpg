@@ -41,7 +41,8 @@ const filesToVerify = [
   'content/campaigns/tutorial/world/dialogues.json',
   'content/campaigns/northern_realms/campaign.json',
   'content/campaigns/ashen_ledger/campaign.json',
-  'content/campaigns/vermin/campaign.json'
+  'content/campaigns/vermin/campaign.json',
+  'content/campaigns/beyond_shore/campaign.json'
 ];
 
 filesToVerify.forEach(relPath => {
@@ -1146,7 +1147,7 @@ runTest("Regional Scaling: Dangerous zones trigger peril warning when hero level
 // -----------------------------------------------------------------------------
 // 20. Dual Content Synchronization Verification
 // -----------------------------------------------------------------------------
-runTest("Dual Content Sync: index.html embedded fallback contains all 4 shipped campaigns and Tutorial data", () => {
+runTest("Dual Content Sync: index.html embedded fallback contains all 5 shipped campaigns and Tutorial data", () => {
   const html = fs.readFileSync(path.join(__dirname, '../index.html'), 'utf8');
   const embedded = require('../scripts/sync-embedded-content.js').readEmbedded(html);
   const ids = (file, key) => new Set(((embedded[file] || {})[key] || []).map(e => e.id));
@@ -1155,6 +1156,7 @@ runTest("Dual Content Sync: index.html embedded fallback contains all 4 shipped 
   assert.ok(embedded['content/campaigns/northern_realms/campaign.json'], "Fallback missing Northern Realms manifest");
   assert.ok(embedded['content/campaigns/ashen_ledger/campaign.json'], "Fallback missing Ashen Ledger manifest");
   assert.ok(embedded['content/campaigns/vermin/campaign.json'], "Fallback missing Vermin Black manifest");
+  assert.ok(embedded['content/campaigns/beyond_shore/campaign.json'], "Fallback missing Too Far Past the Shore manifest");
 
   const locs = ids('content/campaigns/tutorial/world/locations.json', 'locations');
   const creatures = ids('content/campaigns/tutorial/world/creatures.json', 'creatures');

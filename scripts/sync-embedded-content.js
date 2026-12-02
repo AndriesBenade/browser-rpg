@@ -22,7 +22,8 @@ const MANIFESTS = [
   'content/campaigns/tutorial/campaign.json',
   'content/campaigns/northern_realms/campaign.json',
   'content/campaigns/ashen_ledger/campaign.json',
-  'content/campaigns/vermin/campaign.json'
+  'content/campaigns/vermin/campaign.json',
+  'content/campaigns/beyond_shore/campaign.json'
 ];
 const MARK = '// @embedded-content';
 const readJson = (rel) => JSON.parse(fs.readFileSync(path.join(ROOT, rel), 'utf8'));
@@ -64,11 +65,15 @@ function buildFiles() {
           .replace(/>\s+</g, '><')
           .replace(/\s{2,}/g, ' ')
           .replace(/\s+\/>/g, '/>')
+          .replace(/(\d)\.0+(?=[\s,"'])/g, '$1')
           .trim();
-        rawBuf = Buffer.from(minSvg, 'utf8');
+        // Store raw minified SVG XML so deflate compresses it ~3.5x better than double-base64;
+        // index.html's resolveCampaignMapImageHref encodes `{ svg }` to a data URI on demand.
+        files[mapSrc] = { svg: minSvg };
+      } else {
+        const b64 = rawBuf.toString('base64');
+        files[mapSrc] = { dataUri: `data:${mime};base64,${b64}` };
       }
-      const b64 = rawBuf.toString('base64');
-      files[mapSrc] = { dataUri: `data:${mime};base64,${b64}` };
     }
   }
   return files;

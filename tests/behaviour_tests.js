@@ -2863,8 +2863,8 @@ const plain = (v) => JSON.parse(JSON.stringify(v));
     );
     assert.strictEqual(optedOut.warnings.some(w => w.includes('loc_fin')), false, 'allowOneWay: true suppresses one-way warning');
 
-    // 6. All 4 shipped campaigns pass full reachability validation cleanly (including Vermin Black's flag-gated rooms!)
-    for (const cid of ['campaign_tutorial', 'campaign_northern_realms', 'campaign_ashen_ledger', 'campaign_vermin']) {
+    // 6. All 5 shipped campaigns pass full reachability validation cleanly (including Vermin Black's flag-gated rooms & Beyond Shore's item-gated rooms!)
+    for (const cid of ['campaign_tutorial', 'campaign_northern_realms', 'campaign_ashen_ledger', 'campaign_vermin', 'campaign_beyond_shore']) {
       const report = await engine.runComprehensiveCampaignValidation(cid, { showModal: false });
       assert.strictEqual(report.valid, true, `${cid} must pass reachability validation: ${report.errors.join('; ')}`);
       assert.ok(report.info.some(msg => /Validated location reachability/i.test(msg)), `${cid} logs reachability summary`);
@@ -3613,9 +3613,9 @@ const plain = (v) => JSON.parse(JSON.stringify(v));
     engQ.combatSession = null;
   });
 
-  await test('All 4 Campaigns UI Wiring: multi-enemy encounters, auto-surfaced puzzles, normalized location actions & Arc III soft-lock recovery', async () => {
-    // 1. Every non-random authored encounter & puzzle across all 4 campaigns surfaces cleanly in the Action Deck without duplicates or undefined titles
-    for (const campId of ['campaign_tutorial', 'campaign_northern_realms', 'campaign_ashen_ledger', 'campaign_vermin_black']) {
+  await test('All 5 Campaigns UI Wiring: multi-enemy encounters, auto-surfaced puzzles, normalized location actions & Arc III soft-lock recovery', async () => {
+    // 1. Every non-random authored encounter & puzzle across all 5 campaigns surfaces cleanly in the Action Deck without duplicates or undefined titles
+    for (const campId of ['campaign_tutorial', 'campaign_northern_realms', 'campaign_ashen_ledger', 'campaign_vermin_black', 'campaign_beyond_shore']) {
       const env = createSandbox();
       const engine = await bootEngine(env);
       await startCampaign(env, engine, campId);
@@ -3690,6 +3690,101 @@ const plain = (v) => JSON.parse(JSON.stringify(v));
     engAl.openDialogue('dlg_al_master_orla');
     const orlaHtml = String(envAl.el('dialogue-choices-list').innerHTML);
     assert.ok(orlaHtml.includes('reclaim_fulgurite') && orlaHtml.includes('reclaim_muted_bronze'), 'Master Orla offers catalyst recovery if player earned and accidentally spent Arc III materials');
+  });
+
+  await test('Travel Gating: carried items, equipped protective gear, hard bypass with penalties & reachability validator', async () => {
+    const env = createSandbox();
+    const engine = await bootEngine(env);
+    await startCampaign(env, engine, 'campaign_tutorial');
+
+    // Inject two test destinations off loc_tut_courtyard: one strict carried-key gate, one equipped-gear gate with hazardous bypass
+    engine.world.items.push(
+      { id: 'item_test_passkey', name: 'Test Brass Passkey', category: 'quest', description: 'Opens the test archive.' },
+      { id: 'item_test_respirator', name: 'Test Bismuth Respirator', category: 'armor', slot: 'head', stats: { armorClass: 1 }, description: 'Filters toxic haze.' }
+    );
+    engine.world.locations.push(
+      { id: 'loc_test_archive', name: 'Locked Archive', region: 'Test', narrative: { overview: 'Inside the archive.' }, connections: [{ targetLocationId: 'loc_tut_courtyard', distanceKm: 1, dangerRating: 1 }] },
+      { id: 'loc_test_crater', name: 'Toxic Crater', region: 'Test', narrative: { overview: 'Inside the crater.' }, connections: [{ targetLocationId: 'loc_tut_courtyard', distanceKm: 2, dangerRating: 1 }] }
+    );
+    engine.buildContentMaps();
+    const startLoc = engine.getLocation('loc_tut_courtyard');
+    const connKey = { targetLocationId: 'loc_test_archive', distanceKm: 1, dangerRating: 1, requiresItem: 'item_test_passkey', showWhenLocked: true };
+    const connGear = {
+      targetLocationId: 'loc_test_crater', distanceKm: 1, dangerRating: 1,
+      requiresItem: 'item_test_respirator', requiresEquipped: true, showWhenLocked: true,
+      bypassCheck: { skill: 'survival', attribute: 'endurance', dc: 16, hpPenalty: 6, staminaPenalty: 4, moralePenalty: 2, failHpPenalty: 9, failStaminaPenalty: 5 }
+    };
+    startLoc.connections.push(connKey, connGear);
+    engine.state.worldState.currentLocationId = 'loc_tut_courtyard';
+
+    // 1. Strict carried gate shows locked card & blocks travel until acquired
+    let acts = engine.getContextualActionGroups().flatMap(g => g.actions);
+    const lockedCard = acts.find(a => a.id === 'act_travel_loc_test_archive');
+    assert.ok(lockedCard && lockedCard.disabled && lockedCard.title.includes('Locked Archive'), 'Strict item-gated route shows visible disabled card');
+    const blockedRes = engine.executeTravel(engine.getLocation('loc_test_archive'), connKey);
+    assert.strictEqual(blockedRes.blocked, true, 'Cannot travel through strict item gate without item');
+    assert.strictEqual(engine.state.worldState.currentLocationId, 'loc_tut_courtyard');
+    engine.addItem('item_test_passkey', 1);
+    assert.strictEqual(engine.isConnectionOpen(connKey), true, 'Carrying required item opens route');
+
+    // 2. Equipped gear gate stays closed while item is only in pack, offers hazardous bypass with real penalties
+    engine.addItem('item_test_respirator', 1);
+    assert.strictEqual(engine.isConnectionOpen(connGear), false, 'requiresEquipped stays closed when item is unequipped');
+    const bypassCard = engine.getContextualActionGroups().flatMap(g => g.actions).find(a => a.id === 'act_travel_loc_test_crater');
+    assert.ok(bypassCard && !bypassCard.disabled && bypassCard.badge === 'Hazardous', 'Equipped gate with bypassCheck offers Hazardous Force Passage card');
+
+    // Failed bypass inflicts recoil penalties and keeps hero at origin
+    engine.state.player.vitals.health = engine.state.player.vitals.maxHealth = 40;
+    engine.state.player.vitals.stamina = engine.state.player.vitals.maxStamina = 20;
+    fixedRoll(engine, 2);
+    const failRes = engine.executeTravel(engine.getLocation('loc_test_crater'), connGear, { useBypass: true });
+    assert.strictEqual(failRes.success, false, 'Low roll fails hazardous bypass');
+    assert.strictEqual(engine.state.worldState.currentLocationId, 'loc_tut_courtyard', 'Failed bypass keeps hero at origin');
+    assert.strictEqual(engine.state.player.vitals.health, 31, 'Failed bypass inflicts failHpPenalty (-9 HP)');
+
+    // Successful bypass crosses destination but STILL inflicts real no-gear hazard penalties
+    fixedRoll(engine, 20);
+    const hpBeforeOk = engine.state.player.vitals.health;
+    const stmBeforeOk = engine.state.player.vitals.stamina;
+    const okRes = engine.executeTravel(engine.getLocation('loc_test_crater'), connGear, { useBypass: true });
+    assert.strictEqual(engine.state.worldState.currentLocationId, 'loc_test_crater', 'Successful bypass reaches destination');
+    assert.strictEqual(engine.state.player.vitals.health, hpBeforeOk - 6, 'Successful bypass still inflicts hpPenalty (-6 HP)');
+    assert.ok(engine.state.player.vitals.stamina < stmBeforeOk - 3, 'Successful bypass inflicts staminaPenalty + travel cost');
+
+    // Equipping the respirator opens the route cleanly with ZERO hazard HP penalty
+    engine.state.worldState.currentLocationId = 'loc_tut_courtyard';
+    engine.equipItem('item_test_respirator');
+    assert.strictEqual(engine.isConnectionOpen(connGear), true, 'Equipping required protective gear opens route cleanly');
+    const hpClean = engine.state.player.vitals.health;
+    engine.state.player.vitals.stamina = engine.state.player.vitals.maxStamina;
+    engine.executeTravel(engine.getLocation('loc_test_crater'), connGear);
+    assert.strictEqual(engine.state.worldState.currentLocationId, 'loc_test_crater');
+    assert.strictEqual(engine.state.player.vitals.health, hpClean, 'Crossing with equipped gear takes zero hazard HP damage');
+
+    // 3. Validator catches unobtainable requiresItem deadlock and passes when obtainable upstream
+    const badReport = env.Engine.validateCampaign(
+      { id: 'c_bad_item', name: 'Bad Item Gate', version: '1.0.0', startingLocationId: 'l1' },
+      {
+        locations: [
+          { id: 'l1', name: 'Start', coordinates: { x: 0, y: 0 }, narrative: { overview: 'Start.' }, connections: [{ targetLocationId: 'l2', requiresItem: 'item_never_given', travelHours: 1 }] },
+          { id: 'l2', name: 'Vault', coordinates: { x: 10, y: 0 }, narrative: { overview: 'Vault.' }, connections: [{ targetLocationId: 'l1', travelHours: 1 }], hiddenSpots: [{ id: 's1', outcome: { giveItem: 'item_never_given' } }] }
+        ],
+        items: [{ id: 'item_never_given', name: 'Unreachable Key' }]
+      }
+    );
+    assert.ok(badReport.errors.some(e => e.includes('unobtainable requiresItem: item_never_given')), 'Validator catches chicken-and-egg requiresItem soft-lock');
+
+    const goodReport = env.Engine.validateCampaign(
+      { id: 'c_good_item', name: 'Good Item Gate', version: '1.0.0', startingLocationId: 'l1' },
+      {
+        locations: [
+          { id: 'l1', name: 'Start', coordinates: { x: 0, y: 0 }, narrative: { overview: 'Start.' }, hiddenSpots: [{ id: 's1', outcome: { giveItem: 'item_real_key' } }], connections: [{ targetLocationId: 'l2', requiresItem: 'item_real_key', travelHours: 1 }] },
+          { id: 'l2', name: 'Vault', coordinates: { x: 10, y: 0 }, narrative: { overview: 'Vault.' }, connections: [{ targetLocationId: 'l1', travelHours: 1 }] }
+        ],
+        items: [{ id: 'item_real_key', name: 'Real Key' }]
+      }
+    );
+    assert.strictEqual(goodReport.errors.length, 0, 'Validator passes when required item is obtainable upstream: ' + goodReport.errors.join('; '));
   });
 
   // ---------------------------------------------------------------------------

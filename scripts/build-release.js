@@ -133,10 +133,13 @@ function minifyHtmlTemplatesInJs(code) {
     const hasHtml = /<(?:div|span|button|option|select|table|tr|td|th|h[1-6]|p|ul|li|strong|em|small|label|input|textarea|section|article|header|footer|nav|details|summary|svg|g|path|circle|rect|text|line|br|hr|a)\b/i.test(joinedStatic);
     const hasPre = /<pre\b|<textarea\b|white-space\s*:\s*pre/i.test(joinedStatic);
     const doCollapse = hasHtml && !hasPre && joinedStatic.includes('\n');
+    const doStyleOnly = hasHtml && !hasPre && !doCollapse && joinedStatic.includes('style="');
 
     return parts.map((p, idx) => {
       if (p.t === 'e') return '${' + p.v + '}';
-      return doCollapse ? collapseHtmlChunk(p.v, idx === 0, idx === parts.length - 1) : p.v;
+      if (doCollapse) return collapseHtmlChunk(p.v, idx === 0, idx === parts.length - 1);
+      if (doStyleOnly) return minifyInlineStyles(p.v);
+      return p.v;
     }).join('');
   };
 
@@ -321,7 +324,8 @@ function main() {
       'tests/phase2_systems_tests.js',
       'tests/global_magic_morality_tests.js',
       'tests/ashen_ledger_tests.js',
-      'tests/vermin_black_tests.js'
+      'tests/vermin_black_tests.js',
+      'tests/beyond_shore_tests.js'
     ];
     for (const suite of suites) {
       const r = spawnSync(process.execPath, [path.join(ROOT, suite)], { cwd: ROOT, env: Object.assign({}, process.env, { ENGINE_HTML: 'dist/index.html' }), encoding: 'utf8' });

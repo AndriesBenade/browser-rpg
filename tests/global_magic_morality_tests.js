@@ -176,8 +176,8 @@ async function bootCampaign(id) {
   });
 
   // 4. Cross-Campaign Compatibility (All 4 Shipped Campaigns + Dev Legacy Fixture)
-  await test('Global Magic 4: shared spell acquisition works across Tutorial, Northern Realms, Ashen Ledger & Vermin Black', async () => {
-    for (const cid of ['campaign_tutorial', 'campaign_northern_realms', 'campaign_ashen_ledger', 'campaign_vermin', 'campaign_dev_legacy']) {
+  await test('Global Magic 4: shared spell acquisition works across all 5 shipped campaigns + Dev fixture', async () => {
+    for (const cid of ['campaign_tutorial', 'campaign_northern_realms', 'campaign_ashen_ledger', 'campaign_vermin', 'campaign_beyond_shore', 'campaign_dev_legacy']) {
       const { engine } = await bootCampaign(cid);
       engine.state.player.skills.mythology_lore = 2;
       const sum = engine.getArcaneKnowledgeSummary();

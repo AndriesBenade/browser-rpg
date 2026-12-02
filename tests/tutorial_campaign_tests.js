@@ -50,10 +50,10 @@ async function bootTutorial(opts = {}) {
     const shippedIds = [...engine.campaigns.values()].filter(c => !c.isTestFixture && c.id !== 'campaign_dev_legacy').map(c => c.id);
     assert.deepStrictEqual(
       shippedIds.sort(),
-      ['campaign_ashen_ledger', 'campaign_northern_realms', 'campaign_tutorial', 'campaign_vermin'],
-      'Exactly the 4 target campaigns must be registered'
+      ['campaign_ashen_ledger', 'campaign_beyond_shore', 'campaign_northern_realms', 'campaign_tutorial', 'campaign_vermin'],
+      'Exactly the 5 target campaigns must be registered'
     );
-    assert.strictEqual(env.Engine.BUILT_IN_CAMPAIGN_MANIFESTS.length, 4, 'BUILT_IN_CAMPAIGN_MANIFESTS lists exactly 4 campaigns');
+    assert.strictEqual(env.Engine.BUILT_IN_CAMPAIGN_MANIFESTS.length, 5, 'BUILT_IN_CAMPAIGN_MANIFESTS lists exactly 5 campaigns');
     assert.strictEqual(engine.campaigns.get('campaign_tutorial').isDefault, true, 'campaign_tutorial is marked isDefault: true');
   });
 
