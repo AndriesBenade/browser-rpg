@@ -652,6 +652,35 @@ async function bootBeyondShore(opts = {}) {
     assert.strictEqual(env.el('journal-popup-title').textContent, 'Queued During Combat', 'The queued entry is the one displayed');
   });
 
+  await test('Beyond Shore 12: All 5 campaigns render unique modular defeat and permanent-death messages with zero Greek Hades leaks', async () => {
+    const specs = [
+      ['campaign_tutorial', 'Dragged Back to the Hearth', 'The Lantern Goes Cold'],
+      ['campaign_northern_realms', 'Pulled from the Frost', 'Claimed by the Long Winter'],
+      ['campaign_ashen_ledger', 'An Unsettled Account', 'Account Closed in Ash'],
+      ['campaign_vermin', 'Filament Reset', 'Case File Terminated'],
+      ['campaign_beyond_shore', 'Dragged Back from the Deep', 'Lost Beyond the Shore']
+    ];
+    for (const [cid, expDefeat, expGameOver] of specs) {
+      const env = createSandbox();
+      const engine = await bootEngine(env);
+      await startCampaign(env, engine, cid, {});
+      // Trigger normal respawn defeat
+      engine.state.worldState.difficultyConfig = Object.assign({}, engine.getActiveDifficultyConfig(), { unlimitedRespawns: true });
+      engine.handlePlayerDefeat();
+      assert.strictEqual(env.el('defeat-modal-title').textContent, expDefeat, `${cid} defeat title`);
+      const defHtml = env.el('defeat-modal-text').innerHTML;
+      assert.ok(defHtml.length > 40 && !/Hades|Hermes|Hellas|Acheron|Tartarus/i.test(defHtml), `${cid} defeat prose has no Greek Hades leak`);
+
+      // Trigger permanent death game over
+      engine.closeDefeatModal();
+      engine.state.worldState.difficultyConfig = Object.assign({}, engine.getActiveDifficultyConfig(), { unlimitedRespawns: false, maxRespawns: 0 });
+      engine.handlePlayerDefeat();
+      assert.strictEqual(env.el('gameover-modal-title').textContent, expGameOver, `${cid} game-over title`);
+      const goHtml = env.el('gameover-summary-box').innerHTML;
+      assert.ok(goHtml.length > 40 && !/Hades|Hermes|Hellas|Fates/i.test(goHtml), `${cid} game-over epilogue has no Greek leak`);
+    }
+  });
+
   const failed = results.filter(r => !r.ok);
   console.log('\n=================================================================');
   console.log(`BEYOND SHORE RESULTS: ${results.length - failed.length} / ${results.length} PASSED`);

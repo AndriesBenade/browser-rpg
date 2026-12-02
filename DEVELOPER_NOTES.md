@@ -8,6 +8,23 @@
 
 ## 📜 Chronological AI & Developer Hand-Off Log
 
+### Session 65 - 2026-12-02 (Modular Per-Campaign Defeat & Permanent-Death Messages Across All 5 Campaigns)
+* **Collaborator / Model**: User & Antigravity
+* **Engine Upgrade (`index.html`)**:
+  * Added explicit DOM targets (`#defeat-modal-icon`, `#defeat-modal-title`, `#defeat-modal-subtitle`, `#defeat-modal-btn`, `#gameover-modal-icon`, `#gameover-modal-title`) to `#defeat-modal` and `#gameover-modal`.
+  * Added `resolveDeathMessages(kind, ctx)` supporting declarative `deathMessages: { defeat: { icon, title, subtitle, paragraphs[], buttonLabel, chronicleTitle, chronicleText, transcriptText }, gameOver: { icon, title, subtitle, epilogue, chronicleTitle, chronicleText } }` in any campaign's `campaign.json` (with `{hero}`, `{location}`, `{foe}`, `{difficulty}`, `{health}` interpolation, clean backward compatibility for `defeatNarrative`, and neutral non-Greek fallbacks when omitted).
+  * Wired `handlePlayerDefeat()` and `showGameOverModal()` to render campaign-specific modal icons, titles, subtitles, prose, button labels, epilogues, chronicle entries, and transcript lines (eliminating static Greek "The Threshold of Hades / Hermes Psychopompos" leaks on non-Greek campaigns).
+* **Campaign Manifests (`content/campaigns/*/campaign.json`)**:
+  * Authored unique modular `deathMessages` (`defeat` + `gameOver`) matching each campaign's setting and recovery site:
+    * `tutorial`: **Dragged Back to the Hearth** / **The Lantern Goes Cold** (Proving Courtyard)
+    * `northern_realms`: **Pulled from the Frost** / **Claimed by the Long Winter** (High Mead-Hall of Jarl Sigurd)
+    * `ashen_ledger`: **An Unsettled Account** / **Account Closed in Ash** (Bellwright Square)
+    * `vermin`: **Filament Reset** / **Case File Terminated** (The Empty Waking Room)
+    * `beyond_shore`: **Dragged Back from the Deep** / **Lost Beyond the Shore** (Arkham Asylum & Sanitarium)
+* **Verification & Live Deploy**:
+  * Added **Test 12** in `tests/beyond_shore_tests.js` (`12/12`) verifying both respawn defeat and permanent-death modals across all 5 campaigns with zero Hades/Hermes/Hellas leaks.
+  * Regenerated base-91 embedded content (`136` files), passed uniform CRLF & `0` em-dash checks, all **10 source test suites** (`npm test`), all **9 minified dist suites** (`npm run build`), and published live to Cloudflare Workers.
+
 ### Session 64 - 2026-12-02 (Full Engine & 5-Campaign Review, Three Engine Fixes, Stale Browser-Test Repair & Lossless Base-91 Packing)
 * **Collaborator / Model**: User & Claude
 * **Review Coverage**: Static AST pass over the engine (`810` methods, `0` duplicate methods, all `281` DOM ids and every inline `window.engine.*` handler resolve), independent cross-reference audit of all 5 campaigns (`0` dangling ids, `0` duplicate ids that matter), text hygiene scan of every content string (`0` em dashes, `0` repeated words, `0` broken punctuation), a real-browser crawl of every action card at every location (`1,650` actions, `0` console errors, `0` broken-text transcripts), a whole-UI text scan (every screen, `417` item tooltips, every NPC inspect, trade, object and dialogue node), and two random-play stress fuzzes (`22,500` steps, `992` save/reload round-trips, `2,400+` fights, `1,900+` crafts) with invariants and broken-text checks on `21` panes.
