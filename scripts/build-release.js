@@ -9,7 +9,7 @@
  *   npm run build        Standalone release (keeps offline file:// EMBEDDED_CONTENT + server.py,
  *                        and runs all 6 campaign & systems test suites against dist/index.html)
  *   npm run build:web    Hosted Cloudflare Workers Static Assets build (--web): strips the
- *                        file://-only EMBEDDED_CONTENT blob (~262 KB uncompressible base64),
+ *                        file://-only EMBEDDED_CONTENT blob (~400 KB of uncompressible base-91 text),
  *                        omits server.py, and writes Cloudflare _headers for edge caching & security
  *
  * index.html stays the source: edit it, never dist/ (dist/ is not committed).
@@ -222,7 +222,7 @@ function buildHtml(src, { webMode = false } = {}) {
   let js = src.slice(scriptOpen + 8, scriptClose);
   if (webMode) {
     // Hosted web builds serve /content/* directly over HTTP/2 + Brotli from Cloudflare's edge CDN,
-    // so stripping the file://-only EMBEDDED_CONTENT base64 payload saves ~262 KB (~200 KB gzipped)
+    // so stripping the file://-only EMBEDDED_CONTENT packed payload saves ~400 KB (~330 KB gzipped)
     // on every initial page load while index.html in source stays 100% offline file:// capable.
     js = js.replace(
       /(\/\/ @embedded-content[^\n]*\r?\n\s*return\s*)"[^"]*";/,

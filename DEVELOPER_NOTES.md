@@ -8,6 +8,58 @@
 
 ## 📜 Chronological AI & Developer Hand-Off Log
 
+### Session 64 - 2026-12-02 (Full Engine & 5-Campaign Review, Three Engine Fixes, Stale Browser-Test Repair & Lossless Base-91 Packing)
+* **Collaborator / Model**: User & Claude
+* **Review Coverage**: Static AST pass over the engine (`810` methods, `0` duplicate methods, all `281` DOM ids and every inline `window.engine.*` handler resolve), independent cross-reference audit of all 5 campaigns (`0` dangling ids, `0` duplicate ids that matter), text hygiene scan of every content string (`0` em dashes, `0` repeated words, `0` broken punctuation), a real-browser crawl of every action card at every location (`1,650` actions, `0` console errors, `0` broken-text transcripts), a whole-UI text scan (every screen, `417` item tooltips, every NPC inspect, trade, object and dialogue node), and two random-play stress fuzzes (`22,500` steps, `992` save/reload round-trips, `2,400+` fights, `1,900+` crafts) with invariants and broken-text checks on `21` panes.
+* **Engine Fixes (`index.html`)**:
+  * **`applyActionOutcome` plain-string `transcript`**: `outcome.transcript` as a bare string (used by `18` authored outcomes in *Ashen Ledger* and *Northern Realms*, e.g. the Silver Lattice Arcanum Gate) printed `Discovery undefined`; it now accepts both the string form and the `{ speaker, text, style }` form.
+  * **`resolveTemplateCanonicalItemId`** called `this.getCampaignTemplates()`, which does not exist, so a crafted item saved before `templateId`/`baseItemId` were stored only matched by its id slug. It now reads `getCampaignCraftingTemplates()` and honours each template's `baseItemId` (e.g. `tpl_bs_eldritch_repeater` -> `item_bs_eldritch_repeater_rifle`).
+  * **Journal pop-ups queued behind combat/level-up** were only flushed after a level-up; `renderAll()` now flushes the queue as soon as no critical overlay is open.
+* **Lossless Compression**:
+  * `EMBEDDED_CONTENT` is now **base-91** (printable ASCII minus `"`, `\` and `<`) instead of base64: `440,080 -> 401,513` packed chars (about 23% overhead instead of 33%). The files are also packed ordered by file name (items beside items, dialogues beside dialogues, map art last) for about 1% better deflate. Decoder renamed `inflateBase64` -> `inflatePacked`; `scripts/sync-embedded-content.js` gained `encode91`/`decode91`, an order-insensitive `--check`, and treats a blob in the old packing as simply stale.
+  * `index.html`: `2,118,975 -> 2,083,064` bytes; standalone `dist/index.html`: `1415.4 -> 1377.7 KB` (`542.8 KB` brotli); hosted `--web` build: `985.5 KB` / `219.1 KB` brotli (the blob is stripped there, so base-91 does not change it).
+  * Measured and rejected: whole-content dedupe (about `21 KB` of repeated strings, already folded by deflate's window), CSS rule pruning (the `38` classes that looked unused are built dynamically), and lazy-loading `validateCampaign` (about `8 KB` brotli).
+* **Tests**:
+  * Added **Test 11** to `tests/beyond_shore_tests.js` (`11/11`) covering the three fixes (it fails on the previous engine).
+  * **Repaired `tests/browser_smoke.js`** (it was stale and needs Playwright, so `npm test` never ran it): the reload check expected the old Tutorial HUD name "Wayfarer" (now compares the HUD with the location's real name) and the drag-to-craft step collided with the hero's equipped training spear card (now targets the loose stack). All `10` browser checks pass.
+  * Passed `npm test` (all `10` suites, embedded sync `136` files), `npm run build` (all `9` minified dist suites), `npm run test:browser`, and boot of all 5 campaigns under `file://` from the embedded copy.
+* **Ideas not done**: `16` items are never referenced by id in their campaign (some are probably crafting-template results; others look like unstocked shop or loot items such as `item_al_weir_boots`, `item_tut_scout_dagger`, `item_nr_wyrmtooth_spear`); wiring them into merchants/loot is a design call.
+
+### Session 63 - 2026-12-02 (Firearms Ranged Combat Classification Fix + Weapon Skill/Handedness Tooltip Line)
+* **Collaborator / Model**: User & Antigravity
+* **Bug Fix (`index.html`)**:
+  * Expanded `isRangedWeapon()` keyword matching to recognize modern/Mythos firearms and projectors (`shotgun`, `rifle`, `revolver`, `pistol`, `derringer`, `carbine`, `repeater`, `submachine`, `tommy`, `automatic`, `firearm`, `musket`, `flintlock`, `blunderbuss`, `sprayer`, `disruptor`, `gun`) alongside classical bows/slings/javelins so all firearms in *Too Far Past the Shore* (including shotguns, revolvers, pistols, rifles, Eldritch Repeater, Acid Sprayer, and Mi-Go Disruptor) properly scale with **Ranged Combat (Agility)**, train `ranged_combat` practice XP, and target backline foes while melee weapons (`trench_knife`, `swordcane`, `fire_axe`, `whaling_harpoon`, etc.) stay **Melee Combat (Strength)**.
+  * Added an explicit `Skill: Ranged Combat (Agility) / Melee Combat (Strength) • Two-Handed / One-Handed` line inside `showItemTooltip()` for all weapons.
+* **Verification & Live Deploy**:
+  * Added Step 7 to Test 10 in `tests/beyond_shore_tests.js` (`10/10`), passed all **10 test suites** (`npm test`), all **9 minified dist suites** (`npm run build`), uniform CRLF & `0` em-dash checks, and deployed live to `https://browser-rpg.forfriends-abrm.workers.dev` (`Version ID: b3c645b2-360c-47dd-8025-df29538fb39b`).
+
+### Session 62 - 2026-12-02 (Bench-Crafted Canonical Item Equivalence Fix for Quests, Dialogues & Equipped Travel Gates + Tooltip Currency & Supplementary Grouping)
+* **Collaborator / Model**: User & Antigravity (diagnosed from real player save `rpg_save_beyond_shore_Rocco (1).json`)
+* **Root Cause**: Crafting a `Carbide & Quartz Arc-Lantern` (`tpl_bs_arc_lantern`) on the Craft & Forge workbench generates a dynamic item ID (`crafted_tpl_bs_arc_lantern_<ts>_<rand>`), which previously did not match `item_bs_arc_lantern` in `getItemQuantity()`, `hasItem()`, `isItemEquipped()`, `removeItem()`, dialogue item gates (`dlg_bs_bellamy`, `dlg_bs_prof_rice`), `ITEM_ACQUIRED` quest events, or equipped protective-gear travel gates.
+* **Engine Fixes (`index.html`)**:
+  * Added `resolveTemplateCanonicalItemId()` and `entryMatchesItemId()` so bench-crafted dynamic items (`crafted_<tplId>_...` or `dyn.baseItemId` / `dyn.templateId`) automatically satisfy their canonical catalog item ID across `getItemQuantity()`, `hasItem()`, `isItemEquipped()`, and `removeItem()` (checking exact IDs first, then crafted equivalents).
+  * Updated `generateCraftedItem()` to store `templateId` and resolved `baseItemId`, and to collapse duplicate supplementary material names (`Star-Carved Elder Slate x4` instead of repeating the name 4 times).
+  * Updated `craftItem()` to emit `ITEM_ACQUIRED` for the resolved canonical `baseItemId` when crafting succeeds so quest objectives check off immediately.
+  * Updated `reconcileActiveQuestObjectives()` to forward-heal uncompleted `ITEM_ACQUIRED` objectives on save load when the player already holds the item (including existing saves with already-crafted Arc-Lanterns like Rocco's).
+  * Updated `showItemTooltip()` to display `this.getCurrencyLabel()` instead of hardcoded `"Drachmae"`.
+* **Campaign Data (`content/campaigns/beyond_shore/world/crafting_templates.json`)**:
+  * Tagged explicit `baseItemId` on 12 key crafting templates (`tpl_bs_arc_lantern`, `tpl_bs_bismuth_respirator`, `tpl_bs_diving_helmet`, `tpl_bs_elder_ward_amulet`, `tpl_bs_eldritch_repeater` -> `item_bs_eldritch_repeater_rifle`, etc.).
+* **Verification & Live Deploy**:
+  * Verified directly against `rpg_save_beyond_shore_Rocco (1).json` (`hasItem('item_bs_arc_lantern') === true`, `isItemEquipped('item_bs_arc_lantern') === true`, `obj_craft1_lantern.completed === true`, Arthur Bellamy turn-in visible & completes Artifice I cleanly).
+  * Added Step 6 to Test 10 in `tests/beyond_shore_tests.js` (`10/10` on both source & minified `dist/index.html`), passed uniform CRLF & `0` em-dash checks, embedded sync (`136` files), all **10 test suites**, and live Cloudflare Workers deploy (`Version ID: f7578363-d622-4036-84dd-27b7c2903528`).
+
+### Session 61 - 2026-12-02 (Immediate Knowledge Reader Pop-Up & Direct Transcript-to-Journal Review Buttons)
+* **Collaborator / Model**: User & Antigravity
+* **Engine UX Additions (`index.html`)**:
+  * **Inline Transcript Action Buttons (`addJournalEntry`, `.transcript-journal-row`, `.transcript-journal-btn`)**: Every journal discovery line (`New entry recorded under [KNOWLEDGE]: ...`) now renders compact **`📖 Read`** and **`Review in Journal ->`** buttons right next to the entry title so players can either open the reader popup anytime from the story feed or jump straight to the exact entry in the Journal.
+  * **Immediate Knowledge Reader Pop-Up Modal (`#journal-entry-modal`, `queueJournalEntryPopup`, `showJournalEntryPopup`, `closeJournalEntryPopup`, `flushPendingJournalPopups`)**: Acquiring new `knowledge`, `mysteries`, or `discoveries` entries automatically pops a themed reader modal (`z-index: 265`, registered in `MODAL_CONFIG` as Escape/backdrop dismissible) displaying the category badge, title, optional Codex source metadata, full glossary-enriched story text, timestamp, an **`📖 Open in Journal ->`** jump button, and a **`Continue`** / **`Next Entry (N more) ->`** button.
+  * **Multi-Entry Queue & Critical-Overlay Safety**: Unlocking multiple clues in a single action or alongside a Level-Up queues subsequent entries in order (flushing cleanly after `confirmLevelUp()`) and suppresses popups during silent save self-healing (`reconcileActiveQuestObjectives`) and character creation.
+  * **Direct Journal Tab Jump & Card Highlight (`openJournalEntry`, `renderJournal`, `.journal-card-highlighted`)**: Clicking **`Review in Journal ->`** (in the transcript) or **`📖 Open in Journal ->`** (in the popup) switches directly to `view-journal`, activates the exact sub-tab (`knowledge`, `mysteries`, `discoveries`, `chronicle`, `people`), highlights the target entry card with a golden accent border, and smoothly scrolls it into view.
+* **Verification & Live Deploy**:
+  * Extended **Test 10** in `tests/beyond_shore_tests.js` (`10/10`) to verify immediate Knowledge Reader pop-up on `obj_bs_hale_locker`, inline `Read` & `Review in Journal` buttons in the transcript, multi-entry queuing, and direct highlighted tab jump into `view-journal`.
+  * Passed uniform CRLF & `0` em-dash checks, embedded sync (`136` files), all **10 test suites** (`npm test`), and all **9 minified dist suites** (`npm run build`).
+  * Hosted web `dist/index.html`: `983.2 KB` raw / `218.4 KB` brotli (`52%` smaller). Deployed live to `https://browser-rpg.forfriends-abrm.workers.dev` (`Version ID: 6c515313-8da7-4fef-9506-a7f4ed18e3e6`).
+
 ### Session 60 - 2026-12-02 (Full Engine & 5-Campaign Audit, Refinements, Lossless Compression & Live Verification)
 * **Collaborator / Model**: User & Antigravity
 * **Audit Coverage (Engine + All 5 Campaigns)**:

@@ -83,8 +83,8 @@ function serve() {
     await page.reload();
     await page.waitForFunction(() => window.engine && window.engine.world && window.engine.world.locations.length > 0);
     await page.waitForTimeout(500);
-    const resumed = await page.evaluate(() => ({ campaign: engine.activeCampaignId, loc: engine.state.worldState.currentLocationId, hud: document.getElementById('hud-location-name').innerText }));
-    check('Reload resumes the Tutorial campaign with its own content', resumed.campaign === 'campaign_tutorial' && resumed.loc === 'loc_tut_courtyard' && /Wayfarer/.test(resumed.hud), JSON.stringify(resumed));
+    const resumed = await page.evaluate(() => ({ campaign: engine.activeCampaignId, loc: engine.state.worldState.currentLocationId, hud: document.getElementById('hud-location-name').innerText, name: engine.getLocation(engine.state.worldState.currentLocationId).name }));
+    check('Reload resumes the Tutorial campaign with its own content', resumed.campaign === 'campaign_tutorial' && resumed.loc === 'loc_tut_courtyard' && resumed.hud.includes(resumed.name), JSON.stringify(resumed));
 
     // Session 17: page-level windows are really visible when opened (a mis-nested window is invisible).
     const windows = await page.evaluate(() => {
@@ -118,7 +118,8 @@ function serve() {
     check('Drag to craft: materials dropped on a toolkit open its workbench with the recipes they can make', bench.shown && bench.ready && bench.recipes > 0, JSON.stringify(bench));
     // Close the bench and scroll the bag so both cards are on screen (Playwright cannot scroll mid-drag).
     await page.evaluate(() => { window.engine.closeWorkbench(); document.getElementById('inventory-items-container').scrollTop = 1e6; });
-    await card('item_tut_whetstone').dragTo(card('item_tut_training_spear'));
+    // The hero already carries one training spear (equipped), so the bag lists two spear cards: drop on the loose one.
+    await card('item_tut_whetstone').dragTo(card('item_tut_training_spear').last());
     const honed = await page.evaluate(() => ({ honed: window.engine.getItemQuantity('item_tut_honed_spear'), spear: window.engine.getItemQuantity('item_tut_training_spear') }));
     check('Combining in the bag: a whetstone dropped on the spear hones it', honed.honed === 1, JSON.stringify(honed));
     check('No uncaught page errors', errors.length === 0, errors.join(' | '));

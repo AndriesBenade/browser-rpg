@@ -564,6 +564,92 @@ async function bootBeyondShore(opts = {}) {
     assert.ok(mapHref.startsWith('data:image/svg+xml') || mapHref.endsWith('map.svg'), 'Map image href resolves cleanly');
     engine.renderCodex();
     assert.ok(env.el('codex-entries-container').innerHTML.length > 200 && !env.el('codex-entries-container').innerHTML.includes('undefined'), 'Codex renders cleanly after lossless lore deduplication');
+
+    // 5. Knowledge acquisition pops up the immediate reader modal, queues multiple entries, and adds inline Read + Review in Journal buttons
+    engine.state.player.xp = 0; // avoid unrelated surplus level-up modal from step 3
+    if (env.el('levelup-modal')) env.el('levelup-modal').style.display = 'none';
+    engine.closeJournalEntryPopup(true);
+    engine.lootContainer('obj_bs_hale_locker');
+    const jModal = env.el('journal-entry-modal');
+    assert.strictEqual(jModal.style.display, 'flex', 'Acquiring knowledge immediately opens the Knowledge Reader popup');
+    assert.ok(env.el('journal-popup-title').textContent.includes('Hale'), 'Popup displays Prof. Gordon Hale knowledge title');
+    assert.ok(env.el('journal-popup-text').innerHTML.length > 40, 'Popup displays full readable knowledge text');
+
+    // Transcript entry includes both Read and Review in Journal buttons right next to the notice
+    const transcriptHtml = env.el('narrative-transcript').children.map(c => c.innerHTML).join('\n');
+    assert.ok(transcriptHtml.includes('openJournalEntryPopup(') && transcriptHtml.includes('openJournalEntry('), 'Transcript logs inline Read and Review in Journal buttons');
+
+    // Queuing a second knowledge entry while popup is open preserves order
+    engine.addJournalEntry('knowledge', 'Second Clue Test', 'Queued story relevance text.', 'clue_test_2');
+    assert.ok(env.el('journal-popup-close-btn').textContent.includes('1 more'), 'Second knowledge entry queues cleanly while popup is open');
+    engine.closeJournalEntryPopup();
+    assert.strictEqual(env.el('journal-popup-title').textContent, 'Second Clue Test', 'Closing first popup advances to queued knowledge entry');
+
+    // Direct jump opens Journal directly on the Knowledge tab with the entry highlighted
+    engine.openActiveJournalPopupInJournal();
+    assert.strictEqual(jModal.style.display, 'none', 'Jumping to Journal closes the popup');
+    assert.strictEqual(engine._activeJournalTab, 'knowledge', 'Journal switches directly to the knowledge tab');
+    assert.ok(env.el('journal-content-pane').innerHTML.includes('journal-card-highlighted'), 'Target knowledge entry is highlighted in Journal');
+
+    // 6. Bench-crafted Arc-Lantern (tpl_bs_arc_lantern) satisfies item_bs_arc_lantern for Artifice I, equipped gear gates, Bellamy turn-in, grouped supplementary text & Dollars tooltip
+    engine.rollD20 = () => 18;
+    engine.startQuest('quest_bs_craft_01_bellamy');
+    ['item_bs_kit_gunsmith', 'mat_bs_optical_glass', 'mat_bs_white_phosphorus'].forEach(id => engine.addItem(id, 2));
+    engine.addItem('mat_bs_star_slate', 3);
+    const craftRes = engine.craftItem('tpl_bs_arc_lantern', 'mat_bs_optical_glass', 'mat_bs_white_phosphorus', ['mat_bs_star_slate', 'mat_bs_star_slate'], 4);
+    assert.strictEqual(craftRes.success, true, 'Bench-crafting Arc-Lantern succeeds');
+    assert.ok(craftRes.item.description.includes('Star-Carved Elder Slate x2'), 'Duplicate supplementary materials collapse into x2 count');
+    assert.strictEqual(engine.hasItem('item_bs_arc_lantern'), true, 'Bench-crafted Arc-Lantern satisfies hasItem(item_bs_arc_lantern)');
+    assert.strictEqual(w.quests.quest_bs_craft_01_bellamy.objectives.obj_craft1_lantern.completed, true, 'Crafting Arc-Lantern completes Artifice I lantern objective');
+    engine.equipItem(craftRes.item.id);
+    assert.strictEqual(engine.isItemEquipped('item_bs_arc_lantern'), true, 'Equipped bench-crafted Arc-Lantern satisfies equipped gear gates');
+    engine.openDialogue('dlg_bs_bellamy', 'root');
+    assert.ok(env.el('dialogue-choices-list').innerHTML.includes('Show Arthur Bellamy your Arc-Lantern'), 'Bellamy recognizes bench-crafted Arc-Lantern for turn-in');
+    engine.showItemTooltip(craftRes.item.id, env.el('inventory-grid'));
+    assert.ok(env.el('item-tooltip-popover').innerHTML.includes('Dollars'), 'Item tooltip uses campaign currency label (Dollars)');
+
+    // 7. Beyond Shore firearms (shotguns, revolvers, rifles, pistols, Eldritch Repeater) classify as Ranged Combat while melee weapons stay Melee Combat
+    ['item_bs_trench_shotgun', 'item_bs_double_shotgun', 'item_bs_service_revolver', 'item_bs_heavy_automatic', 'item_bs_bolt_rifle', 'item_bs_eldritch_repeater_rifle', 'item_bs_federal_tommy', 'item_bs_acid_sprayer'].forEach(id => {
+      assert.strictEqual(engine.isRangedWeapon(engine.getItemData(id)), true, `${id} must classify as Ranged Combat`);
+    });
+    ['item_bs_trench_knife', 'item_bs_silver_swordcane', 'item_bs_fire_axe', 'item_bs_whaling_harpoon'].forEach(id => {
+      assert.strictEqual(engine.isRangedWeapon(engine.getItemData(id)), false, `${id} must stay Melee Combat`);
+    });
+    engine.showItemTooltip('item_bs_trench_shotgun', env.el('inventory-grid'));
+    const sgTip = env.el('item-tooltip-popover').innerHTML;
+    assert.ok(sgTip.includes('Ranged Combat (Agility)') && sgTip.includes('Two-Handed'), 'Shotgun tooltip displays Ranged Combat (Agility) and Two-Handed');
+  });
+
+  await test('Beyond Shore 11: Legacy bench-crafted items resolve through the template catalog, plain-string outcome transcripts render, and queued journal pop-ups surface after overlays close', async () => {
+    const { env, engine } = await bootBeyondShore();
+    const w = engine.state.worldState;
+
+    // 1. A crafted item saved before templateId/baseItemId existed still satisfies its catalog item through the crafting-template lookup
+    const tpl = engine.getCampaignCraftingTemplates().find(t => t.id === 'tpl_bs_eldritch_repeater');
+    assert.ok(tpl && tpl.baseItemId && tpl.baseItemId !== 'item_bs_eldritch_repeater', 'Template declares a catalog id that differs from its slug');
+    assert.strictEqual(engine.resolveTemplateCanonicalItemId('tpl_bs_eldritch_repeater'), tpl.baseItemId, 'Template id resolves to its declared baseItemId');
+    const legacyId = 'crafted_tpl_bs_eldritch_repeater_1760000000000_7';
+    w.dynamicItems = w.dynamicItems || {};
+    w.dynamicItems[legacyId] = { id: legacyId, name: 'Legacy Repeater', category: 'weapon', slot: 'main_hand' };
+    engine.state.player.inventory.push({ itemId: legacyId, quantity: 1, equipped: false });
+    assert.strictEqual(engine.hasItem(tpl.baseItemId), true, 'Legacy crafted item satisfies its catalog item');
+
+    // 2. Outcomes whose transcript is a bare string log that text instead of "undefined"
+    engine.applyActionOutcome({ transcript: 'The silver latch glides open, admitting entry to the archives.' });
+    const lines = env.el('narrative-transcript').children.map(c => c.innerHTML).join('\n');
+    assert.ok(lines.includes('The silver latch glides open') && !lines.includes('undefined'), 'String transcript renders its text');
+    engine.applyActionOutcome({ transcript: { speaker: 'Omen', text: 'Object form still works.', style: 'entry-prose' } });
+    assert.ok(env.el('narrative-transcript').children.map(c => c.innerHTML).join('\n').includes('Object form still works.'), 'Object transcript still renders');
+
+    // 3. A journal pop-up queued behind a critical overlay is shown by the next render once the overlay is gone
+    engine.closeJournalEntryPopup(true);
+    env.el('combat-modal').style.display = 'flex';
+    engine.addJournalEntry('knowledge', 'Queued During Combat', 'Seen after the fight.', 'clue_queued_combat');
+    assert.notStrictEqual(env.el('journal-entry-modal').style.display, 'flex', 'Pop-up waits while combat is on screen');
+    env.el('combat-modal').style.display = 'none';
+    engine.renderAll();
+    assert.strictEqual(env.el('journal-entry-modal').style.display, 'flex', 'Queued pop-up opens after combat closes');
+    assert.strictEqual(env.el('journal-popup-title').textContent, 'Queued During Combat', 'The queued entry is the one displayed');
   });
 
   const failed = results.filter(r => !r.ok);
