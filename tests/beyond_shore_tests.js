@@ -679,6 +679,149 @@ async function bootBeyondShore(opts = {}) {
       const goHtml = env.el('gameover-summary-box').innerHTML;
       assert.ok(goHtml.length > 40 && !/Hades|Hermes|Hellas|Fates/i.test(goHtml), `${cid} game-over epilogue has no Greek leak`);
     }
+
+    // Reverse-order completion for Gilman House (safe before raid) & Federal Raid (ledger before cache)
+    const { engine: bs } = await bootBeyondShore();
+    bs.startQuest('quest_bs_timed_04_gilman_escape');
+    bs.setWorldFlags({ bs_gilman_ledger_found: true });
+    assert.strictEqual(bs.state.worldState.quests.quest_bs_timed_04_gilman_escape.completed, false, 'Safe alone does not complete Gilman House');
+    bs.setWorldFlags({ bs_gilman_raid_survived: true });
+    assert.strictEqual(bs.state.worldState.quests.quest_bs_timed_04_gilman_escape.completed, true, 'Surviving raid second completes Gilman House immediately');
+    bs.advanceTime(30);
+    assert.strictEqual(bs.state.worldState.quests.quest_bs_timed_04_gilman_escape.failed, false, 'Completed Gilman House never fails on deadline');
+
+    bs.modifyMorality(15, 0, 'Test Lucidity');
+    bs.startQuest('quest_bs_moral_lucid_02_federal');
+    bs.setWorldFlags({ bs_malone_got_ledger: true });
+    bs.setWorldFlags({ bs_smuggler_cache_opened: true });
+    assert.strictEqual(bs.state.worldState.quests.quest_bs_moral_lucid_02_federal.completed, true, 'Opening smuggler cache second completes Federal Raid');
+  });
+
+  await test('Beyond Shore 13: Hovering places, creatures, and people shows descriptive paragraphs in combat and outside of combat', async () => {
+    const { env, engine } = await bootBeyondShore();
+
+    // 1. Core helper produces rich paragraphs for Place, Person, Creature, and NPC-in-combat
+    const depot = engine.getLocation('loc_bs_saltbridge_depot');
+    const pierce = engine.getCharacter('npc_bs_stationmaster_pierce');
+    const cr = (engine.world.creatures || []).find(c => c && c.description && c.description.length > 40);
+    assert.ok(depot && pierce && cr, 'Beyond Shore depot, NPC, and creature exist');
+
+    const placeTip = engine.buildEntityLookTooltip('place', depot);
+    assert.ok(placeTip.includes(depot.name) && placeTip.includes(engine.plainText(depot.narrative.overview).slice(0, 35)), 'Place hover tooltip includes full descriptive paragraph');
+
+    const npcTip = engine.buildEntityLookTooltip('npc', pierce);
+    assert.ok(npcTip.includes(pierce.name) && npcTip.includes(engine.plainText(pierce.description).slice(0, 35)), 'NPC hover tooltip includes full descriptive paragraph');
+
+    const crTip = engine.buildEntityLookTooltip('creature', cr);
+    assert.ok(crTip.includes(cr.name) && crTip.includes(engine.plainText(cr.description).slice(0, 35)), 'Creature hover tooltip includes full descriptive paragraph');
+
+    const npcInCombatTip = engine.buildEntityLookTooltip('creature', { id: pierce.id, name: pierce.name, isNpc: true });
+    assert.ok(npcInCombatTip.includes(engine.plainText(pierce.description).slice(0, 35)), 'Hostile NPC in combat resolves person description instead of creature lookup');
+
+    // 2. Out-of-combat surfaces: location title, presence list (NPC + creature), travel links, companions, action deck (focus + lists), dialogue, map hover
+    const origCreatures = depot.presentCreatures ? depot.presentCreatures.slice() : [];
+    depot.presentCreatures = [cr.id];
+    const compNpc = (engine.world.characters || []).find(c => c && c.companion) || pierce;
+    engine.state.worldState.companions = [{ id: compNpc.id, hp: 18 }];
+    engine.renderStoryPanel();
+
+    const locTitleTip = env.el('story-location-title').getAttribute('data-tooltip') || '';
+    assert.ok(locTitleTip.includes(engine.plainText(depot.narrative.overview).slice(0, 35)), 'Current location title carries descriptive hover paragraph');
+
+    const decodeHtml = (s) => String(s || '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#10;/g, '\n');
+
+    const presenceHtml = env.el('side-presence-list').innerHTML;
+    const presenceDecoded = decodeHtml(presenceHtml);
+    assert.ok(presenceHtml.includes('data-tooltip=') && presenceDecoded.includes(engine.plainText(pierce.description).slice(0, 30)), 'Nearby Presence NPC carries descriptive hover paragraph');
+    assert.ok(presenceDecoded.includes(engine.plainText(cr.description).slice(0, 30)), 'Nearby Presence creature carries descriptive hover paragraph');
+    assert.ok(!/\stitle="/.test(presenceHtml), 'Nearby Presence uses zero native title attributes');
+
+    const travelHtml = env.el('side-travel-links').innerHTML;
+    const travelDecoded = decodeHtml(travelHtml);
+    const firstConn = (depot.connections || []).find(c => engine.evaluateConnectionAccess(c).open);
+    const firstTarget = firstConn ? engine.getLocation(firstConn.targetLocationId) : null;
+    assert.ok(firstTarget && travelHtml.includes('data-tooltip=') && travelDecoded.includes(engine.plainText(firstTarget.narrative.overview).slice(0, 30)), 'Open travel pathway carries destination descriptive paragraph');
+
+    const compHtml = env.el('side-companions-list').innerHTML;
+    assert.ok(compHtml.includes('data-tooltip=') && decodeHtml(compHtml).includes(engine.plainText(compNpc.description).slice(0, 30)), 'Sidebar companion carries descriptive hover paragraph');
+
+    // Action deck (Focus mode): multi-action entity chips + single-action travel tiles
+    const focusBtns = [];
+    const walk = (n) => {
+      if (!n) return;
+      if (n.className && (String(n.className).includes('entity-chip') || String(n.className).includes('action-tile'))) focusBtns.push(n);
+      (n.children || []).forEach(walk);
+    };
+    walk(env.el('context-actions-container'));
+    const npcChip = focusBtns.find(b => String(b.innerHTML || '').includes(pierce.name));
+    assert.ok(npcChip && String(npcChip.getAttribute('data-tooltip') || '').includes(engine.plainText(pierce.description).slice(0, 30)), 'Focus-mode NPC chip carries descriptive hover paragraph');
+    const travelTile = focusBtns.find(b => firstTarget && String(b.innerHTML || '').includes(firstTarget.name));
+    assert.ok(travelTile && String(travelTile.getAttribute('data-tooltip') || '').includes(engine.plainText(firstTarget.narrative.overview).slice(0, 30)), 'Focus-mode travel tile carries destination descriptive paragraph');
+
+    // Action deck (Lists mode): <summary> headers carry entity look descriptions
+    engine.setActionLayout('lists');
+    const summaries = [];
+    const walkSum = (n) => {
+      if (!n) return;
+      if (n.tagName === 'SUMMARY') summaries.push(n);
+      (n.children || []).forEach(walkSum);
+    };
+    walkSum(env.el('context-actions-container'));
+    const npcSum = summaries.find(s => String(s.innerHTML || '').includes(pierce.name));
+    assert.ok(npcSum && String(npcSum.getAttribute('data-tooltip') || '').includes(engine.plainText(pierce.description).slice(0, 30)), 'Lists-mode entity summary carries descriptive hover paragraph');
+    engine.setActionLayout('focus');
+
+    // Dialogue speaker header
+    engine.openDialogue(pierce.dialogueId || pierce.dialogueTreeId || 'dlg_bs_stationmaster_pierce');
+    const dlgSpeakerTip = env.el('dialogue-speaker-name').getAttribute('data-tooltip') || '';
+    assert.ok(dlgSpeakerTip.includes(engine.plainText(pierce.description).slice(0, 30)), 'Dialogue speaker header carries descriptive hover paragraph');
+    env.el('dialogue-modal').style.display = 'none';
+
+    // World Map hover tooltip
+    engine.showMapNodeTooltip(depot, 'Current Location', 200, 200);
+    const mapTipHtml = decodeHtml(env.el('map-hover-tooltip').innerHTML);
+    assert.ok(mapTipHtml.includes(engine.plainText(depot.narrative.overview).slice(0, 30)), 'World Map node hover tooltip includes location descriptive paragraph');
+
+    // 3. In-combat surfaces: single-enemy box, multi-enemy roster cards, combat companion chip, confrontation modal
+    engine.startCombat(cr.id, { skipConfrontation: true });
+    const eBoxTip = env.el('combat-enemy-box').getAttribute('data-tooltip') || '';
+    assert.ok(eBoxTip.includes(engine.plainText(cr.description).slice(0, 30)), 'Single-enemy combat card carries creature descriptive paragraph');
+    const summaryTip = env.el('combat-target-summary').getAttribute('data-tooltip') || '';
+    assert.ok(summaryTip.includes(engine.plainText(cr.description).slice(0, 30)), 'Combat target summary bar carries creature descriptive paragraph');
+
+    // Multi-enemy combat + companion ally chip
+    const cr2 = (engine.world.creatures || []).find(c => c && c.id !== cr.id && c.description && c.description.length > 40) || cr;
+    engine.startCombat([cr.id, cr2.id], { encounterName: 'Harbor Ambush' });
+    const rosterHtml = env.el('combat-enemies-roster').innerHTML;
+    const rosterDecoded = decodeHtml(rosterHtml);
+    assert.ok(rosterHtml.includes('data-tooltip=') && rosterDecoded.includes(engine.plainText(cr.description).slice(0, 30)), 'Multi-enemy card #1 carries descriptive hover paragraph');
+    assert.ok(rosterDecoded.includes(engine.plainText(cr2.description).slice(0, 30)), 'Multi-enemy card #2 carries descriptive hover paragraph');
+    assert.ok(!/\stitle="/.test(rosterHtml), 'Multi-enemy roster uses zero native title attributes');
+    const fxHtml = env.el('combat-effects-line').innerHTML;
+    assert.ok(fxHtml.includes('combat-ally-chip') && decodeHtml(fxHtml).includes(engine.plainText(compNpc.description).slice(0, 30)), 'Combat companion chip carries descriptive hover paragraph');
+    engine.combatSession = null;
+
+    // Confrontation modal (multi-enemy formation)
+    engine.confrontation = {
+      initiator: 'enemy',
+      foe: engine.buildEnemyCombatant(cr, {}, 0, 1, 1, true, true, {}),
+      enemies: [
+        engine.buildEnemyCombatant(cr, {}, 0, 1, 1, true, true, {}),
+        engine.buildEnemyCombatant(cr2, { position: 'backline' }, 1, 1, 1, true, true, {})
+      ],
+      encounterName: 'Harbor Ambush',
+      alertness: 12,
+      notes: [],
+      preps: [],
+      opening: { damage: 0, stun: 0, mods: {}, notes: [], statuses: [] },
+      start: { target: cr.id, options: {} }
+    };
+    engine.renderConfrontation();
+    const cfHtml = env.el('confront-box').innerHTML;
+    const cfDecoded = decodeHtml(cfHtml);
+    assert.ok(cfHtml.includes('data-tooltip=') && cfDecoded.includes(engine.plainText(cr.description).slice(0, 30)) && cfDecoded.includes(engine.plainText(cr2.description).slice(0, 30)), 'Confrontation modal header and roster items carry descriptive hover paragraphs');
+
+    depot.presentCreatures = origCreatures;
   });
 
   const failed = results.filter(r => !r.ok);

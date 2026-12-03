@@ -8,6 +8,35 @@
 
 ## 📜 Chronological AI & Developer Hand-Off Log
 
+### Session 67 - 2026-12-03 (Descriptive Hover Paragraphs for Places, Creatures, and People In & Out of Combat)
+* **Collaborator / Model**: User & Antigravity
+* **Engine Upgrade (`index.html`)**:
+  * Added shared `escTooltipAttr(str)` and `buildEntityLookTooltip(kind, entityOrId, extraNote)` helpers that format rich, untruncated descriptive paragraphs (plus region/terrain, role/affiliation, or level/boss metadata) for **Places**, **Creatures**, and **People** (including NPC combatants fighting in combat via `foe.isNpc` and full descriptions preserved on `buildEnemyCombatant().fullDescription`).
+  * **In-Combat Hover Surfaces**:
+    * Single-enemy combat card (`#combat-enemy-box`), combat header (`#combat-enemy-title`), and target summary bar (`#combat-target-summary`).
+    * Every individual enemy card (`.combat-enemy-card`) across frontline and backline lanes in multi-enemy combat.
+    * Combat companions (`#combat-effects-line` via `renderCombatEffectsHtml()` wrapping companion chips with `.combat-ally-chip` `data-tooltip` while keeping `describeCombatEffects()` plain text unchanged).
+    * Confrontation modal header (`.confront-header`) and multi-enemy formation roster rows (`.confront-roster-item`).
+  * **Out-of-Combat Hover Surfaces**:
+    * Current location header (`#story-location-title` & `#story-location-region`).
+    * Sidebar **Nearby Presence** (NPC spans and Creature rows), **Travel Pathways** (all open, risky, and locked destinations), and **Companions** (appearance paragraph + perks).
+    * Action Deck **Focus Mode** (entity chips, panel headers, and single-action travel/creature/NPC tiles via `makeActionTile`), **Lists Mode** (entity `<summary>` headers and single-action entity cards), and **Next Steps** cards.
+    * Dialogue modal speaker header (`#dialogue-speaker-name`), Travel confirmation destination header (`#modal-dest-name`), and **World Map** node hover tooltips (`showMapNodeTooltip()` + widened `.map-hover-tooltip` and `.gm-ui-tooltip` for comfortable paragraph reading).
+* **Verification & Live Deploy**:
+  * Added **Test 13** in `tests/beyond_shore_tests.js` (`13/13`) covering `buildEntityLookTooltip()` and every in-combat and out-of-combat hover surface with zero native `title=` attributes.
+  * Passed uniform CRLF & `0` em-dash hygiene checks, all **10 source test suites** + embedded sync (`npm test`), all **9 minified dist suites** (`npm run build`), and deployed live to Cloudflare Workers (`https://browser-rpg.forfriends-abrm.workers.dev`).
+
+### Session 66 - 2026-12-02 (Order-Independent Timed Quest Completion Fix + Deadline Safeguard & Save Self-Healing)
+* **Collaborator / Model**: User & Antigravity (diagnosed from real player save `rpg_save_beyond_shore_Rocco (2).json`)
+* **Root Cause**: `evt_bs_timed4_done` in `content/campaigns/beyond_shore/world/events.json` only listened for `bs_gilman_ledger_found` with `flagsAll: ["bs_gilman_raid_survived"]`. Cracking the Gilman House safe *before* surviving the Midnight Raid left both objectives checked off without completing the quest, causing the 24-hour deadline to fail it. The same one-way trigger also existed on `evt_bs_lucid2_complete` (`quest_bs_moral_lucid_02_federal`).
+* **Campaign Fix (`content/campaigns/beyond_shore/world/events.json`)**:
+  * Added symmetric completion events (`evt_bs_timed4_done_raid`, `evt_bs_timed4_done_on_start`, `evt_bs_lucid2_complete_cache`, `evt_bs_lucid2_done_on_start`, `105` events total) so both quests complete cleanly regardless of objective order.
+* **Engine Safeguards (`index.html`)**:
+  * `quest_deadline` handler now checks whether all required (non-optional) objectives are already completed before failing a timed quest, completing it instead of failing it.
+  * `reconcileActiveQuestObjectives()` automatically self-heals existing saves where a timed quest was marked `failed: true` despite every required objective already being completed (verified directly against `rpg_save_beyond_shore_Rocco (2).json`: flips `quest_bs_timed_04_gilman_escape` to Completed and awards `+230 XP`, `+90 Dollars`, and `item_bs_silvered_revolver`).
+* **Verification & Live Deploy**:
+  * Extended Test 12 in `tests/beyond_shore_tests.js` (`12/12`), regenerated base-91 embedded content (`136` files), passed uniform CRLF & `0` em-dash checks, all **10 source test suites** (`npm test`), all **9 minified dist suites** (`npm run build`), and deployed live to Cloudflare Workers.
+
 ### Session 65 - 2026-12-02 (Modular Per-Campaign Defeat & Permanent-Death Messages Across All 5 Campaigns)
 * **Collaborator / Model**: User & Antigravity
 * **Engine Upgrade (`index.html`)**:
