@@ -8,6 +8,29 @@
 
 ## 📜 Chronological AI & Developer Hand-Off Log
 
+### Session 69 - 2026-12-03 (Companion Dialogue Bug: Clara Could Not Take the Marsh Ledger)
+* **Collaborator / Model**: User & Antigravity (diagnosed from real player save `rpg_save_beyond_shore_Rocco (3).json`)
+* **Root Cause**: `getNpcsAt()` correctly hides recruited companions from a location's NPC list, but the Speak with action was only generated from that list. A recruited companion therefore had no way to be talked to, so `dlg_bs_comp_clara` turn-in `turnin_press` (`quest_bs_side_06_press_story`) was unreachable once Clara joined the party.
+* **Engine Fix (`index.html`)**: `getContextualActionGroups()` now adds an `act_talk_<npcId>` Speak with action for every living companion (grouped under the person, unless an authored action already opens that tree).
+* **Silver Key (`quest_bs_main_04_silver_key`)**: verified not bugged; both halves in the pack only need joining (Craft/Inventory combine), then travel to the Sunken Causeway.
+* **Verification**: Added Test 14 in `tests/beyond_shore_tests.js` (`14/14`).
+
+### Session 68 - 2026-12-03 (Hand-Crafted Descriptive Visual Paragraphs for All 302 Places, Creatures, and People Across All 5 Campaigns)
+* **Collaborator / Model**: User & Antigravity
+* **Engine Update (`index.html`)**:
+  * Updated `buildEntityLookTooltip("place", ...)` and `showMapNodeTooltip()` so locations also prefer a dedicated `"appearance"` visual paragraph field (matching creatures and characters) while seamlessly falling back to `narrative.overview` / `description`.
+* **Campaign Content (`content/campaigns/*/world/{locations,creatures,characters}.json`)**:
+  * Authored vivid, setting-authentic 2-to-4-sentence `"appearance"` paragraphs (`241-380` chars each, zero Unicode em/en dashes, zero cross-campaign terminology leaks, all existing fields preserved untouched) for **all 302 entities across all 5 campaigns**:
+    * `tutorial`: 5 locations, 4 creatures, 4 characters (`13` entities)
+    * `northern_realms`: 25 locations, 10 creatures, 17 characters (`52` entities)
+    * `ashen_ledger`: 36 locations, 19 creatures, 27 characters (`82` entities)
+    * `vermin`: 22 locations, 5 creatures, 6 characters (`33` entities)
+    * `beyond_shore`: 52 locations, 32 creatures, 38 characters (`122` entities)
+* **Verification & Live Deploy**:
+  * Regenerated `index.html` Base-91 `EMBEDDED_CONTENT` (`136` files, `453,190` packed chars).
+  * Expanded Test 13 in `tests/beyond_shore_tests.js` (`13/13`) to assert 100% `appearance` coverage (`>= 160` chars, `0` em/en dashes) across all 5 campaigns plus in-combat and out-of-combat tooltip rendering.
+  * Passed hygiene checks (uniform CRLF, `0` em dashes), all **10 source test suites** + embedded sync (`npm test`), all **9 minified dist suites** (`npm run build`), and deployed live to Cloudflare Workers (`https://browser-rpg.forfriends-abrm.workers.dev`).
+
 ### Session 67 - 2026-12-03 (Descriptive Hover Paragraphs for Places, Creatures, and People In & Out of Combat)
 * **Collaborator / Model**: User & Antigravity
 * **Engine Upgrade (`index.html`)**:

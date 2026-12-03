@@ -1,1 +1,1876 @@
-{"creatures":[{"id":"cr_bs_alley_bruiser","name":"French Hill Cult Ruffian","category":"humanoid","role":"bruiser","tier":1,"level":1,"maxHealth":20,"armorClass":11,"morale":10,"xpReward":48,"lootTableId":"lt_bs_cult_ruffian","description":"A gaunt tenement dock-hand wearing a copper fish-pin beneath his wool collar, wielding a lead-weighted cosh.","actions":[{"name":"Weighted Cosh","damage":"1d6+2","attackBonus":3,"damageType":"bludgeoning","description":"swings a lead-filled truncheon at your ribs"},{"name":"Rusted Razor","damage":"1d4+2","attackBonus":3,"damageType":"slashing","status":{"id":"bleeding","rounds":2,"value":2},"description":"slashes across your forearm with a rusted straight razor"}],"vitals":{"health":20,"maxHealth":20,"stamina":16,"maxStamina":16,"morale":10},"respawnHours":18,"vulnerabilities":["piercing"]},{"id":"cr_bs_marsh_lookout","name":"Innsmouth Turnpike Lookout","category":"humanoid","role":"ranged","tier":1,"level":2,"maxHealth":22,"armorClass":12,"morale":11,"xpReward":58,"lootTableId":"lt_bs_marsh_lookout","description":"A flat-eyed coast scout huddled behind marsh reeds with a rusted sawed-off shotgun and damp shells.","actions":[{"name":"Buckshot Blast","damage":"1d8+2","attackBonus":3,"damageType":"piercing","description":"fires a roaring blast of coarse buckshot through the fog"},{"name":"Cold Stare","damage":"1d4+1","attackBonus":2,"damageType":"psychic","status":{"id":"frightened","rounds":1,"value":1},"description":"locks unblinking, fish-pale eyes onto yours"}],"vitals":{"health":22,"maxHealth":22,"stamina":20,"maxStamina":20,"morale":11},"respawnHours":18,"vulnerabilities":["fire"]},{"id":"cr_bs_tenement_fanatic","name":"Esoteric Street Acolyte","category":"humanoid","role":"caster","tier":1,"level":2,"maxHealth":24,"armorClass":12,"morale":12,"xpReward":65,"lootTableId":"lt_bs_street_acolyte","description":"A feverish cellar-pamphleteer muttering wet syllables from tattered mimeographed sheets.","actions":[{"name":"Drowned Whisper","damage":"1d6+2","attackBonus":3,"damageType":"psychic","status":{"id":"confused","rounds":2,"value":1},"description":"hisses discordant R'lyeh syllables that rattle your skull"},{"name":"Bronze Knife","damage":"1d6+1","attackBonus":2,"damageType":"slashing","description":"stabs wildly with a curved green-bronze knife"}],"vitals":{"health":24,"maxHealth":24,"stamina":20,"maxStamina":20,"morale":12},"respawnHours":18,"resistances":["psychic"],"vulnerabilities":["radiant"]},{"id":"cr_bs_rabid_stray","name":"Cemetery Carrion-Hound","category":"beast","role":"skirmisher","tier":1,"level":2,"maxHealth":21,"armorClass":12,"morale":9,"xpReward":54,"lootTableId":"lt_bs_carrion_hound","description":"A mangy, pale-muzzled mongrel driven half-mad by gnawing around Christchurch crypt vents.","actions":[{"name":"Jagged Snap","damage":"1d6+2","attackBonus":4,"damageType":"piercing","status":{"id":"bleeding","rounds":2,"value":2},"description":"lunges low to clamp onto your boot and calf"},{"name":"Grave-Rot Bite","damage":"1d4+2","attackBonus":3,"damageType":"acid","status":{"id":"poisoned","rounds":2,"value":2},"description":"tears skin with foul, septic fangs"}],"vitals":{"health":21,"maxHealth":21,"stamina":20,"maxStamina":20,"morale":9},"respawnHours":18,"vulnerabilities":["fire"]},{"id":"cr_bs_crypt_ghoul","name":"Christchurch Tunnel Ghoul","category":"undead","role":"skirmisher","tier":2,"level":4,"maxHealth":38,"armorClass":13,"morale":13,"xpReward":105,"lootTableId":"lt_bs_crypt_ghoul","description":"A rubbery, canine-faced subterranean scavenger with mud-caked claws, straight out of Richard Pickman's forbidden canvases.","actions":[{"name":"Charnel Claws","damage":"1d8+3","attackBonus":5,"damageType":"slashing","status":{"id":"bleeding","rounds":2,"value":2},"description":"rakes across your coat with filthy hooked claws"},{"name":"Sepulchral Gibber","damage":"1d6+2","attackBonus":4,"damageType":"psychic","status":{"id":"frightened","rounds":2,"value":1},"description":"emits a wet, half-human chattering laugh from the bone-pile"}],"vitals":{"health":38,"maxHealth":38,"stamina":28,"maxStamina":28,"morale":13},"respawnHours":18,"resistances":["necrotic"],"vulnerabilities":["fire","radiant"]},{"id":"cr_bs_ghoul_stalker","name":"Pickman Warren Stalker","category":"undead","role":"assassin","tier":2,"level":5,"maxHealth":44,"armorClass":14,"morale":14,"xpReward":125,"lootTableId":"lt_bs_crypt_ghoul","description":"A lean, pale tunnel hunter that drops silently from brick arches to sever hamstrings before dragging prey underground.","actions":[{"name":"Hamstring Rake","damage":"2d6+3","attackBonus":6,"damageType":"slashing","status":{"id":"bleeding","rounds":3,"value":3},"description":"drops from the brickwork to slash behind your knees"},{"name":"Septic Bite","damage":"1d8+3","attackBonus":5,"damageType":"necrotic","status":{"id":"poisoned","rounds":2,"value":3},"description":"snaps jagged yellow teeth into your shoulder"}],"vitals":{"health":44,"maxHealth":44,"stamina":32,"maxStamina":32,"morale":14},"respawnHours":18,"resistances":["necrotic","frost"],"vulnerabilities":["fire","radiant"]},{"id":"cr_bs_smuggler_gunman","name":"Coldwater Cove Bootlegger","category":"humanoid","role":"ranged","tier":2,"level":3,"maxHealth":32,"armorClass":13,"morale":12,"xpReward":85,"lootTableId":"lt_bs_smuggler_gunman","description":"A rain-slicked Marsh Syndicate rifleman defending contraband crates along the limestone sea-caves.","actions":[{"name":"Lever-Carbine Shot","damage":"1d10+2","attackBonus":5,"damageType":"piercing","description":"cracks off a sharp rifle round across the wet cavern"},{"name":"Gaff Hook Swing","damage":"1d6+3","attackBonus":4,"damageType":"piercing","status":{"id":"bleeding","rounds":2,"value":2},"description":"hooks a heavy iron fish-gaff at your chest"}],"vitals":{"health":32,"maxHealth":32,"stamina":24,"maxStamina":24,"morale":12},"respawnHours":18,"vulnerabilities":["fire","storm"]},{"id":"cr_bs_innsmouth_hybrid","name":"Innsmouth Gill-Touched Thug","category":"aberration","role":"bruiser","tier":2,"level":4,"maxHealth":42,"armorClass":13,"morale":14,"xpReward":110,"lootTableId":"lt_bs_innsmouth_hybrid","description":"A stoop-shouldered townsman with bulging unblinking eyes, creased neck-slits, and inhuman harbor-brawler strength.","actions":[{"name":"Webbed Strangle-Grip","damage":"1d10+3","attackBonus":5,"damageType":"bludgeoning","description":"slams clammy, iron-strong hands around your coat and throat"},{"name":"Rusty Harpoon-Iron","damage":"1d8+3","attackBonus":5,"damageType":"piercing","status":{"id":"bleeding","rounds":2,"value":2},"description":"jabs a salt-pitted boat iron straight at your midsection"}],"vitals":{"health":42,"maxHealth":42,"stamina":28,"maxStamina":28,"morale":14},"respawnHours":18,"resistances":["frost"],"vulnerabilities":["storm","radiant"]},{"id":"cr_bs_dagon_acolyte","name":"Order of Dagon Chanter","category":"humanoid","role":"caster","tier":2,"level":5,"maxHealth":40,"armorClass":13,"morale":15,"xpReward":130,"lootTableId":"lt_bs_dagon_acolyte","description":"A green-robed cultist wearing a tiered lead tiara, swinging a steaming salt-censer while intoning the Oaths of Dagon.","actions":[{"name":"Brine-Curse Chant","damage":"2d6+2","attackBonus":5,"damageType":"frost","status":{"id":"chilled","rounds":2,"value":2},"description":"chants wet syllables that fill your lungs with icy sea-spray"},{"name":"Abyssal Dread","damage":"1d8+3","attackBonus":5,"damageType":"psychic","status":{"id":"frightened","rounds":2,"value":1},"description":"raises a green tiara that twists your thoughts toward black depths"}],"vitals":{"health":40,"maxHealth":40,"stamina":32,"maxStamina":32,"morale":15},"respawnHours":18,"resistances":["frost","psychic"],"vulnerabilities":["storm","radiant"]},{"id":"cr_bs_refinery_guard","name":"Marsh Foundry Enforcer","category":"humanoid","role":"tank","tier":2,"level":5,"maxHealth":52,"armorClass":15,"morale":14,"xpReward":140,"lootTableId":"lt_bs_refinery_guard","description":"A burly smelter wearing riveted leather aprons and carrying a trench shotgun beside molten electrum vats.","actions":[{"name":"Riot-Gun Blast","damage":"2d6+3","attackBonus":6,"damageType":"piercing","description":"unloads a thunderous 12-gauge blast from the catwalk"},{"name":"Molten Tongs Strike","damage":"1d8+4","attackBonus":5,"damageType":"fire","status":{"id":"burning","rounds":2,"value":2},"description":"swings glowing iron crucible-tongs straight at your face"}],"vitals":{"health":52,"maxHealth":52,"stamina":32,"maxStamina":32,"morale":14},"respawnHours":18,"resistances":["fire"],"vulnerabilities":["storm","acid"]},{"id":"cr_bs_deep_one","name":"Deep One Reef-Hunter","category":"aberration","role":"skirmisher","tier":3,"level":6,"maxHealth":58,"armorClass":15,"morale":16,"xpReward":175,"lootTableId":"lt_bs_deep_one","description":"A glossy green-grey amphibious humanoid with glistening gills, webbed talons, and pale batrachian eyes rising straight out of the Atlantic swell.","actions":[{"name":"Barnacle-Barbed Spear","damage":"2d6+4","attackBonus":7,"damageType":"piercing","status":{"id":"bleeding","rounds":2,"value":3},"description":"thrusts a green-bronze reef spear with terrifying underwater speed"},{"name":"Ichor Slash","damage":"1d10+4","attackBonus":7,"damageType":"acid","status":{"id":"corroded","rounds":2,"value":2},"description":"rakes talons dripping with caustic abyssal slime"}],"vitals":{"health":58,"maxHealth":58,"stamina":36,"maxStamina":36,"morale":16},"respawnHours":18,"resistances":["frost","piercing"],"vulnerabilities":["storm","radiant"]},{"id":"cr_bs_deep_one_warden","name":"Y'ha-nthlei Coral-Armored Warden","category":"aberration","role":"tank","tier":3,"level":8,"maxHealth":78,"armorClass":17,"morale":18,"xpReward":235,"lootTableId":"lt_bs_deep_one_elite","description":"An ancient towering Deep One clad in fused black coral and sea-gold plates, wielding an electrum halberd.","actions":[{"name":"Electrum Halberd Cleave","damage":"2d8+5","attackBonus":8,"damageType":"slashing","description":"sweeps a heavy sea-gold halberd through the phosphorescent gloom"},{"name":"Pressure Surge","damage":"2d6+4","attackBonus":8,"damageType":"frost","status":{"id":"chilled","rounds":2,"value":3},"description":"slams the flagstones, sending a bone-crushing wave of icy tide outward"}],"vitals":{"health":78,"maxHealth":78,"stamina":44,"maxStamina":44,"morale":18},"respawnHours":18,"resistances":["frost","slashing","piercing"],"vulnerabilities":["storm","radiant"]},{"id":"cr_bs_abyssal_cantor","name":"Hydra Tide-Cantor","category":"aberration","role":"caster","tier":3,"level":8,"maxHealth":66,"armorClass":15,"morale":18,"xpReward":220,"lootTableId":"lt_bs_deep_one_elite","description":"An elder Deep One shaman draped in glowing kelp, projecting sub-audible sonar shrieks that crack diving glass.","actions":[{"name":"Sub-Audible Sonar","damage":"2d8+4","attackBonus":8,"damageType":"psychic","status":{"id":"confused","rounds":2,"value":1},"description":"emits a resonant underwater boom that rattles your inner ear"},{"name":"Freezing Undertow","damage":"2d6+5","attackBonus":7,"damageType":"frost","status":{"id":"chilled","rounds":2,"value":3},"description":"whips freezing abyssal current around your knees"}],"vitals":{"health":66,"maxHealth":66,"stamina":44,"maxStamina":44,"morale":18},"respawnHours":18,"resistances":["frost","psychic"],"vulnerabilities":["storm","radiant"]},{"id":"cr_bs_bilge_spawn","name":"Shipwreck Polyps & Barnacle-Spawn","category":"aberration","role":"bruiser","tier":3,"level":7,"maxHealth":64,"armorClass":14,"morale":16,"xpReward":195,"lootTableId":"lt_bs_deep_one","description":"A creeping mass of pale sea-tentacles and rust-eaten bone clinging to the flooded ribs of the yacht Alert.","actions":[{"name":"Rusted Tentacle Lash","damage":"2d6+4","attackBonus":7,"damageType":"bludgeoning","status":{"id":"bleeding","rounds":2,"value":2},"description":"whips barnacle-crusted tendrils out of the black bilge"},{"name":"Acidic Brine Spray","damage":"2d6+3","attackBonus":7,"damageType":"acid","status":{"id":"corroded","rounds":2,"value":3},"description":"squirts blinding caustic seawater across your gear"}],"vitals":{"health":64,"maxHealth":64,"stamina":40,"maxStamina":40,"morale":16},"respawnHours":18,"resistances":["piercing","frost"],"vulnerabilities":["fire","storm"]},{"id":"cr_bs_dunwich_kin","name":"Hill-Hollow Whateley Kin","category":"humanoid","role":"bruiser","tier":2,"level":4,"maxHealth":40,"armorClass":12,"morale":13,"xpReward":105,"lootTableId":"lt_bs_dunwich_kin","description":"A gaunt backwoods recluse carrying a rusty deer-rifle and pockets full of carved bone charms.","actions":[{"name":"Hill-Rifle Crack","damage":"1d10+3","attackBonus":5,"damageType":"piercing","description":"fires a heavy soft-lead slug from behind a stone wall"},{"name":"Hexed Pitchfork","damage":"1d8+3","attackBonus":5,"damageType":"piercing","status":{"id":"bleeding","rounds":2,"value":2},"description":"jabs a soot-smeared hayfork straight at your chest"}],"vitals":{"health":40,"maxHealth":40,"stamina":28,"maxStamina":28,"morale":13},"respawnHours":18,"vulnerabilities":["fire"]},{"id":"cr_bs_whippoorwill_flock","name":"Soul-Catching Whippoorwill Swarm","category":"beast","role":"skirmisher","tier":2,"level":5,"maxHealth":44,"armorClass":15,"morale":14,"xpReward":135,"lootTableId":"lt_bs_dunwich_kin","description":"Dozens of midnight hill-birds shrieking in synchronized cadence, diving with unnatural malice whenever blood spills.","actions":[{"name":"Frenzied Beak-Storm","damage":"2d6+2","attackBonus":6,"damageType":"piercing","status":{"id":"bleeding","rounds":2,"value":2},"description":"engulfs your head in flapping dark wings and tearing beaks"},{"name":"Death-Watch Cadence","damage":"1d8+3","attackBonus":6,"damageType":"psychic","status":{"id":"frightened","rounds":2,"value":1},"description":"screams in hypnotic rhythm timed straight to your heartbeat"}],"vitals":{"health":44,"maxHealth":44,"stamina":32,"maxStamina":32,"morale":14},"respawnHours":18,"resistances":["bludgeoning"],"vulnerabilities":["fire","storm"]},{"id":"cr_bs_blight_husk","name":"Grey-Ash Blasted Husk","category":"aberration","role":"bruiser","tier":3,"level":6,"maxHealth":62,"armorClass":14,"morale":17,"xpReward":180,"lootTableId":"lt_bs_blight_husk","description":"A brittle, decolorized farmstead beast or surveyor drained grey by the Gardner well, glowing violet inside its cracked ribs.","actions":[{"name":"Desiccating Grasp","damage":"2d6+4","attackBonus":7,"damageType":"necrotic","description":"clutches your sleeve, turning leather brittle and grey on contact"},{"name":"Prismatic Ash-Burst","damage":"2d6+3","attackBonus":7,"damageType":"psychic","status":{"id":"confused","rounds":2,"value":1},"description":"exhales a choking cloud of shimmering nameless color"}],"vitals":{"health":62,"maxHealth":62,"stamina":36,"maxStamina":36,"morale":17},"respawnHours":18,"resistances":["necrotic","piercing"],"vulnerabilities":["radiant","fire"]},{"id":"cr_bs_colour_wisp","name":"Drifting Colour-Tendril","category":"aberration","role":"caster","tier":3,"level":8,"maxHealth":68,"armorClass":16,"morale":20,"xpReward":235,"lootTableId":"lt_bs_colour_wisp","description":"A luminous, nameless shimmer floating inches above the ash; bullets pass half-through it while its touch saps living vitality.","actions":[{"name":"Spectrum Drain","damage":"2d8+4","attackBonus":8,"damageType":"necrotic","status":{"id":"corroded","rounds":2,"value":3},"description":"coils an impossible hue around your wrist, draining warmth and color"},{"name":"Chromatic Vertigo","damage":"2d6+4","attackBonus":8,"damageType":"psychic","status":{"id":"frightened","rounds":2,"value":1},"description":"flashes a tint no earthly eye evolved to behold"}],"vitals":{"health":68,"maxHealth":68,"stamina":44,"maxStamina":44,"morale":20},"respawnHours":18,"resistances":["piercing","slashing"],"vulnerabilities":["radiant","storm"],"immune":["bleeding","poisoned"]},{"id":"cr_bs_migo_scout","name":"Mi-Go Winged Harvester","category":"aberration","role":"skirmisher","tier":3,"level":6,"maxHealth":56,"armorClass":15,"morale":16,"xpReward":180,"lootTableId":"lt_bs_migo","description":"A pinkish, five-foot crustacean fungus with membranous bat-wings and a pulsing convoluted head-mass buzzing in rough English.","actions":[{"name":"Chitin Pincer-Grip","damage":"2d6+4","attackBonus":7,"damageType":"slashing","status":{"id":"bleeding","rounds":2,"value":2},"description":"swoops low with serrated crab-like foreclaws"},{"name":"Yuggoth Shock-Prod","damage":"2d6+4","attackBonus":7,"damageType":"storm","status":{"id":"shocked","rounds":2,"value":2},"description":"jabs a humming black-alloy surgical rod into your side"}],"vitals":{"health":56,"maxHealth":56,"stamina":36,"maxStamina":36,"morale":16},"respawnHours":18,"resistances":["frost","psychic"],"vulnerabilities":["acid","fire"]},{"id":"cr_bs_migo_surgeon","name":"Mi-Go Cylinder Technologist","category":"aberration","role":"caster","tier":3,"level":8,"maxHealth":72,"armorClass":16,"morale":18,"xpReward":240,"lootTableId":"lt_bs_migo_elite","description":"A towering pale Yuggoth specialist armed with violet induction lenses and chilled surgical saws for brain extraction.","actions":[{"name":"Induction Arc-Beam","damage":"2d8+5","attackBonus":8,"damageType":"storm","status":{"id":"shocked","rounds":2,"value":3},"description":"focuses a blistering ninth-world lightning arc from its emitter"},{"name":"Nerve-Numb Mist","damage":"2d6+4","attackBonus":8,"damageType":"frost","status":{"id":"chilled","rounds":2,"value":2},"description":"vents freezing anesthetic gas from a copper tank"}],"vitals":{"health":72,"maxHealth":72,"stamina":44,"maxStamina":44,"morale":18},"respawnHours":18,"resistances":["frost","psychic","piercing"],"vulnerabilities":["acid","fire"]},{"id":"cr_bs_nightgaunt","name":"Faceless Nightgaunt","category":"aberration","role":"assassin","tier":3,"level":7,"maxHealth":64,"armorClass":16,"morale":18,"xpReward":210,"lootTableId":"lt_bs_nightgaunt","description":"A slick, ink-black horned flyer with a blank smooth face and barbed tail that drops in utter silence from the clouds.","actions":[{"name":"Silent Dive-Clutch","damage":"2d8+4","attackBonus":8,"damageType":"bludgeoning","status":{"id":"frightened","rounds":2,"value":1},"description":"plummets without a sound to hoist you by the collar"},{"name":"Barbed Tail Lash","damage":"2d6+4","attackBonus":7,"damageType":"piercing","status":{"id":"bleeding","rounds":2,"value":3},"description":"whips a rubbery spiked tail across your face"}],"vitals":{"health":64,"maxHealth":64,"stamina":40,"maxStamina":40,"morale":18},"respawnHours":18,"resistances":["necrotic","frost"],"vulnerabilities":["radiant","storm"]},{"id":"cr_bs_lesser_shoggoth","name":"Protoplasmic Shoggoth-Offshoot","category":"aberration","role":"tank","tier":4,"level":10,"maxHealth":96,"armorClass":15,"morale":22,"xpReward":310,"lootTableId":"lt_bs_shoggoth","description":"A rolling ten-foot boulder of iridescent black slime erupting with temporary green eyes and piping \"Tekeli-li!\" Ordinary bullets sink uselessly into its jelly.","actions":[{"name":"Crushing Pseudopod","damage":"3d6+5","attackBonus":9,"damageType":"bludgeoning","description":"slams a ton of boiling black protoplasm straight down onto your guard"},{"name":"Engulfing Slime","damage":"2d8+4","attackBonus":9,"damageType":"acid","status":{"id":"corroded","rounds":3,"value":3},"description":"splashes searing digestive tar across your armor"}],"vitals":{"health":96,"maxHealth":96,"stamina":52,"maxStamina":52,"morale":22},"respawnHours":18,"resistances":["bludgeoning","frost"],"vulnerabilities":["fire","storm"],"immune":["piercing","slashing","bleeding","poisoned","frightened"]},{"id":"cr_bs_star_spawn_warden","name":"Lesser Star-Spawn of R'lyeh","category":"aberration","role":"bruiser","tier":4,"level":11,"maxHealth":104,"armorClass":17,"morale":22,"xpReward":340,"lootTableId":"lt_bs_star_spawn","description":"A twelve-foot winged, octopus-headed horror stepping effortlessly across tilted cyclopean basalt, radiating mind-bending gravity.","actions":[{"name":"Cyclopean Talon-Sweep","damage":"3d6+6","attackBonus":10,"damageType":"slashing","status":{"id":"bleeding","rounds":2,"value":3},"description":"slashes downward with dripping green basalt talons"},{"name":"Dreaming Static","damage":"2d8+5","attackBonus":10,"damageType":"psychic","status":{"id":"frightened","rounds":2,"value":1},"description":"broadcasts nightmare visions of a drowned cosmic skyline"}],"vitals":{"health":104,"maxHealth":104,"stamina":56,"maxStamina":56,"morale":22},"respawnHours":18,"resistances":["piercing","slashing","frost","psychic"],"vulnerabilities":["radiant","fire","storm"]},{"id":"cr_bs_rlyeh_acolyte","name":"Tide-Born Choir Hierophant","category":"aberration","role":"caster","tier":4,"level":11,"maxHealth":88,"armorClass":16,"morale":22,"xpReward":325,"lootTableId":"lt_bs_star_spawn","description":"An ancient immortal priest fused halfway with green R'lyeh coral, chanting the Five-Tide liturgy atop the Sunken Threshold.","actions":[{"name":"Non-Euclidean Bolt","damage":"3d6+5","attackBonus":10,"damageType":"psychic","status":{"id":"confused","rounds":2,"value":1},"description":"bends light around an impossible corner straight into your temples"},{"name":"R'lyeh Maelstrom","damage":"2d8+6","attackBonus":9,"damageType":"frost","status":{"id":"chilled","rounds":2,"value":3},"description":"calls a freezing pillar of black brine out of the wet flagstones"}],"vitals":{"health":88,"maxHealth":88,"stamina":56,"maxStamina":56,"morale":22},"respawnHours":18,"resistances":["frost","psychic","necrotic"],"vulnerabilities":["radiant","storm"]},{"id":"cr_bs_boss_ghoul_lord","name":"The Charnel Ghoul-Lord of Christchurch","category":"undead","role":"boss","tier":3,"level":6,"maxHealth":86,"armorClass":15,"morale":18,"xpReward":280,"lootTableId":"lt_bs_boss_ghoul_lord","description":"An ancient crowned tunnel-king painted in Pickman's final lost canvas, draped in tattered Victorian velvet and dripping bone-rot.","actions":[{"name":"Sovereign Rending Claws","damage":"2d8+4","attackBonus":7,"damageType":"slashing","status":{"id":"bleeding","rounds":3,"value":3},"description":"tears savagely through coat and flesh with blackened claws"},{"name":"Catacomb Howl","damage":"2d6+4","attackBonus":7,"damageType":"psychic","status":{"id":"frightened","rounds":2,"value":1},"description":"releases a chilling underground shriek that echoes across Arkham's drains"},{"name":"Sepulchral Gorge","damage":"2d6+3","attackBonus":7,"damageType":"necrotic","status":{"id":"poisoned","rounds":2,"value":3},"description":"bites deeply with grave-tainted jaws"}],"vitals":{"health":86,"maxHealth":86,"stamina":36,"maxStamina":36,"morale":18},"respawnHours":0,"isBoss":true,"resistances":["necrotic","frost"],"vulnerabilities":["fire","radiant"]},{"id":"cr_bs_boss_marsh_overseer","name":"Barnabas Marsh, Crucible Overseer","category":"aberration","role":"boss","tier":3,"level":6,"maxHealth":92,"armorClass":16,"morale":18,"xpReward":300,"lootTableId":"lt_bs_boss_marsh","description":"A towering half-transformed scion of Obed Marsh wearing riveted foundry armor, an electrum gorget, and a custom brass riot-cannon.","actions":[{"name":"Electrum Riot-Volley","damage":"2d8+5","attackBonus":8,"damageType":"piercing","description":"blasts a wide spread of hot electrum slugs down the foundry floor"},{"name":"Crucible Slag-Splash","damage":"2d8+4","attackBonus":7,"damageType":"fire","status":{"id":"burning","rounds":2,"value":3},"description":"tips a ladle of white-hot smelting slag across your path"},{"name":"Oath of the Deep","damage":"2d6+4","attackBonus":7,"damageType":"frost","status":{"id":"frightened","rounds":2,"value":1},"description":"roars the Third Oath of Dagon as his neck-gills flare wide"}],"vitals":{"health":92,"maxHealth":92,"stamina":36,"maxStamina":36,"morale":18},"respawnHours":0,"isBoss":true,"resistances":["fire","frost"],"vulnerabilities":["storm","radiant"]},{"id":"cr_bs_boss_dagon_priest","name":"High Priest of Mother Hydra","category":"aberration","role":"boss","tier":4,"level":10,"maxHealth":128,"armorClass":17,"morale":22,"xpReward":460,"lootTableId":"lt_bs_boss_hydra_priest","description":"An immense ten-foot Deep One arch-priest crowned in a towering Y'ha-nthlei tiara and gripping an electrum trident inside Mother Hydra's Shrine.","actions":[{"name":"Trident of the Abyss","damage":"3d8+5","attackBonus":10,"damageType":"frost","status":{"id":"chilled","rounds":2,"value":3},"description":"impales the water with a three-pronged sea-gold trident charged with freezing depth"},{"name":"Hymn of Devil Reef","damage":"2d8+6","attackBonus":9,"damageType":"psychic","status":{"id":"frightened","rounds":2,"value":1},"description":"chants in subterranean harmonies that make blood trickle beneath your ears"},{"name":"Crushing Surge","damage":"2d10+5","attackBonus":9,"damageType":"bludgeoning","description":"commands a wall of pressurized ocean water straight into your chest"}],"vitals":{"health":128,"maxHealth":128,"stamina":52,"maxStamina":52,"morale":22},"respawnHours":0,"isBoss":true,"resistances":["frost","piercing","psychic"],"vulnerabilities":["storm","radiant"]},{"id":"cr_bs_boss_dunwich_horror","name":"The Dunwich Horror (Whateley's Twin)","category":"aberration","role":"boss","tier":4,"level":9,"maxHealth":132,"armorClass":16,"morale":22,"xpReward":450,"lootTableId":"lt_bs_boss_dunwich_horror","description":"A mountain-sized, half-invisible monstrosity of rope-like tentacles, green eyes, and an echoing human-like face screaming across Sentinel Hill. Expose and sear it with Powder of Ibn-Ghazi, fire, and radiance!","actions":[{"name":"Unseen Tentacle-Slam","damage":"3d8+5","attackBonus":9,"damageType":"bludgeoning","description":"smashes invisible elephantine tendrils down onto the standing stones"},{"name":"Outer-Sphere Shriek","damage":"2d8+5","attackBonus":9,"damageType":"psychic","status":{"id":"frightened","rounds":2,"value":1},"description":"wails \"Father! Yog-Sothoth!\" in a voice that shakes the hillside"},{"name":"Acrid Ichor Torrent","damage":"2d8+4","attackBonus":9,"damageType":"acid","status":{"id":"corroded","rounds":2,"value":3},"description":"sprays burning greenish-yellow sap from dozen snapping mouths"}],"vitals":{"health":132,"maxHealth":132,"stamina":48,"maxStamina":48,"morale":22},"respawnHours":0,"isBoss":true,"resistances":["piercing","slashing","necrotic"],"vulnerabilities":["radiant","fire"],"immune":["poisoned"]},{"id":"cr_bs_boss_colour_entity","name":"The Prismatic Colour from the Well","category":"aberration","role":"boss","tier":4,"level":10,"maxHealth":124,"armorClass":17,"morale":24,"xpReward":475,"lootTableId":"lt_bs_boss_colour_entity","description":"A towering column of living, nameless brilliance swirling out of the Gardner meteor crater, bending air and draining all color from earthly flesh.","actions":[{"name":"Chromatic Siphon","damage":"3d8+5","attackBonus":10,"damageType":"necrotic","status":{"id":"corroded","rounds":2,"value":3},"description":"lashes brilliant violet-grey filaments that turn skin dry and brittle"},{"name":"Blinding Refraction","damage":"2d8+6","attackBonus":10,"damageType":"psychic","status":{"id":"confused","rounds":2,"value":1},"description":"explodes in colors outside the human spectrum, scrambling sight and balance"},{"name":"Meteor Ash-Wave","damage":"2d8+5","attackBonus":9,"damageType":"fire","status":{"id":"burning","rounds":2,"value":3},"description":"superheats vitrified Heath-Glass shards across the crater rim"}],"vitals":{"health":124,"maxHealth":124,"stamina":52,"maxStamina":52,"morale":24},"respawnHours":0,"isBoss":true,"resistances":["piercing","slashing","frost"],"vulnerabilities":["radiant","storm"],"immune":["bleeding","poisoned","frightened"]},{"id":"cr_bs_boss_migo_overseer","name":"The Buzzing Archon of Yuggoth","category":"aberration","role":"boss","tier":4,"level":10,"maxHealth":126,"armorClass":17,"morale":22,"xpReward":470,"lootTableId":"lt_bs_boss_migo_overseer","description":"An elder crystalline-winged Mi-Go commander hovering above Prof. Hale's brain cylinder, armed with a twin-coil Yuggoth Induction Lance.","actions":[{"name":"Yuggoth Induction Beam","damage":"3d8+5","attackBonus":10,"damageType":"storm","status":{"id":"shocked","rounds":2,"value":3},"description":"fires a roaring purple-white arc of alien lightning across the cylinder vault"},{"name":"Surgical Pincer-Flurry","damage":"2d8+6","attackBonus":10,"damageType":"slashing","status":{"id":"bleeding","rounds":2,"value":3},"description":"strikes rapidly with chilled nickel-alloy surgical blades"},{"name":"Ninth-World Static","damage":"2d6+5","attackBonus":9,"damageType":"psychic","status":{"id":"confused","rounds":2,"value":1},"description":"drones at a pitch that turns human speech into insectile buzzes"}],"vitals":{"health":126,"maxHealth":126,"stamina":52,"maxStamina":52,"morale":22},"respawnHours":0,"isBoss":true,"resistances":["frost","psychic","storm"],"vulnerabilities":["acid","fire"]},{"id":"cr_bs_boss_abyssal_shoggoth","name":"The Tekeli-li Shoggoth of the Ossuary","category":"aberration","role":"boss","tier":4,"level":12,"maxHealth":162,"armorClass":16,"morale":26,"xpReward":560,"lootTableId":"lt_bs_boss_shoggoth","description":"A train-car-sized cataract of boiling black protoplasm surging between fused galleon hulls, forming dozens of glowing green eyes and piping in dreadful mimicry. Blades and lead bullets do nothing - burn or electrocute it!","actions":[{"name":"Tidal Protoplasm Crush","damage":"3d10+6","attackBonus":11,"damageType":"bludgeoning","description":"rolls a mountain of glistening black slime directly over your barricade"},{"name":"Caustic Absorption","damage":"3d6+5","attackBonus":10,"damageType":"acid","status":{"id":"corroded","rounds":3,"value":4},"description":"lashes dissolving tendrils that blister steel and canvas"},{"name":"Tekeli-li Crescendo","damage":"2d8+6","attackBonus":10,"damageType":"psychic","status":{"id":"frightened","rounds":2,"value":1},"description":"pipes an ear-splitting chorus from forty improvised mouths at once"}],"vitals":{"health":162,"maxHealth":162,"stamina":60,"maxStamina":60,"morale":26},"respawnHours":0,"isBoss":true,"resistances":["bludgeoning","frost","necrotic"],"vulnerabilities":["fire","storm"],"immune":["piercing","slashing","bleeding","poisoned","frightened"]},{"id":"cr_bs_boss_star_spawn_priest","name":"K'thun-R'lyeh, Star-Spawn High Priest","category":"aberration","role":"boss","tier":4,"level":14,"maxHealth":195,"armorClass":19,"morale":30,"xpReward":750,"lootTableId":"lt_bs_boss_star_spawn","description":"A colossal twenty-foot winged scion of Great Cthulhu standing before the Great Green Door of R'lyeh, wreathed in five-tide stormlight and impossible non-Euclidean shadows.","actions":[{"name":"Great Door Rend","damage":"3d10+7","attackBonus":12,"damageType":"slashing","status":{"id":"bleeding","rounds":3,"value":4},"description":"cleaves the wet salt air with gigantic basalt-hard claws"},{"name":"Call of the Sleeping House","damage":"3d8+6","attackBonus":12,"damageType":"psychic","status":{"id":"frightened","rounds":2,"value":1},"description":"unleashes the waking dream of R'lyeh straight into every mortal nerve"},{"name":"Syzygy Maelstrom","damage":"3d8+6","attackBonus":11,"damageType":"frost","status":{"id":"chilled","rounds":2,"value":3},"description":"slams a freezing wave of black ocean pressure across the amphitheater"}],"vitals":{"health":195,"maxHealth":195,"stamina":68,"maxStamina":68,"morale":30},"respawnHours":0,"isBoss":true,"resistances":["piercing","slashing","frost","psychic","necrotic"],"vulnerabilities":["radiant","fire","storm"],"immune":["poisoned"]}]}
+{
+  "creatures": [
+    {
+      "id": "cr_bs_alley_bruiser",
+      "name": "French Hill Cult Ruffian",
+      "category": "humanoid",
+      "role": "bruiser",
+      "tier": 1,
+      "level": 1,
+      "maxHealth": 20,
+      "armorClass": 11,
+      "morale": 10,
+      "xpReward": 48,
+      "lootTableId": "lt_bs_cult_ruffian",
+      "description": "A gaunt tenement dock-hand wearing a copper fish-pin beneath his wool collar, wielding a lead-weighted cosh.",
+      "actions": [
+        {
+          "name": "Weighted Cosh",
+          "damage": "1d6+2",
+          "attackBonus": 3,
+          "damageType": "bludgeoning",
+          "description": "swings a lead-filled truncheon at your ribs"
+        },
+        {
+          "name": "Rusted Razor",
+          "damage": "1d4+2",
+          "attackBonus": 3,
+          "damageType": "slashing",
+          "status": {
+            "id": "bleeding",
+            "rounds": 2,
+            "value": 2
+          },
+          "description": "slashes across your forearm with a rusted straight razor"
+        }
+      ],
+      "vitals": {
+        "health": 20,
+        "maxHealth": 20,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 10
+      },
+      "respawnHours": 18,
+      "vulnerabilities": [
+        "piercing"
+      ],
+      "appearance": "Slouched beneath a damp tweed cap, this hollow-cheeked dock-hand smells of stale gin and harbor mud. A tarnished copper fish-pin glints under his frayed wool collar as he hefts a lead-filled cosh, while a rusted straight razor peeks from his grease-stained coat cuff."
+    },
+    {
+      "id": "cr_bs_marsh_lookout",
+      "name": "Innsmouth Turnpike Lookout",
+      "category": "humanoid",
+      "role": "ranged",
+      "tier": 1,
+      "level": 2,
+      "maxHealth": 22,
+      "armorClass": 12,
+      "morale": 11,
+      "xpReward": 58,
+      "lootTableId": "lt_bs_marsh_lookout",
+      "description": "A flat-eyed coast scout huddled behind marsh reeds with a rusted sawed-off shotgun and damp shells.",
+      "actions": [
+        {
+          "name": "Buckshot Blast",
+          "damage": "1d8+2",
+          "attackBonus": 3,
+          "damageType": "piercing",
+          "description": "fires a roaring blast of coarse buckshot through the fog"
+        },
+        {
+          "name": "Cold Stare",
+          "damage": "1d4+1",
+          "attackBonus": 2,
+          "damageType": "psychic",
+          "status": {
+            "id": "frightened",
+            "rounds": 1,
+            "value": 1
+          },
+          "description": "locks unblinking, fish-pale eyes onto yours"
+        }
+      ],
+      "vitals": {
+        "health": 22,
+        "maxHealth": 22,
+        "stamina": 20,
+        "maxStamina": 20,
+        "morale": 11
+      },
+      "respawnHours": 18,
+      "vulnerabilities": [
+        "fire"
+      ],
+      "appearance": "Half-hidden among frost-browned marsh reeds, this gaunt scout wears a salt-crusted oilskin slicker that drips steady droplets into the bog. His pale, lidless eyes stare without blinking down the pitted barrels of a sawed-off shotgun cradled in damp, blotched hands."
+    },
+    {
+      "id": "cr_bs_tenement_fanatic",
+      "name": "Esoteric Street Acolyte",
+      "category": "humanoid",
+      "role": "caster",
+      "tier": 1,
+      "level": 2,
+      "maxHealth": 24,
+      "armorClass": 12,
+      "morale": 12,
+      "xpReward": 65,
+      "lootTableId": "lt_bs_street_acolyte",
+      "description": "A feverish cellar-pamphleteer muttering wet syllables from tattered mimeographed sheets.",
+      "actions": [
+        {
+          "name": "Drowned Whisper",
+          "damage": "1d6+2",
+          "attackBonus": 3,
+          "damageType": "psychic",
+          "status": {
+            "id": "confused",
+            "rounds": 2,
+            "value": 1
+          },
+          "description": "hisses discordant R'lyeh syllables that rattle your skull"
+        },
+        {
+          "name": "Bronze Knife",
+          "damage": "1d6+1",
+          "attackBonus": 2,
+          "damageType": "slashing",
+          "description": "stabs wildly with a curved green-bronze knife"
+        }
+      ],
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 20,
+        "maxStamina": 20,
+        "morale": 12
+      },
+      "respawnHours": 18,
+      "resistances": [
+        "psychic"
+      ],
+      "vulnerabilities": [
+        "radiant"
+      ],
+      "appearance": "Feverish sweat slicks his pale brow beneath wild, ink-smudged hair as he clutches a bundle of damp mimeographed tracts to his chest. Wet, clucking syllables spill from his cracked lips, and his free hand twitches around the hilt of a curved green-bronze knife."
+    },
+    {
+      "id": "cr_bs_rabid_stray",
+      "name": "Cemetery Carrion-Hound",
+      "category": "beast",
+      "role": "skirmisher",
+      "tier": 1,
+      "level": 2,
+      "maxHealth": 21,
+      "armorClass": 12,
+      "morale": 9,
+      "xpReward": 54,
+      "lootTableId": "lt_bs_carrion_hound",
+      "description": "A mangy, pale-muzzled mongrel driven half-mad by gnawing around Christchurch crypt vents.",
+      "actions": [
+        {
+          "name": "Jagged Snap",
+          "damage": "1d6+2",
+          "attackBonus": 4,
+          "damageType": "piercing",
+          "status": {
+            "id": "bleeding",
+            "rounds": 2,
+            "value": 2
+          },
+          "description": "lunges low to clamp onto your boot and calf"
+        },
+        {
+          "name": "Grave-Rot Bite",
+          "damage": "1d4+2",
+          "attackBonus": 3,
+          "damageType": "acid",
+          "status": {
+            "id": "poisoned",
+            "rounds": 2,
+            "value": 2
+          },
+          "description": "tears skin with foul, septic fangs"
+        }
+      ],
+      "vitals": {
+        "health": 21,
+        "maxHealth": 21,
+        "stamina": 20,
+        "maxStamina": 20,
+        "morale": 9
+      },
+      "respawnHours": 18,
+      "vulnerabilities": [
+        "fire"
+      ],
+      "appearance": "Ribs press sharply against patches of matted, grave-dirtied fur on this hunched, pale-muzzled mongrel. Froth clings to its blackened gums and jagged teeth, and its low, rattling snarl carries the sour reek of damp earth and unsealed stone vaults."
+    },
+    {
+      "id": "cr_bs_crypt_ghoul",
+      "name": "Christchurch Tunnel Ghoul",
+      "category": "undead",
+      "role": "skirmisher",
+      "tier": 2,
+      "level": 4,
+      "maxHealth": 38,
+      "armorClass": 13,
+      "morale": 13,
+      "xpReward": 105,
+      "lootTableId": "lt_bs_crypt_ghoul",
+      "description": "A rubbery, canine-faced subterranean scavenger with mud-caked claws, straight out of Richard Pickman's forbidden canvases.",
+      "actions": [
+        {
+          "name": "Charnel Claws",
+          "damage": "1d8+3",
+          "attackBonus": 5,
+          "damageType": "slashing",
+          "status": {
+            "id": "bleeding",
+            "rounds": 2,
+            "value": 2
+          },
+          "description": "rakes across your coat with filthy hooked claws"
+        },
+        {
+          "name": "Sepulchral Gibber",
+          "damage": "1d6+2",
+          "attackBonus": 4,
+          "damageType": "psychic",
+          "status": {
+            "id": "frightened",
+            "rounds": 2,
+            "value": 1
+          },
+          "description": "emits a wet, half-human chattering laugh from the bone-pile"
+        }
+      ],
+      "vitals": {
+        "health": 38,
+        "maxHealth": 38,
+        "stamina": 28,
+        "maxStamina": 28,
+        "morale": 13
+      },
+      "respawnHours": 18,
+      "resistances": [
+        "necrotic"
+      ],
+      "vulnerabilities": [
+        "fire",
+        "radiant"
+      ],
+      "appearance": "Crouched on long, rubbery limbs amid damp brick rubble, this pallid scavenger bears a slack, canine-snouted face smeared with graveyard clay. Filthy hooked claws scrape across the flagstones as a wet, half-human chattering echoes from its lipless throat."
+    },
+    {
+      "id": "cr_bs_ghoul_stalker",
+      "name": "Pickman Warren Stalker",
+      "category": "undead",
+      "role": "assassin",
+      "tier": 2,
+      "level": 5,
+      "maxHealth": 44,
+      "armorClass": 14,
+      "morale": 14,
+      "xpReward": 125,
+      "lootTableId": "lt_bs_crypt_ghoul",
+      "description": "A lean, pale tunnel hunter that drops silently from brick arches to sever hamstrings before dragging prey underground.",
+      "actions": [
+        {
+          "name": "Hamstring Rake",
+          "damage": "2d6+3",
+          "attackBonus": 6,
+          "damageType": "slashing",
+          "status": {
+            "id": "bleeding",
+            "rounds": 3,
+            "value": 3
+          },
+          "description": "drops from the brickwork to slash behind your knees"
+        },
+        {
+          "name": "Septic Bite",
+          "damage": "1d8+3",
+          "attackBonus": 5,
+          "damageType": "necrotic",
+          "status": {
+            "id": "poisoned",
+            "rounds": 2,
+            "value": 3
+          },
+          "description": "snaps jagged yellow teeth into your shoulder"
+        }
+      ],
+      "vitals": {
+        "health": 44,
+        "maxHealth": 44,
+        "stamina": 32,
+        "maxStamina": 32,
+        "morale": 14
+      },
+      "respawnHours": 18,
+      "resistances": [
+        "necrotic",
+        "frost"
+      ],
+      "vulnerabilities": [
+        "fire",
+        "radiant"
+      ],
+      "appearance": "Wire-thin and mottled like damp cellar plaster, this subterranean hunter clings effortlessly to mossy brickwork overhead. Only the pale gleam of its sunken eyes and the slight drip of saliva from jagged yellow teeth betray its silent drop from the arches."
+    },
+    {
+      "id": "cr_bs_smuggler_gunman",
+      "name": "Coldwater Cove Bootlegger",
+      "category": "humanoid",
+      "role": "ranged",
+      "tier": 2,
+      "level": 3,
+      "maxHealth": 32,
+      "armorClass": 13,
+      "morale": 12,
+      "xpReward": 85,
+      "lootTableId": "lt_bs_smuggler_gunman",
+      "description": "A rain-slicked Marsh Syndicate rifleman defending contraband crates along the limestone sea-caves.",
+      "actions": [
+        {
+          "name": "Lever-Carbine Shot",
+          "damage": "1d10+2",
+          "attackBonus": 5,
+          "damageType": "piercing",
+          "description": "cracks off a sharp rifle round across the wet cavern"
+        },
+        {
+          "name": "Gaff Hook Swing",
+          "damage": "1d6+3",
+          "attackBonus": 4,
+          "damageType": "piercing",
+          "status": {
+            "id": "bleeding",
+            "rounds": 2,
+            "value": 2
+          },
+          "description": "hooks a heavy iron fish-gaff at your chest"
+        }
+      ],
+      "vitals": {
+        "health": 32,
+        "maxHealth": 32,
+        "stamina": 24,
+        "maxStamina": 24,
+        "morale": 12
+      },
+      "respawnHours": 18,
+      "vulnerabilities": [
+        "fire",
+        "storm"
+      ],
+      "appearance": "Water streams off his waxed canvas slicker and low-pulled sou'wester as he braces behind salt-stained crates in the limestone gloom. A blued lever-action carbine rests snugly against his shoulder, with a heavy iron fish-gaff hooked through his soaked leather belt."
+    },
+    {
+      "id": "cr_bs_innsmouth_hybrid",
+      "name": "Innsmouth Gill-Touched Thug",
+      "category": "aberration",
+      "role": "bruiser",
+      "tier": 2,
+      "level": 4,
+      "maxHealth": 42,
+      "armorClass": 13,
+      "morale": 14,
+      "xpReward": 110,
+      "lootTableId": "lt_bs_innsmouth_hybrid",
+      "description": "A stoop-shouldered townsman with bulging unblinking eyes, creased neck-slits, and inhuman harbor-brawler strength.",
+      "actions": [
+        {
+          "name": "Webbed Strangle-Grip",
+          "damage": "1d10+3",
+          "attackBonus": 5,
+          "damageType": "bludgeoning",
+          "description": "slams clammy, iron-strong hands around your coat and throat"
+        },
+        {
+          "name": "Rusty Harpoon-Iron",
+          "damage": "1d8+3",
+          "attackBonus": 5,
+          "damageType": "piercing",
+          "status": {
+            "id": "bleeding",
+            "rounds": 2,
+            "value": 2
+          },
+          "description": "jabs a salt-pitted boat iron straight at your midsection"
+        }
+      ],
+      "vitals": {
+        "health": 42,
+        "maxHealth": 42,
+        "stamina": 28,
+        "maxStamina": 28,
+        "morale": 14
+      },
+      "respawnHours": 18,
+      "resistances": [
+        "frost"
+      ],
+      "vulnerabilities": [
+        "storm",
+        "radiant"
+      ],
+      "appearance": "Hunched beneath a rumpled wool peacoat too tight across his broad shoulders, this thick-necked townsman fixes you with bulging, unblinking eyes. Wet red creases pulse beneath his jaw as his clammy, half-webbed fingers tighten around a salt-pitted boat iron."
+    },
+    {
+      "id": "cr_bs_dagon_acolyte",
+      "name": "Order of Dagon Chanter",
+      "category": "humanoid",
+      "role": "caster",
+      "tier": 2,
+      "level": 5,
+      "maxHealth": 40,
+      "armorClass": 13,
+      "morale": 15,
+      "xpReward": 130,
+      "lootTableId": "lt_bs_dagon_acolyte",
+      "description": "A green-robed cultist wearing a tiered lead tiara, swinging a steaming salt-censer while intoning the Oaths of Dagon.",
+      "actions": [
+        {
+          "name": "Brine-Curse Chant",
+          "damage": "2d6+2",
+          "attackBonus": 5,
+          "damageType": "frost",
+          "status": {
+            "id": "chilled",
+            "rounds": 2,
+            "value": 2
+          },
+          "description": "chants wet syllables that fill your lungs with icy sea-spray"
+        },
+        {
+          "name": "Abyssal Dread",
+          "damage": "1d8+3",
+          "attackBonus": 5,
+          "damageType": "psychic",
+          "status": {
+            "id": "frightened",
+            "rounds": 2,
+            "value": 1
+          },
+          "description": "raises a green tiara that twists your thoughts toward black depths"
+        }
+      ],
+      "vitals": {
+        "health": 40,
+        "maxHealth": 40,
+        "stamina": 32,
+        "maxStamina": 32,
+        "morale": 15
+      },
+      "respawnHours": 18,
+      "resistances": [
+        "frost",
+        "psychic"
+      ],
+      "vulnerabilities": [
+        "storm",
+        "radiant"
+      ],
+      "appearance": "Draped in heavy sea-green vestments stained stiff with brine, this chanting zealot wears a dull, tiered lead tiara tilted over his pale forehead. Acrid white steam curls from the swinging salt-censer in his fist, perfuming the damp air with kelp and wet copper."
+    },
+    {
+      "id": "cr_bs_refinery_guard",
+      "name": "Marsh Foundry Enforcer",
+      "category": "humanoid",
+      "role": "tank",
+      "tier": 2,
+      "level": 5,
+      "maxHealth": 52,
+      "armorClass": 15,
+      "morale": 14,
+      "xpReward": 140,
+      "lootTableId": "lt_bs_refinery_guard",
+      "description": "A burly smelter wearing riveted leather aprons and carrying a trench shotgun beside molten electrum vats.",
+      "actions": [
+        {
+          "name": "Riot-Gun Blast",
+          "damage": "2d6+3",
+          "attackBonus": 6,
+          "damageType": "piercing",
+          "description": "unloads a thunderous 12-gauge blast from the catwalk"
+        },
+        {
+          "name": "Molten Tongs Strike",
+          "damage": "1d8+4",
+          "attackBonus": 5,
+          "damageType": "fire",
+          "status": {
+            "id": "burning",
+            "rounds": 2,
+            "value": 2
+          },
+          "description": "swings glowing iron crucible-tongs straight at your face"
+        }
+      ],
+      "vitals": {
+        "health": 52,
+        "maxHealth": 52,
+        "stamina": 32,
+        "maxStamina": 32,
+        "morale": 14
+      },
+      "respawnHours": 18,
+      "resistances": [
+        "fire"
+      ],
+      "vulnerabilities": [
+        "storm",
+        "acid"
+      ],
+      "appearance": "Built like a freight locomotive in a soot-blackened, riveted leather apron, this heavy-browed smelter stands bathed in orange furnace glare. A scarred trench shotgun hangs across his chest while his gloved hand grips iron crucible-tongs glowing dull red at the tips."
+    },
+    {
+      "id": "cr_bs_deep_one",
+      "name": "Deep One Reef-Hunter",
+      "category": "aberration",
+      "role": "skirmisher",
+      "tier": 3,
+      "level": 6,
+      "maxHealth": 58,
+      "armorClass": 15,
+      "morale": 16,
+      "xpReward": 175,
+      "lootTableId": "lt_bs_deep_one",
+      "description": "A glossy green-grey amphibious humanoid with glistening gills, webbed talons, and pale batrachian eyes rising straight out of the Atlantic swell.",
+      "actions": [
+        {
+          "name": "Barnacle-Barbed Spear",
+          "damage": "2d6+4",
+          "attackBonus": 7,
+          "damageType": "piercing",
+          "status": {
+            "id": "bleeding",
+            "rounds": 2,
+            "value": 3
+          },
+          "description": "thrusts a green-bronze reef spear with terrifying underwater speed"
+        },
+        {
+          "name": "Ichor Slash",
+          "damage": "1d10+4",
+          "attackBonus": 7,
+          "damageType": "acid",
+          "status": {
+            "id": "corroded",
+            "rounds": 2,
+            "value": 2
+          },
+          "description": "rakes talons dripping with caustic abyssal slime"
+        }
+      ],
+      "vitals": {
+        "health": 58,
+        "maxHealth": 58,
+        "stamina": 36,
+        "maxStamina": 36,
+        "morale": 16
+      },
+      "respawnHours": 18,
+      "resistances": [
+        "frost",
+        "piercing"
+      ],
+      "vulnerabilities": [
+        "storm",
+        "radiant"
+      ],
+      "appearance": "Dripping cold Atlantic brine across the stones, this glossy green-grey amphibious humanoid rises in a crouching, forward-pitched stride. Glistening neck-gills flare rhythmically beneath pale batrachian eyes as webbed talons brandish a barnacle-crusted bronze spear."
+    },
+    {
+      "id": "cr_bs_deep_one_warden",
+      "name": "Y'ha-nthlei Coral-Armored Warden",
+      "category": "aberration",
+      "role": "tank",
+      "tier": 3,
+      "level": 8,
+      "maxHealth": 78,
+      "armorClass": 17,
+      "morale": 18,
+      "xpReward": 235,
+      "lootTableId": "lt_bs_deep_one_elite",
+      "description": "An ancient towering Deep One clad in fused black coral and sea-gold plates, wielding an electrum halberd.",
+      "actions": [
+        {
+          "name": "Electrum Halberd Cleave",
+          "damage": "2d8+5",
+          "attackBonus": 8,
+          "damageType": "slashing",
+          "description": "sweeps a heavy sea-gold halberd through the phosphorescent gloom"
+        },
+        {
+          "name": "Pressure Surge",
+          "damage": "2d6+4",
+          "attackBonus": 8,
+          "damageType": "frost",
+          "status": {
+            "id": "chilled",
+            "rounds": 2,
+            "value": 3
+          },
+          "description": "slams the flagstones, sending a bone-crushing wave of icy tide outward"
+        }
+      ],
+      "vitals": {
+        "health": 78,
+        "maxHealth": 78,
+        "stamina": 44,
+        "maxStamina": 44,
+        "morale": 18
+      },
+      "respawnHours": 18,
+      "resistances": [
+        "frost",
+        "slashing",
+        "piercing"
+      ],
+      "vulnerabilities": [
+        "storm",
+        "radiant"
+      ],
+      "appearance": "Towering in the eerie greenish gloom, this ancient amphibious sentinel wears jagged plates of fused black coral inlaid with tarnished sea-gold. Cold droplets run down its ridged spine as both massive webbed hands grip the shaft of a heavy electrum halberd."
+    },
+    {
+      "id": "cr_bs_abyssal_cantor",
+      "name": "Hydra Tide-Cantor",
+      "category": "aberration",
+      "role": "caster",
+      "tier": 3,
+      "level": 8,
+      "maxHealth": 66,
+      "armorClass": 15,
+      "morale": 18,
+      "xpReward": 220,
+      "lootTableId": "lt_bs_deep_one_elite",
+      "description": "An elder Deep One shaman draped in glowing kelp, projecting sub-audible sonar shrieks that crack diving glass.",
+      "actions": [
+        {
+          "name": "Sub-Audible Sonar",
+          "damage": "2d8+4",
+          "attackBonus": 8,
+          "damageType": "psychic",
+          "status": {
+            "id": "confused",
+            "rounds": 2,
+            "value": 1
+          },
+          "description": "emits a resonant underwater boom that rattles your inner ear"
+        },
+        {
+          "name": "Freezing Undertow",
+          "damage": "2d6+5",
+          "attackBonus": 7,
+          "damageType": "frost",
+          "status": {
+            "id": "chilled",
+            "rounds": 2,
+            "value": 3
+          },
+          "description": "whips freezing abyssal current around your knees"
+        }
+      ],
+      "vitals": {
+        "health": 66,
+        "maxHealth": 66,
+        "stamina": 44,
+        "maxStamina": 44,
+        "morale": 18
+      },
+      "respawnHours": 18,
+      "resistances": [
+        "frost",
+        "psychic"
+      ],
+      "vulnerabilities": [
+        "storm",
+        "radiant"
+      ],
+      "appearance": "Strands of faintly luminous kelp drape over the hunched, barnacle-freckled shoulders of this elder amphibious shaman. Its distended throat sac vibrates with a deep, sub-audible hum that sets nearby glass trembling and chills the salt mist around its webbed feet."
+    },
+    {
+      "id": "cr_bs_bilge_spawn",
+      "name": "Shipwreck Polyps & Barnacle-Spawn",
+      "category": "aberration",
+      "role": "bruiser",
+      "tier": 3,
+      "level": 7,
+      "maxHealth": 64,
+      "armorClass": 14,
+      "morale": 16,
+      "xpReward": 195,
+      "lootTableId": "lt_bs_deep_one",
+      "description": "A creeping mass of pale sea-tentacles and rust-eaten bone clinging to the flooded ribs of the yacht Alert.",
+      "actions": [
+        {
+          "name": "Rusted Tentacle Lash",
+          "damage": "2d6+4",
+          "attackBonus": 7,
+          "damageType": "bludgeoning",
+          "status": {
+            "id": "bleeding",
+            "rounds": 2,
+            "value": 2
+          },
+          "description": "whips barnacle-crusted tendrils out of the black bilge"
+        },
+        {
+          "name": "Acidic Brine Spray",
+          "damage": "2d6+3",
+          "attackBonus": 7,
+          "damageType": "acid",
+          "status": {
+            "id": "corroded",
+            "rounds": 2,
+            "value": 3
+          },
+          "description": "squirts blinding caustic seawater across your gear"
+        }
+      ],
+      "vitals": {
+        "health": 64,
+        "maxHealth": 64,
+        "stamina": 40,
+        "maxStamina": 40,
+        "morale": 16
+      },
+      "respawnHours": 18,
+      "resistances": [
+        "piercing",
+        "frost"
+      ],
+      "vulnerabilities": [
+        "fire",
+        "storm"
+      ],
+      "appearance": "Spilling over splintered, salt-rotted hull ribs like living wrack, this glistening mound braids pale sea-tentacles with rust-eaten bone and cracked barnacles. Caustic seawater drips steadily from its twitching tendrils, hissing softly wherever it strikes wet iron."
+    },
+    {
+      "id": "cr_bs_dunwich_kin",
+      "name": "Hill-Hollow Whateley Kin",
+      "category": "humanoid",
+      "role": "bruiser",
+      "tier": 2,
+      "level": 4,
+      "maxHealth": 40,
+      "armorClass": 12,
+      "morale": 13,
+      "xpReward": 105,
+      "lootTableId": "lt_bs_dunwich_kin",
+      "description": "A gaunt backwoods recluse carrying a rusty deer-rifle and pockets full of carved bone charms.",
+      "actions": [
+        {
+          "name": "Hill-Rifle Crack",
+          "damage": "1d10+3",
+          "attackBonus": 5,
+          "damageType": "piercing",
+          "description": "fires a heavy soft-lead slug from behind a stone wall"
+        },
+        {
+          "name": "Hexed Pitchfork",
+          "damage": "1d8+3",
+          "attackBonus": 5,
+          "damageType": "piercing",
+          "status": {
+            "id": "bleeding",
+            "rounds": 2,
+            "value": 2
+          },
+          "description": "jabs a soot-smeared hayfork straight at your chest"
+        }
+      ],
+      "vitals": {
+        "health": 40,
+        "maxHealth": 40,
+        "stamina": 28,
+        "maxStamina": 28,
+        "morale": 13
+      },
+      "respawnHours": 18,
+      "vulnerabilities": [
+        "fire"
+      ],
+      "appearance": "Gaunt and stoop-shouldered in patched denim and a soot-smudged wool coat, this backwoods recluse watches from behind lichen-crusted fieldstone. Carved bone charms clink faintly in his pockets as calloused fingers steady a pitted deer-rifle beside a stained hayfork."
+    },
+    {
+      "id": "cr_bs_whippoorwill_flock",
+      "name": "Soul-Catching Whippoorwill Swarm",
+      "category": "beast",
+      "role": "skirmisher",
+      "tier": 2,
+      "level": 5,
+      "maxHealth": 44,
+      "armorClass": 15,
+      "morale": 14,
+      "xpReward": 135,
+      "lootTableId": "lt_bs_dunwich_kin",
+      "description": "Dozens of midnight hill-birds shrieking in synchronized cadence, diving with unnatural malice whenever blood spills.",
+      "actions": [
+        {
+          "name": "Frenzied Beak-Storm",
+          "damage": "2d6+2",
+          "attackBonus": 6,
+          "damageType": "piercing",
+          "status": {
+            "id": "bleeding",
+            "rounds": 2,
+            "value": 2
+          },
+          "description": "engulfs your head in flapping dark wings and tearing beaks"
+        },
+        {
+          "name": "Death-Watch Cadence",
+          "damage": "1d8+3",
+          "attackBonus": 6,
+          "damageType": "psychic",
+          "status": {
+            "id": "frightened",
+            "rounds": 2,
+            "value": 1
+          },
+          "description": "screams in hypnotic rhythm timed straight to your heartbeat"
+        }
+      ],
+      "vitals": {
+        "health": 44,
+        "maxHealth": 44,
+        "stamina": 32,
+        "maxStamina": 32,
+        "morale": 14
+      },
+      "respawnHours": 18,
+      "resistances": [
+        "bludgeoning"
+      ],
+      "vulnerabilities": [
+        "fire",
+        "storm"
+      ],
+      "appearance": "A churning cloud of dark-plumed hill-birds wheels low through the chill autumn dusk, wings beating in eerie, lockstep unison. Dozens of sharp beaks and glinting black eyes dive together as their piercing, rhythmic cries hammer in time with a racing pulse."
+    },
+    {
+      "id": "cr_bs_blight_husk",
+      "name": "Grey-Ash Blasted Husk",
+      "category": "aberration",
+      "role": "bruiser",
+      "tier": 3,
+      "level": 6,
+      "maxHealth": 62,
+      "armorClass": 14,
+      "morale": 17,
+      "xpReward": 180,
+      "lootTableId": "lt_bs_blight_husk",
+      "description": "A brittle, decolorized farmstead beast or surveyor drained grey by the Gardner well, glowing violet inside its cracked ribs.",
+      "actions": [
+        {
+          "name": "Desiccating Grasp",
+          "damage": "2d6+4",
+          "attackBonus": 7,
+          "damageType": "necrotic",
+          "description": "clutches your sleeve, turning leather brittle and grey on contact"
+        },
+        {
+          "name": "Prismatic Ash-Burst",
+          "damage": "2d6+3",
+          "attackBonus": 7,
+          "damageType": "psychic",
+          "status": {
+            "id": "confused",
+            "rounds": 2,
+            "value": 1
+          },
+          "description": "exhales a choking cloud of shimmering nameless color"
+        }
+      ],
+      "vitals": {
+        "health": 62,
+        "maxHealth": 62,
+        "stamina": 36,
+        "maxStamina": 36,
+        "morale": 17
+      },
+      "respawnHours": 18,
+      "resistances": [
+        "necrotic",
+        "piercing"
+      ],
+      "vulnerabilities": [
+        "radiant",
+        "fire"
+      ],
+      "appearance": "Drained of all earthly pigment, this brittle, ash-grey silhouette moves with stiff, snapping joints that shed fine colorless dust at every step. Through dry cracks along its sunken ribs pulses a faint, sickly violet radiance that leaves the air tasting of static."
+    },
+    {
+      "id": "cr_bs_colour_wisp",
+      "name": "Drifting Colour-Tendril",
+      "category": "aberration",
+      "role": "caster",
+      "tier": 3,
+      "level": 8,
+      "maxHealth": 68,
+      "armorClass": 16,
+      "morale": 20,
+      "xpReward": 235,
+      "lootTableId": "lt_bs_colour_wisp",
+      "description": "A luminous, nameless shimmer floating inches above the ash; bullets pass half-through it while its touch saps living vitality.",
+      "actions": [
+        {
+          "name": "Spectrum Drain",
+          "damage": "2d8+4",
+          "attackBonus": 8,
+          "damageType": "necrotic",
+          "status": {
+            "id": "corroded",
+            "rounds": 2,
+            "value": 3
+          },
+          "description": "coils an impossible hue around your wrist, draining warmth and color"
+        },
+        {
+          "name": "Chromatic Vertigo",
+          "damage": "2d6+4",
+          "attackBonus": 8,
+          "damageType": "psychic",
+          "status": {
+            "id": "frightened",
+            "rounds": 2,
+            "value": 1
+          },
+          "description": "flashes a tint no earthly eye evolved to behold"
+        }
+      ],
+      "vitals": {
+        "health": 68,
+        "maxHealth": 68,
+        "stamina": 44,
+        "maxStamina": 44,
+        "morale": 20
+      },
+      "respawnHours": 18,
+      "resistances": [
+        "piercing",
+        "slashing"
+      ],
+      "vulnerabilities": [
+        "radiant",
+        "storm"
+      ],
+      "immune": [
+        "bleeding",
+        "poisoned"
+      ],
+      "appearance": "Hovering inches above the dead ash without casting a shadow, this swirling filament glows in a nameless, impossible hue that hurts to look at directly. Air ripples like heat-haze around its drifting coils, leaching warmth and color from everything it brushes past."
+    },
+    {
+      "id": "cr_bs_migo_scout",
+      "name": "Mi-Go Winged Harvester",
+      "category": "aberration",
+      "role": "skirmisher",
+      "tier": 3,
+      "level": 6,
+      "maxHealth": 56,
+      "armorClass": 15,
+      "morale": 16,
+      "xpReward": 180,
+      "lootTableId": "lt_bs_migo",
+      "description": "A pinkish, five-foot crustacean fungus with membranous bat-wings and a pulsing convoluted head-mass buzzing in rough English.",
+      "actions": [
+        {
+          "name": "Chitin Pincer-Grip",
+          "damage": "2d6+4",
+          "attackBonus": 7,
+          "damageType": "slashing",
+          "status": {
+            "id": "bleeding",
+            "rounds": 2,
+            "value": 2
+          },
+          "description": "swoops low with serrated crab-like foreclaws"
+        },
+        {
+          "name": "Yuggoth Shock-Prod",
+          "damage": "2d6+4",
+          "attackBonus": 7,
+          "damageType": "storm",
+          "status": {
+            "id": "shocked",
+            "rounds": 2,
+            "value": 2
+          },
+          "description": "jabs a humming black-alloy surgical rod into your side"
+        }
+      ],
+      "vitals": {
+        "health": 56,
+        "maxHealth": 56,
+        "stamina": 36,
+        "maxStamina": 36,
+        "morale": 16
+      },
+      "respawnHours": 18,
+      "resistances": [
+        "frost",
+        "psychic"
+      ],
+      "vulnerabilities": [
+        "acid",
+        "fire"
+      ],
+      "appearance": "Roughly five feet tall and shaped like a pinkish, crustacean fungus, this winged intruder beats broad, membranous bat-wings through the cold mountain mist. A convoluted, pulsing ovoid sits where a head should be, buzzing in harsh, flat English above serrated foreclaws and a humming black-alloy prod."
+    },
+    {
+      "id": "cr_bs_migo_surgeon",
+      "name": "Mi-Go Cylinder Technologist",
+      "category": "aberration",
+      "role": "caster",
+      "tier": 3,
+      "level": 8,
+      "maxHealth": 72,
+      "armorClass": 16,
+      "morale": 18,
+      "xpReward": 240,
+      "lootTableId": "lt_bs_migo_elite",
+      "description": "A towering pale Yuggoth specialist armed with violet induction lenses and chilled surgical saws for brain extraction.",
+      "actions": [
+        {
+          "name": "Induction Arc-Beam",
+          "damage": "2d8+5",
+          "attackBonus": 8,
+          "damageType": "storm",
+          "status": {
+            "id": "shocked",
+            "rounds": 2,
+            "value": 3
+          },
+          "description": "focuses a blistering ninth-world lightning arc from its emitter"
+        },
+        {
+          "name": "Nerve-Numb Mist",
+          "damage": "2d6+4",
+          "attackBonus": 8,
+          "damageType": "frost",
+          "status": {
+            "id": "chilled",
+            "rounds": 2,
+            "value": 2
+          },
+          "description": "vents freezing anesthetic gas from a copper tank"
+        }
+      ],
+      "vitals": {
+        "health": 72,
+        "maxHealth": 72,
+        "stamina": 44,
+        "maxStamina": 44,
+        "morale": 18
+      },
+      "respawnHours": 18,
+      "resistances": [
+        "frost",
+        "psychic",
+        "piercing"
+      ],
+      "vulnerabilities": [
+        "acid",
+        "fire"
+      ],
+      "appearance": "Tall and waxy pale beneath folded leathery wings, this alien specialist moves with unsettling clinical precision through the dim vault. Violet induction lenses glint across its ribbed thorax while articulated pincers steady chilled surgical saws and a frost-rimmed copper gas cylinder."
+    },
+    {
+      "id": "cr_bs_nightgaunt",
+      "name": "Faceless Nightgaunt",
+      "category": "aberration",
+      "role": "assassin",
+      "tier": 3,
+      "level": 7,
+      "maxHealth": 64,
+      "armorClass": 16,
+      "morale": 18,
+      "xpReward": 210,
+      "lootTableId": "lt_bs_nightgaunt",
+      "description": "A slick, ink-black horned flyer with a blank smooth face and barbed tail that drops in utter silence from the clouds.",
+      "actions": [
+        {
+          "name": "Silent Dive-Clutch",
+          "damage": "2d8+4",
+          "attackBonus": 8,
+          "damageType": "bludgeoning",
+          "status": {
+            "id": "frightened",
+            "rounds": 2,
+            "value": 1
+          },
+          "description": "plummets without a sound to hoist you by the collar"
+        },
+        {
+          "name": "Barbed Tail Lash",
+          "damage": "2d6+4",
+          "attackBonus": 7,
+          "damageType": "piercing",
+          "status": {
+            "id": "bleeding",
+            "rounds": 2,
+            "value": 3
+          },
+          "description": "whips a rubbery spiked tail across your face"
+        }
+      ],
+      "vitals": {
+        "health": 64,
+        "maxHealth": 64,
+        "stamina": 40,
+        "maxStamina": 40,
+        "morale": 18
+      },
+      "respawnHours": 18,
+      "resistances": [
+        "necrotic",
+        "frost"
+      ],
+      "vulnerabilities": [
+        "radiant",
+        "storm"
+      ],
+      "appearance": "Slick and ink-black as wet tar, this lean winged shape drops from the overcast sky without a whisper of wind or beating pinions. Twin inward-curving horns crown a completely smooth, blank face, and a long rubbery tail flicks its barbed tip behind thin grasping hands."
+    },
+    {
+      "id": "cr_bs_lesser_shoggoth",
+      "name": "Protoplasmic Shoggoth-Offshoot",
+      "category": "aberration",
+      "role": "tank",
+      "tier": 4,
+      "level": 10,
+      "maxHealth": 96,
+      "armorClass": 15,
+      "morale": 22,
+      "xpReward": 310,
+      "lootTableId": "lt_bs_shoggoth",
+      "description": "A rolling ten-foot boulder of iridescent black slime erupting with temporary green eyes and piping \"Tekeli-li!\" Ordinary bullets sink uselessly into its jelly.",
+      "actions": [
+        {
+          "name": "Crushing Pseudopod",
+          "damage": "3d6+5",
+          "attackBonus": 9,
+          "damageType": "bludgeoning",
+          "description": "slams a ton of boiling black protoplasm straight down onto your guard"
+        },
+        {
+          "name": "Engulfing Slime",
+          "damage": "2d8+4",
+          "attackBonus": 9,
+          "damageType": "acid",
+          "status": {
+            "id": "corroded",
+            "rounds": 3,
+            "value": 3
+          },
+          "description": "splashes searing digestive tar across your armor"
+        }
+      ],
+      "vitals": {
+        "health": 96,
+        "maxHealth": 96,
+        "stamina": 52,
+        "maxStamina": 52,
+        "morale": 22
+      },
+      "respawnHours": 18,
+      "resistances": [
+        "bludgeoning",
+        "frost"
+      ],
+      "vulnerabilities": [
+        "fire",
+        "storm"
+      ],
+      "immune": [
+        "piercing",
+        "slashing",
+        "bleeding",
+        "poisoned",
+        "frightened"
+      ],
+      "appearance": "Rolling forward like a ten-foot boulder of boiling black tar, this iridescent protoplasmic mass squelches loudly across wet stone. Phosphorescent green eyes bubble open and vanish across its glossy surface while improvised slits pipe a wet, dreadful 'Tekeli-li!'"
+    },
+    {
+      "id": "cr_bs_star_spawn_warden",
+      "name": "Lesser Star-Spawn of R'lyeh",
+      "category": "aberration",
+      "role": "bruiser",
+      "tier": 4,
+      "level": 11,
+      "maxHealth": 104,
+      "armorClass": 17,
+      "morale": 22,
+      "xpReward": 340,
+      "lootTableId": "lt_bs_star_spawn",
+      "description": "A twelve-foot winged, octopus-headed horror stepping effortlessly across tilted cyclopean basalt, radiating mind-bending gravity.",
+      "actions": [
+        {
+          "name": "Cyclopean Talon-Sweep",
+          "damage": "3d6+6",
+          "attackBonus": 10,
+          "damageType": "slashing",
+          "status": {
+            "id": "bleeding",
+            "rounds": 2,
+            "value": 3
+          },
+          "description": "slashes downward with dripping green basalt talons"
+        },
+        {
+          "name": "Dreaming Static",
+          "damage": "2d8+5",
+          "attackBonus": 10,
+          "damageType": "psychic",
+          "status": {
+            "id": "frightened",
+            "rounds": 2,
+            "value": 1
+          },
+          "description": "broadcasts nightmare visions of a drowned cosmic skyline"
+        }
+      ],
+      "vitals": {
+        "health": 104,
+        "maxHealth": 104,
+        "stamina": 56,
+        "maxStamina": 56,
+        "morale": 22
+      },
+      "respawnHours": 18,
+      "resistances": [
+        "piercing",
+        "slashing",
+        "frost",
+        "psychic"
+      ],
+      "vulnerabilities": [
+        "radiant",
+        "fire",
+        "storm"
+      ],
+      "appearance": "Twelve feet of rubbery, slate-green flesh and folded leathery wings stride effortlessly along tilted stone blocks that defy clean perspective. Writhing facial tentacles frame glowing slit eyes, and heavy droplets of black brine fall from its jagged basalt-hard talons."
+    },
+    {
+      "id": "cr_bs_rlyeh_acolyte",
+      "name": "Tide-Born Choir Hierophant",
+      "category": "aberration",
+      "role": "caster",
+      "tier": 4,
+      "level": 11,
+      "maxHealth": 88,
+      "armorClass": 16,
+      "morale": 22,
+      "xpReward": 325,
+      "lootTableId": "lt_bs_star_spawn",
+      "description": "An ancient immortal priest fused halfway with green R'lyeh coral, chanting the Five-Tide liturgy atop the Sunken Threshold.",
+      "actions": [
+        {
+          "name": "Non-Euclidean Bolt",
+          "damage": "3d6+5",
+          "attackBonus": 10,
+          "damageType": "psychic",
+          "status": {
+            "id": "confused",
+            "rounds": 2,
+            "value": 1
+          },
+          "description": "bends light around an impossible corner straight into your temples"
+        },
+        {
+          "name": "R'lyeh Maelstrom",
+          "damage": "2d8+6",
+          "attackBonus": 9,
+          "damageType": "frost",
+          "status": {
+            "id": "chilled",
+            "rounds": 2,
+            "value": 3
+          },
+          "description": "calls a freezing pillar of black brine out of the wet flagstones"
+        }
+      ],
+      "vitals": {
+        "health": 88,
+        "maxHealth": 88,
+        "stamina": 56,
+        "maxStamina": 56,
+        "morale": 22
+      },
+      "respawnHours": 18,
+      "resistances": [
+        "frost",
+        "psychic",
+        "necrotic"
+      ],
+      "vulnerabilities": [
+        "radiant",
+        "storm"
+      ],
+      "appearance": "Half-subsumed by jagged green coral growing directly through its sodden robes, this gaunt, ageless figure stands motionless amidst curling sea-mist. Lantern light bends strangely around its outstretched palms as wet, resonant syllables roll from its sunken jaw."
+    },
+    {
+      "id": "cr_bs_boss_ghoul_lord",
+      "name": "The Charnel Ghoul-Lord of Christchurch",
+      "category": "undead",
+      "role": "boss",
+      "tier": 3,
+      "level": 6,
+      "maxHealth": 86,
+      "armorClass": 15,
+      "morale": 18,
+      "xpReward": 280,
+      "lootTableId": "lt_bs_boss_ghoul_lord",
+      "description": "An ancient crowned tunnel-king painted in Pickman's final lost canvas, draped in tattered Victorian velvet and dripping bone-rot.",
+      "actions": [
+        {
+          "name": "Sovereign Rending Claws",
+          "damage": "2d8+4",
+          "attackBonus": 7,
+          "damageType": "slashing",
+          "status": {
+            "id": "bleeding",
+            "rounds": 3,
+            "value": 3
+          },
+          "description": "tears savagely through coat and flesh with blackened claws"
+        },
+        {
+          "name": "Catacomb Howl",
+          "damage": "2d6+4",
+          "attackBonus": 7,
+          "damageType": "psychic",
+          "status": {
+            "id": "frightened",
+            "rounds": 2,
+            "value": 1
+          },
+          "description": "releases a chilling underground shriek that echoes across Arkham's drains"
+        },
+        {
+          "name": "Sepulchral Gorge",
+          "damage": "2d6+3",
+          "attackBonus": 7,
+          "damageType": "necrotic",
+          "status": {
+            "id": "poisoned",
+            "rounds": 2,
+            "value": 3
+          },
+          "description": "bites deeply with grave-tainted jaws"
+        }
+      ],
+      "vitals": {
+        "health": 86,
+        "maxHealth": 86,
+        "stamina": 36,
+        "maxStamina": 36,
+        "morale": 18
+      },
+      "respawnHours": 0,
+      "isBoss": true,
+      "resistances": [
+        "necrotic",
+        "frost"
+      ],
+      "vulnerabilities": [
+        "fire",
+        "radiant"
+      ],
+      "appearance": "Draped in moth-eaten Victorian velvet stiff with grave-clay, this towering tunnel-king wears a tarnished metal circlet askew over its rubbery, hound-like brow. Long blackened claws click against damp bone-heaps as a low, hollow rasp echoes up from the brick catacombs."
+    },
+    {
+      "id": "cr_bs_boss_marsh_overseer",
+      "name": "Barnabas Marsh, Crucible Overseer",
+      "category": "aberration",
+      "role": "boss",
+      "tier": 3,
+      "level": 6,
+      "maxHealth": 92,
+      "armorClass": 16,
+      "morale": 18,
+      "xpReward": 300,
+      "lootTableId": "lt_bs_boss_marsh",
+      "description": "A towering half-transformed scion of Obed Marsh wearing riveted foundry armor, an electrum gorget, and a custom brass riot-cannon.",
+      "actions": [
+        {
+          "name": "Electrum Riot-Volley",
+          "damage": "2d8+5",
+          "attackBonus": 8,
+          "damageType": "piercing",
+          "description": "blasts a wide spread of hot electrum slugs down the foundry floor"
+        },
+        {
+          "name": "Crucible Slag-Splash",
+          "damage": "2d8+4",
+          "attackBonus": 7,
+          "damageType": "fire",
+          "status": {
+            "id": "burning",
+            "rounds": 2,
+            "value": 3
+          },
+          "description": "tips a ladle of white-hot smelting slag across your path"
+        },
+        {
+          "name": "Oath of the Deep",
+          "damage": "2d6+4",
+          "attackBonus": 7,
+          "damageType": "frost",
+          "status": {
+            "id": "frightened",
+            "rounds": 2,
+            "value": 1
+          },
+          "description": "roars the Third Oath of Dagon as his neck-gills flare wide"
+        }
+      ],
+      "vitals": {
+        "health": 92,
+        "maxHealth": 92,
+        "stamina": 36,
+        "maxStamina": 36,
+        "morale": 18
+      },
+      "respawnHours": 0,
+      "isBoss": true,
+      "resistances": [
+        "fire",
+        "frost"
+      ],
+      "vulnerabilities": [
+        "storm",
+        "radiant"
+      ],
+      "appearance": "Broad as a smelter's furnace door, this towering, half-transformed scion wears riveted leather plates beneath a gleaming electrum gorget. Fiery slag-light glints off his bulging unblinking eyes and flaring neck-gills as he levels a custom brass riot-cannon across the foundry floor."
+    },
+    {
+      "id": "cr_bs_boss_dagon_priest",
+      "name": "High Priest of Mother Hydra",
+      "category": "aberration",
+      "role": "boss",
+      "tier": 4,
+      "level": 10,
+      "maxHealth": 128,
+      "armorClass": 17,
+      "morale": 22,
+      "xpReward": 460,
+      "lootTableId": "lt_bs_boss_hydra_priest",
+      "description": "An immense ten-foot Deep One arch-priest crowned in a towering Y'ha-nthlei tiara and gripping an electrum trident inside Mother Hydra's Shrine.",
+      "actions": [
+        {
+          "name": "Trident of the Abyss",
+          "damage": "3d8+5",
+          "attackBonus": 10,
+          "damageType": "frost",
+          "status": {
+            "id": "chilled",
+            "rounds": 2,
+            "value": 3
+          },
+          "description": "impales the water with a three-pronged sea-gold trident charged with freezing depth"
+        },
+        {
+          "name": "Hymn of Devil Reef",
+          "damage": "2d8+6",
+          "attackBonus": 9,
+          "damageType": "psychic",
+          "status": {
+            "id": "frightened",
+            "rounds": 2,
+            "value": 1
+          },
+          "description": "chants in subterranean harmonies that make blood trickle beneath your ears"
+        },
+        {
+          "name": "Crushing Surge",
+          "damage": "2d10+5",
+          "attackBonus": 9,
+          "damageType": "bludgeoning",
+          "description": "commands a wall of pressurized ocean water straight into your chest"
+        }
+      ],
+      "vitals": {
+        "health": 128,
+        "maxHealth": 128,
+        "stamina": 52,
+        "maxStamina": 52,
+        "morale": 22
+      },
+      "respawnHours": 0,
+      "isBoss": true,
+      "resistances": [
+        "frost",
+        "piercing",
+        "psychic"
+      ],
+      "vulnerabilities": [
+        "storm",
+        "radiant"
+      ],
+      "appearance": "Rising ten feet above the black surf, this colossal Deep One arch-priest gleams with oily green-grey scales and encrusted sea-gold ornaments. A towering, intricately chased tiara crowns its sloping brow, and freezing mist curls along the three prongs of its electrum trident."
+    },
+    {
+      "id": "cr_bs_boss_dunwich_horror",
+      "name": "The Dunwich Horror (Whateley's Twin)",
+      "category": "aberration",
+      "role": "boss",
+      "tier": 4,
+      "level": 9,
+      "maxHealth": 132,
+      "armorClass": 16,
+      "morale": 22,
+      "xpReward": 450,
+      "lootTableId": "lt_bs_boss_dunwich_horror",
+      "description": "A mountain-sized, half-invisible monstrosity of rope-like tentacles, green eyes, and an echoing human-like face screaming across Sentinel Hill. Expose and sear it with Powder of Ibn-Ghazi, fire, and radiance!",
+      "actions": [
+        {
+          "name": "Unseen Tentacle-Slam",
+          "damage": "3d8+5",
+          "attackBonus": 9,
+          "damageType": "bludgeoning",
+          "description": "smashes invisible elephantine tendrils down onto the standing stones"
+        },
+        {
+          "name": "Outer-Sphere Shriek",
+          "damage": "2d8+5",
+          "attackBonus": 9,
+          "damageType": "psychic",
+          "status": {
+            "id": "frightened",
+            "rounds": 2,
+            "value": 1
+          },
+          "description": "wails \"Father! Yog-Sothoth!\" in a voice that shakes the hillside"
+        },
+        {
+          "name": "Acrid Ichor Torrent",
+          "damage": "2d8+4",
+          "attackBonus": 9,
+          "damageType": "acid",
+          "status": {
+            "id": "corroded",
+            "rounds": 2,
+            "value": 3
+          },
+          "description": "sprays burning greenish-yellow sap from dozen snapping mouths"
+        }
+      ],
+      "vitals": {
+        "health": 132,
+        "maxHealth": 132,
+        "stamina": 48,
+        "maxStamina": 48,
+        "morale": 22
+      },
+      "respawnHours": 0,
+      "isBoss": true,
+      "resistances": [
+        "piercing",
+        "slashing",
+        "necrotic"
+      ],
+      "vulnerabilities": [
+        "radiant",
+        "fire"
+      ],
+      "immune": [
+        "poisoned"
+      ],
+      "appearance": "Only half-glimpsed as a vast, shimmering distortion flattening brush and kicking up swirls of dust, this mountain-sized horror whips elephantine, rope-like tentacles through the chill night air. Fleeting clusters of staring green eyes and a stretched, terrible half-human face flicker above dripping greenish-yellow ichor."
+    },
+    {
+      "id": "cr_bs_boss_colour_entity",
+      "name": "The Prismatic Colour from the Well",
+      "category": "aberration",
+      "role": "boss",
+      "tier": 4,
+      "level": 10,
+      "maxHealth": 124,
+      "armorClass": 17,
+      "morale": 24,
+      "xpReward": 475,
+      "lootTableId": "lt_bs_boss_colour_entity",
+      "description": "A towering column of living, nameless brilliance swirling out of the Gardner meteor crater, bending air and draining all color from earthly flesh.",
+      "actions": [
+        {
+          "name": "Chromatic Siphon",
+          "damage": "3d8+5",
+          "attackBonus": 10,
+          "damageType": "necrotic",
+          "status": {
+            "id": "corroded",
+            "rounds": 2,
+            "value": 3
+          },
+          "description": "lashes brilliant violet-grey filaments that turn skin dry and brittle"
+        },
+        {
+          "name": "Blinding Refraction",
+          "damage": "2d8+6",
+          "attackBonus": 10,
+          "damageType": "psychic",
+          "status": {
+            "id": "confused",
+            "rounds": 2,
+            "value": 1
+          },
+          "description": "explodes in colors outside the human spectrum, scrambling sight and balance"
+        },
+        {
+          "name": "Meteor Ash-Wave",
+          "damage": "2d8+5",
+          "attackBonus": 9,
+          "damageType": "fire",
+          "status": {
+            "id": "burning",
+            "rounds": 2,
+            "value": 3
+          },
+          "description": "superheats vitrified Heath-Glass shards across the crater rim"
+        }
+      ],
+      "vitals": {
+        "health": 124,
+        "maxHealth": 124,
+        "stamina": 52,
+        "maxStamina": 52,
+        "morale": 24
+      },
+      "respawnHours": 0,
+      "isBoss": true,
+      "resistances": [
+        "piercing",
+        "slashing",
+        "frost"
+      ],
+      "vulnerabilities": [
+        "radiant",
+        "storm"
+      ],
+      "immune": [
+        "bleeding",
+        "poisoned",
+        "frightened"
+      ],
+      "appearance": "A roaring, shifting column of living brilliance spirals upward out of the scorched earth in shades no human eye was shaped to name. Vitrified shards of ash-grey glass rattle along the crater rim as its blinding filaments bend the twilight and sap color from the very stones."
+    },
+    {
+      "id": "cr_bs_boss_migo_overseer",
+      "name": "The Buzzing Archon of Yuggoth",
+      "category": "aberration",
+      "role": "boss",
+      "tier": 4,
+      "level": 10,
+      "maxHealth": 126,
+      "armorClass": 17,
+      "morale": 22,
+      "xpReward": 470,
+      "lootTableId": "lt_bs_boss_migo_overseer",
+      "description": "An elder crystalline-winged Mi-Go commander hovering above Prof. Hale's brain cylinder, armed with a twin-coil Yuggoth Induction Lance.",
+      "actions": [
+        {
+          "name": "Yuggoth Induction Beam",
+          "damage": "3d8+5",
+          "attackBonus": 10,
+          "damageType": "storm",
+          "status": {
+            "id": "shocked",
+            "rounds": 2,
+            "value": 3
+          },
+          "description": "fires a roaring purple-white arc of alien lightning across the cylinder vault"
+        },
+        {
+          "name": "Surgical Pincer-Flurry",
+          "damage": "2d8+6",
+          "attackBonus": 10,
+          "damageType": "slashing",
+          "status": {
+            "id": "bleeding",
+            "rounds": 2,
+            "value": 3
+          },
+          "description": "strikes rapidly with chilled nickel-alloy surgical blades"
+        },
+        {
+          "name": "Ninth-World Static",
+          "damage": "2d6+5",
+          "attackBonus": 9,
+          "damageType": "psychic",
+          "status": {
+            "id": "confused",
+            "rounds": 2,
+            "value": 1
+          },
+          "description": "drones at a pitch that turns human speech into insectile buzzes"
+        }
+      ],
+      "vitals": {
+        "health": 126,
+        "maxHealth": 126,
+        "stamina": 52,
+        "maxStamina": 52,
+        "morale": 22
+      },
+      "respawnHours": 0,
+      "isBoss": true,
+      "resistances": [
+        "frost",
+        "psychic",
+        "storm"
+      ],
+      "vulnerabilities": [
+        "acid",
+        "fire"
+      ],
+      "appearance": "Hovering effortlessly above the cold steel floor on shimmering, crystalline-veined wings, this elder Yuggoth commander dwarfs its pinkish kin. Crackling arcs of purple-white light snap along the twin coils of its induction lance while a resonant, insectile drone vibrates through the stone."
+    },
+    {
+      "id": "cr_bs_boss_abyssal_shoggoth",
+      "name": "The Tekeli-li Shoggoth of the Ossuary",
+      "category": "aberration",
+      "role": "boss",
+      "tier": 4,
+      "level": 12,
+      "maxHealth": 162,
+      "armorClass": 16,
+      "morale": 26,
+      "xpReward": 560,
+      "lootTableId": "lt_bs_boss_shoggoth",
+      "description": "A train-car-sized cataract of boiling black protoplasm surging between fused galleon hulls, forming dozens of glowing green eyes and piping in dreadful mimicry. Blades and lead bullets do nothing - burn or electrocute it!",
+      "actions": [
+        {
+          "name": "Tidal Protoplasm Crush",
+          "damage": "3d10+6",
+          "attackBonus": 11,
+          "damageType": "bludgeoning",
+          "description": "rolls a mountain of glistening black slime directly over your barricade"
+        },
+        {
+          "name": "Caustic Absorption",
+          "damage": "3d6+5",
+          "attackBonus": 10,
+          "damageType": "acid",
+          "status": {
+            "id": "corroded",
+            "rounds": 3,
+            "value": 4
+          },
+          "description": "lashes dissolving tendrils that blister steel and canvas"
+        },
+        {
+          "name": "Tekeli-li Crescendo",
+          "damage": "2d8+6",
+          "attackBonus": 10,
+          "damageType": "psychic",
+          "status": {
+            "id": "frightened",
+            "rounds": 2,
+            "value": 1
+          },
+          "description": "pipes an ear-splitting chorus from forty improvised mouths at once"
+        }
+      ],
+      "vitals": {
+        "health": 162,
+        "maxHealth": 162,
+        "stamina": 60,
+        "maxStamina": 60,
+        "morale": 26
+      },
+      "respawnHours": 0,
+      "isBoss": true,
+      "resistances": [
+        "bludgeoning",
+        "frost",
+        "necrotic"
+      ],
+      "vulnerabilities": [
+        "fire",
+        "storm"
+      ],
+      "immune": [
+        "piercing",
+        "slashing",
+        "bleeding",
+        "poisoned",
+        "frightened"
+      ],
+      "appearance": "Surging between salt-rotted timbers like a runaway locomotive of boiling black jelly, this colossal cataract of protoplasm fills the cavern with an acrid, bituminous stench. Dozens of glowing green eyes and gaping mouths erupt across its heaving crest, piping a deafening, wet chorus."
+    },
+    {
+      "id": "cr_bs_boss_star_spawn_priest",
+      "name": "K'thun-R'lyeh, Star-Spawn High Priest",
+      "category": "aberration",
+      "role": "boss",
+      "tier": 4,
+      "level": 14,
+      "maxHealth": 195,
+      "armorClass": 19,
+      "morale": 30,
+      "xpReward": 750,
+      "lootTableId": "lt_bs_boss_star_spawn",
+      "description": "A colossal twenty-foot winged scion of Great Cthulhu standing before the Great Green Door of R'lyeh, wreathed in five-tide stormlight and impossible non-Euclidean shadows.",
+      "actions": [
+        {
+          "name": "Great Door Rend",
+          "damage": "3d10+7",
+          "attackBonus": 12,
+          "damageType": "slashing",
+          "status": {
+            "id": "bleeding",
+            "rounds": 3,
+            "value": 4
+          },
+          "description": "cleaves the wet salt air with gigantic basalt-hard claws"
+        },
+        {
+          "name": "Call of the Sleeping House",
+          "damage": "3d8+6",
+          "attackBonus": 12,
+          "damageType": "psychic",
+          "status": {
+            "id": "frightened",
+            "rounds": 2,
+            "value": 1
+          },
+          "description": "unleashes the waking dream of R'lyeh straight into every mortal nerve"
+        },
+        {
+          "name": "Syzygy Maelstrom",
+          "damage": "3d8+6",
+          "attackBonus": 11,
+          "damageType": "frost",
+          "status": {
+            "id": "chilled",
+            "rounds": 2,
+            "value": 3
+          },
+          "description": "slams a freezing wave of black ocean pressure across the amphitheater"
+        }
+      ],
+      "vitals": {
+        "health": 195,
+        "maxHealth": 195,
+        "stamina": 68,
+        "maxStamina": 68,
+        "morale": 30
+      },
+      "respawnHours": 0,
+      "isBoss": true,
+      "resistances": [
+        "piercing",
+        "slashing",
+        "frost",
+        "psychic",
+        "necrotic"
+      ],
+      "vulnerabilities": [
+        "radiant",
+        "fire",
+        "storm"
+      ],
+      "immune": [
+        "poisoned"
+      ],
+      "appearance": "Standing twenty feet tall before wet cyclopean stone, this winged, octopus-headed colossus radiates a suffocating pressure that makes shadows lean at impossible angles. Cold five-tide stormlight crackles down its vast folded pinions and wet green talons as its writhing beard of tentacles stirs in the salt gale."
+    }
+  ]
+}

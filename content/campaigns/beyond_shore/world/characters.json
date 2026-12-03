@@ -1,1 +1,1580 @@
-{"characters":[{"id":"npc_bs_dr_armitage","name":"Dr. Henry Armitage","role":"Chief Librarian of Orne Library","title":"Chief Librarian of Orne Library","locationId":"loc_bs_orne_library","factionId":"faction_bs_miskatonic","dialogueId":"dlg_bs_dr_armitage","description":"Silver-haired Miskatonic scholar with keen eyes behind wire spectacles, guardian of the chained Restricted Stacks and veteran of Arkham's darkest secrets.","equipment":{"body":"item_bs_trench_coat","back":"item_bs_miskatonic_mantle","ring":"item_bs_miskatonic_signet"},"inventory":["item_bs_orne_passkey","item_bs_smelling_salts"],"drachmae":65,"vitals":{"health":32,"maxHealth":32,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_bs_agent_malone","name":"Agent Thomas Malone","role":"Federal Treasury Investigator","title":"Federal Treasury Investigator","locationId":"loc_bs_arkham_square","factionId":"faction_bs_federal_bureau","dialogueId":"dlg_bs_agent_malone","description":"Sharp-jawed Treasury Department operative in a rain-darkened wool overcoat, quietly assembling the federal dossier on Innsmouth smuggling and Devil Reef.","equipment":{"main_hand":"item_bs_heavy_automatic","body":"item_bs_federal_vest","head":"item_bs_investigator_fedora"},"inventory":["item_bs_federal_warrant","item_bs_smelling_salts"],"drachmae":80,"vitals":{"health":42,"maxHealth":42,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":15,"attackBonus":6,"damage":"1d10+3"}},{"id":"npc_bs_captain_zadok","name":"Old Zadok Allen","role":"Weather-Beaten Harbor Pilot","title":"Weather-Beaten Harbor Pilot","locationId":"loc_bs_greyrock_pier","factionId":"faction_bs_redhook_mariners","dialogueId":"dlg_bs_captain_zadok","description":"A ninety-year-old coastal mariner whose trembling hands still splice hemp faster than men half his age. He alone remembers Obed Marsh's first midnight pact on Devil Reef.","equipment":{"body":"item_bs_oilskin_parka","feet":"item_bs_deck_boots"},"inventory":["item_bs_skiff_pass","item_bs_absinthe_phial"],"drachmae":30,"vitals":{"health":26,"maxHealth":26,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_bs_henry_akeley","name":"Henry Akeley","role":"Reclusive Northfield Folklorist","title":"Reclusive Northfield Folklorist","locationId":"loc_bs_akeley_farmhouse","factionId":"faction_bs_miskatonic","dialogueId":"dlg_bs_henry_akeley","description":"Hunched beside a humming wax-cylinder phonograph in a dim parlor, speaking in an oddly dry whisper while clutching his rifle near the shuttered window.","equipment":{"main_hand":"item_bs_double_shotgun","body":"item_bs_trench_coat"},"inventory":["item_bs_mine_key","item_bs_laudanum_tonic"],"drachmae":45,"vitals":{"health":30,"maxHealth":30,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_bs_comp_clara","name":"Clara Vance","role":"Arkham Advertiser Investigative Reporter","title":"Arkham Advertiser Investigative Reporter","locationId":"loc_bs_arkham_square","factionId":"faction_bs_miskatonic","dialogueId":"dlg_bs_comp_clara","description":"Quick-witted presswoman carrying a folding Kodak camera, shorthand notebook, and a snub-nosed revolver tucked inside her trench pocket.","equipment":{"main_hand":"item_bs_service_revolver","body":"item_bs_trench_coat"},"inventory":["item_bs_field_camera","item_bs_smelling_salts"],"drachmae":45,"vitals":{"health":34,"maxHealth":34,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":14,"attackBonus":5,"damage":"1d8+2"},"companion":{"role":"Investigative Sleuth & Marksman","attackBonus":5,"damage":"1d8+2","skillBonus":{"investigation":2,"persuasion":2},"description":"Fearless Arkham reporter who spots concealed clues and lays down steady .38 covering fire."}},{"id":"npc_bs_comp_marcus","name":"Bosun Marcus Cole","role":"Redhook Veteran Harpooner","title":"Redhook Veteran Harpooner","locationId":"loc_bs_redhook_wharf","factionId":"faction_bs_redhook_mariners","dialogueId":"dlg_bs_comp_marcus","description":"Broad-shouldered New Bedford whaler with salt-crusted knuckles, a barbed deck harpoon, and iron nerves forged on three oceans.","equipment":{"main_hand":"item_bs_whaling_harpoon","body":"item_bs_oilskin_parka","feet":"item_bs_deck_boots"},"inventory":["item_bs_signal_flare","item_bs_hard_rations"],"drachmae":40,"vitals":{"health":46,"maxHealth":46,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":15,"attackBonus":6,"damage":"1d10+3"},"companion":{"role":"Maritime Vanguard & Harpooner","attackBonus":6,"damage":"1d10+3","skillBonus":{"athletics":2,"survival":2},"description":"Steadfast Redhook deckhand who anchors the frontline against amphibious monsters and coastal squalls."}},{"id":"npc_bs_comp_nora","name":"Dr. Nora Lin","role":"Sanitarium Trauma Surgeon","title":"Sanitarium Trauma Surgeon","locationId":"loc_bs_arkham_sanitarium","factionId":"faction_bs_sanitarium","dialogueId":"dlg_bs_comp_nora","description":"Cool-headed field physician trained in both surgery and psychiatric shock; carries smelling salts, scalpels, and calm clinical resolve.","equipment":{"main_hand":"item_bs_surgical_scalpel","body":"item_bs_rubber_labcoat"},"inventory":["item_bs_laudanum_tonic","item_bs_smelling_salts"],"drachmae":55,"vitals":{"health":32,"maxHealth":32,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":5,"damage":"1d6+3"},"companion":{"role":"Field Surgeon & Sanity Anchor","attackBonus":5,"damage":"1d6+3","skillBonus":{"medicine":2,"perception":2},"description":"Calm Arkham physician who spots structural weaknesses and keeps nerves steady in cosmic terror."}},{"id":"npc_bs_comp_elias","name":"Elias Ward","role":"Dreamlands Antiquarian & Tunnel Guide","title":"Dreamlands Antiquarian & Tunnel Guide","locationId":"loc_bs_french_hill_alley","factionId":"faction_bs_dreamlands_seekers","dialogueId":"dlg_bs_comp_elias","description":"Pale collector of silver keys and forgotten maps who knows every brick drain beneath Arkham and walks calmly where lantern light dies.","equipment":{"main_hand":"item_bs_silver_swordcane","back":"item_bs_dreamlands_cloak"},"inventory":["item_bs_absinthe_phial","item_bs_chalk_stick"],"drachmae":50,"vitals":{"health":34,"maxHealth":34,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":14,"attackBonus":5,"damage":"1d8+3"},"companion":{"role":"Occultist & Subterranean Scout","attackBonus":5,"damage":"1d8+3","skillBonus":{"mythology_lore":2,"stealth":2},"description":"Soft-spoken occult scout skilled in silent passage and arcane counter-measures."}},{"id":"npc_bs_bellamy","name":"Arthur Bellamy","role":"Gunsmith & Hardware Proprietor","title":"Gunsmith & Hardware Proprietor","locationId":"loc_bs_bellamy_hardware","factionId":"faction_bs_redhook_mariners","dialogueId":"dlg_bs_bellamy","description":"Oil-smudged New England gunsmith and marine outfitter who believes solid steel, clean rifling, and dry powder solve ninety percent of life's troubles.","equipment":{"main_hand":"item_bs_trench_shotgun","body":"item_bs_trench_coat"},"inventory":[],"drachmae":220,"vitals":{"health":36,"maxHealth":36,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"},"isMerchant":true,"merchantInventory":[{"itemId":"item_bs_kit_gunsmith","price":30,"stock":3},{"itemId":"item_bs_lockpick_set","price":22,"stock":4},{"itemId":"item_bs_pocket_torch","price":16,"stock":4},{"itemId":"item_bs_service_revolver","price":34,"stock":2},{"itemId":"item_bs_trench_shotgun","price":64,"stock":2},{"itemId":"item_bs_bolt_rifle","price":70,"stock":2},{"itemId":"item_bs_trench_coat","price":36,"stock":2},{"itemId":"item_bs_iron_buckler","price":28,"stock":2},{"itemId":"item_bs_trench_knife","price":34,"stock":2},{"itemId":"mat_bs_cold_steel","price":15,"stock":6},{"itemId":"mat_bs_tempered_iron","price":13,"stock":6},{"itemId":"mat_bs_tarnished_brass","price":14,"stock":6},{"itemId":"mat_bs_copper_wire","price":11,"stock":6},{"itemId":"mat_bs_walnut_stock","price":12,"stock":5},{"itemId":"mat_bs_lead_shot","price":10,"stock":6},{"itemId":"mat_bs_black_powder","price":13,"stock":6},{"itemId":"mat_bs_vulcanized_rubber","price":19,"stock":4},{"itemId":"mat_bs_optical_glass","price":26,"stock":3}]},{"id":"npc_bs_mrs_millbrook","name":"Mrs. Clara Millbrook","role":"Boarding House Keeper","title":"Boarding House Keeper","locationId":"loc_bs_millbrook_boarding","factionId":"faction_bs_st_jude","dialogueId":"dlg_bs_mrs_millbrook","description":"Crisp-aproned widow running Saltbridge's warmest boarding house; keeps hot clam chowder on the stove and a sharp ear for nervous guests.","equipment":{},"inventory":[],"drachmae":140,"vitals":{"health":24,"maxHealth":24,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"},"isMerchant":true,"merchantInventory":[{"itemId":"item_bs_hot_chowder","price":14,"stock":6},{"itemId":"item_bs_hard_rations","price":10,"stock":8},{"itemId":"item_bs_strong_coffee","price":9,"stock":8},{"itemId":"item_bs_smelling_salts","price":16,"stock":5},{"itemId":"item_bs_investigator_fedora","price":16,"stock":2},{"itemId":"item_bs_hobnailed_boots","price":22,"stock":2}]},{"id":"npc_bs_dr_graves","name":"Dr. Alistair Graves","role":"Arkham Apothecary & Chemist","title":"Arkham Apothecary & Chemist","locationId":"loc_bs_arkham_square","factionId":"faction_bs_sanitarium","dialogueId":"dlg_bs_dr_graves","description":"Meticulous corner pharmacist surrounded by cobalt reagent jars, brass balances, and emergency nerve tonics for coastal townsfolk.","equipment":{},"inventory":[],"drachmae":210,"vitals":{"health":28,"maxHealth":28,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"},"isMerchant":true,"merchantInventory":[{"itemId":"item_bs_kit_apothecary","price":30,"stock":3},{"itemId":"item_bs_smelling_salts","price":16,"stock":8},{"itemId":"item_bs_laudanum_tonic","price":24,"stock":6},{"itemId":"item_bs_camphor_salve","price":22,"stock":6},{"itemId":"item_bs_adrenaline_ampoule","price":44,"stock":3},{"itemId":"item_bs_morphine_syrette","price":36,"stock":4},{"itemId":"item_bs_phosphorus_bomb","price":38,"stock":4},{"itemId":"item_bs_acid_flask","price":36,"stock":4},{"itemId":"item_bs_surgical_scalpel","price":24,"stock":2},{"itemId":"item_bs_rubber_labcoat","price":54,"stock":2},{"itemId":"mat_bs_mineral_spirits","price":12,"stock":6},{"itemId":"mat_bs_rock_salt","price":9,"stock":6},{"itemId":"mat_bs_white_phosphorus","price":28,"stock":5},{"itemId":"mat_bs_quicksilver","price":26,"stock":4},{"itemId":"mat_bs_bismuth_ore","price":26,"stock":4},{"itemId":"mat_bs_beeswax_resin","price":10,"stock":6}]},{"id":"npc_bs_evelyn_corwin","name":"Evelyn Corwin","role":"Antiquarian & Occult Curio Dealer","title":"Antiquarian & Occult Curio Dealer","locationId":"loc_bs_miskatonic_quad","factionId":"faction_bs_dreamlands_seekers","dialogueId":"dlg_bs_evelyn_corwin","description":"Poised bookbinder operating out of a quiet stone shop opposite the Quadrangle; sells sterling silver wards, vellum, and hushed occult tools.","equipment":{},"inventory":[],"drachmae":230,"vitals":{"health":28,"maxHealth":28,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"},"isMerchant":true,"merchantInventory":[{"itemId":"item_bs_kit_occult","price":30,"stock":3},{"itemId":"item_bs_silver_athame","price":32,"stock":2},{"itemId":"item_bs_silver_swordcane","price":38,"stock":2},{"itemId":"item_bs_occult_grimoire","price":66,"stock":2},{"itemId":"item_bs_miskatonic_signet","price":36,"stock":2},{"itemId":"item_bs_soapstone_charm","price":28,"stock":3},{"itemId":"item_bs_copper_circlet","price":54,"stock":2},{"itemId":"item_bs_miskatonic_mantle","price":50,"stock":2},{"itemId":"item_bs_chalk_stick","price":12,"stock":6},{"itemId":"mat_bs_silver_wire","price":30,"stock":5},{"itemId":"mat_bs_parchment_vellum","price":13,"stock":6},{"itemId":"mat_bs_carved_soapstone","price":16,"stock":5},{"itemId":"mat_bs_beeswax_resin","price":10,"stock":6},{"itemId":"mat_bs_rock_salt","price":9,"stock":6}]},{"id":"npc_bs_capt_rutherford","name":"Captain Amos Rutherford","role":"Redhook Maritime Outfitter","title":"Redhook Maritime Outfitter","locationId":"loc_bs_redhook_wharf","factionId":"faction_bs_redhook_mariners","dialogueId":"dlg_bs_capt_rutherford","description":"Grizzled cod-schooner master supplying Redhook Wharf with harpoons, storm oilskins, flares, and seaworthy brass fittings.","equipment":{"main_hand":"item_bs_whaling_harpoon","body":"item_bs_oilskin_parka"},"inventory":[],"drachmae":200,"vitals":{"health":38,"maxHealth":38,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"},"isMerchant":true,"merchantInventory":[{"itemId":"item_bs_whaling_harpoon","price":40,"stock":2},{"itemId":"item_bs_oilskin_parka","price":38,"stock":2},{"itemId":"item_bs_storm_cape","price":28,"stock":2},{"itemId":"item_bs_deck_boots","price":44,"stock":2},{"itemId":"item_bs_signal_flare","price":18,"stock":6},{"itemId":"item_bs_flare_pistol","price":44,"stock":2},{"itemId":"item_bs_brass_compass","price":22,"stock":3},{"itemId":"mat_bs_oiled_sailcloth","price":12,"stock":6},{"itemId":"mat_bs_tarred_hemp","price":9,"stock":6},{"itemId":"mat_bs_whalebone","price":22,"stock":4},{"itemId":"mat_bs_marine_brass","price":24,"stock":5},{"itemId":"mat_bs_kerosene_oil","price":11,"stock":6}]},{"id":"npc_bs_hiram_pike","name":"Postmaster Hiram Pike","role":"Pinehollow General Storekeeper","title":"Pinehollow General Storekeeper","locationId":"loc_bs_pinehollow_store","factionId":"faction_bs_redhook_mariners","dialogueId":"dlg_bs_hiram_pike","description":"Wiry country storekeeper who stocks kerosene, hunting shells, and trail supplies while keeping a wary eye on the hills toward Dunwich.","equipment":{},"inventory":[],"drachmae":165,"vitals":{"health":28,"maxHealth":28,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"},"isMerchant":true,"merchantInventory":[{"itemId":"item_bs_double_shotgun","price":46,"stock":2},{"itemId":"item_bs_hard_rations","price":10,"stock":8},{"itemId":"item_bs_smelling_salts","price":16,"stock":5},{"itemId":"item_bs_field_camera","price":40,"stock":2},{"itemId":"item_bs_tin_whistle","price":10,"stock":4},{"itemId":"mat_bs_kerosene_oil","price":11,"stock":6},{"itemId":"mat_bs_seasoned_ashwood","price":11,"stock":6},{"itemId":"mat_bs_cured_leather","price":14,"stock":5},{"itemId":"mat_bs_black_powder","price":13,"stock":6},{"itemId":"mat_bs_copper_wire","price":11,"stock":5}]},{"id":"npc_bs_danforth_yard","name":"Yardmaster Walter Danforth","role":"Northfield Freight Quartermaster","title":"Northfield Freight Quartermaster","locationId":"loc_bs_northfield_yard","factionId":"faction_bs_federal_bureau","dialogueId":"dlg_bs_danforth_yard","description":"Gruff rail-yard boss with a steam-whistle voice; keeps blasting cordite, heavy sledges, and coffee hot for freight crews.","equipment":{},"inventory":[],"drachmae":195,"vitals":{"health":36,"maxHealth":36,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"},"isMerchant":true,"merchantInventory":[{"itemId":"item_bs_quarry_sledge","price":48,"stock":2},{"itemId":"item_bs_fire_axe","price":32,"stock":2},{"itemId":"item_bs_strong_coffee","price":9,"stock":8},{"itemId":"item_bs_dynamite_bundle","price":68,"stock":3},{"itemId":"item_bs_federal_vest","price":70,"stock":2},{"itemId":"mat_bs_cordite_charge","price":24,"stock":5},{"itemId":"mat_bs_tempered_iron","price":13,"stock":6},{"itemId":"mat_bs_optical_glass","price":26,"stock":4},{"itemId":"mat_bs_bismuth_ore","price":26,"stock":4}]},{"id":"npc_bs_brian_omalley","name":"Brian O'Malley","role":"First National Grocery Clerk","title":"First National Grocery Clerk","locationId":"loc_bs_innsmouth_square","factionId":"faction_bs_redhook_mariners","dialogueId":"dlg_bs_brian_omalley","description":"A bright-eyed Arkham teenager transferred to manage Innsmouth's chain grocery; he is the one sane outsider left in town and desperate to share what he has seen.","equipment":{},"inventory":[],"drachmae":150,"vitals":{"health":24,"maxHealth":24,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"},"isMerchant":true,"merchantInventory":[{"itemId":"item_bs_heavy_automatic","price":58,"stock":2},{"itemId":"item_bs_smelling_salts","price":16,"stock":6},{"itemId":"item_bs_absinthe_phial","price":20,"stock":5},{"itemId":"item_bs_laudanum_tonic","price":24,"stock":5},{"itemId":"item_bs_lockpick_set","price":22,"stock":3},{"itemId":"mat_bs_silver_wire","price":30,"stock":4},{"itemId":"mat_bs_optical_glass","price":26,"stock":3}]},{"id":"npc_bs_stationmaster_pierce","name":"Stationmaster Owen Pierce","role":"Saltbridge Depot Clerk","title":"Saltbridge Depot Clerk","locationId":"loc_bs_saltbridge_depot","factionId":"faction_bs_redhook_mariners","dialogueId":"dlg_bs_stationmaster_pierce","description":"Tired Boston & Maine night dispatcher gripping a brass lantern and sorting delayed coastal mail-bags.","equipment":{},"inventory":[],"drachmae":35,"vitals":{"health":28,"maxHealth":28,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_bs_father_callahan","name":"Father Patrick Callahan","role":"Rector of St. Jude's Parish","title":"Rector of St. Jude's Parish","locationId":"loc_bs_st_jude_parish","factionId":"faction_bs_st_jude","dialogueId":"dlg_bs_father_callahan","description":"Gentle, steel-spined parish priest who tends terrified dockworkers and keeps a warded brass pendulum chiming steadily in the belfry.","equipment":{"neck":"item_bs_st_jude_rosary"},"inventory":[],"drachmae":35,"vitals":{"health":28,"maxHealth":28,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_bs_dr_ward","name":"Dr. Evelyn Ward","role":"Superintendent of Arkham Sanitarium","title":"Superintendent of Arkham Sanitarium","locationId":"loc_bs_arkham_sanitarium","factionId":"faction_bs_sanitarium","dialogueId":"dlg_bs_dr_ward","description":"Brilliant alienist who refuses to dismiss the coastal dream epidemic as mere hysteria, documenting every green-door sketch in Ward C.","equipment":{},"inventory":[],"drachmae":35,"vitals":{"health":28,"maxHealth":28,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_bs_prof_rice","name":"Prof. Warren Rice","role":"Miskatonic Professor of Applied Mechanics & Lore","title":"Miskatonic Professor of Applied Mechanics & Lore","locationId":"loc_bs_miskatonic_quad","factionId":"faction_bs_miskatonic","dialogueId":"dlg_bs_prof_rice","description":"Dr. Armitage's pragmatic colleague in the Science Annex, pioneering hybrid devices that marry 1920s gunsmithing and chemistry to Mythos metals.","equipment":{},"inventory":[],"drachmae":35,"vitals":{"health":28,"maxHealth":28,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_bs_constable_morse","name":"Constable Walter Morse","role":"Arkham Night Watch Sergeant","title":"Arkham Night Watch Sergeant","locationId":"loc_bs_arkham_square","factionId":"faction_bs_federal_bureau","dialogueId":"dlg_bs_constable_morse","description":"Sturdy Massachusetts policeman with a billy-club and deep suspicion of coastal bootleggers creeping up from Innsmouth.","equipment":{},"inventory":[],"drachmae":35,"vitals":{"health":28,"maxHealth":28,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_bs_keeper_silas","name":"Keeper Silas Grant","role":"Harborview Lighthouse Keeper","title":"Harborview Lighthouse Keeper","locationId":"loc_bs_harborview_light","factionId":"faction_bs_redhook_mariners","dialogueId":"dlg_bs_keeper_silas","description":"Solitary keeper of the granite headland beacon who watches the southern sound through cracked brass optics.","equipment":{},"inventory":[],"drachmae":35,"vitals":{"health":28,"maxHealth":28,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_bs_mate_brennan","name":"Trawler-Mate Owen Brennan","role":"Redhook Fisherman","title":"Redhook Fisherman","locationId":"loc_bs_redhook_wharf","factionId":"faction_bs_redhook_mariners","dialogueId":"dlg_bs_mate_brennan","description":"Salt-chapped young deckhand pacing Redhook Wharf after his brother's trawler drifted past Devil Reef in the fog.","equipment":{},"inventory":[],"drachmae":35,"vitals":{"health":28,"maxHealth":28,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_bs_capt_voss","name":"Captain Jude Voss","role":"Coldwater Cove Smuggler Broker","title":"Coldwater Cove Smuggler Broker","locationId":"loc_bs_coldwater_cove","factionId":"faction_bs_marsh_syndicate","dialogueId":"dlg_bs_capt_voss","description":"Slick coastal rum-runner dealing in Marsh gold and forbidden curios for investigators willing to trade scruples for Forbidden Insight.","equipment":{"main_hand":"item_bs_heavy_automatic","body":"item_bs_oilskin_parka"},"inventory":[],"drachmae":35,"vitals":{"health":28,"maxHealth":28,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_bs_gilman_clerk","name":"Gilman House Night Clerk","role":"Innsmouth Hotel Attendant","title":"Innsmouth Hotel Attendant","locationId":"loc_bs_gilman_house","factionId":"faction_bs_dagon_order","dialogueId":"dlg_bs_gilman_clerk","description":"A stoop-necked clerk with watery unblinking eyes who writes every guest's room number in wet green ink.","equipment":{},"inventory":[],"drachmae":35,"vitals":{"health":28,"maxHealth":28,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_bs_deaconess_selena","name":"Deaconess Selena Waite","role":"Voice of the Esoteric Order","title":"Voice of the Esoteric Order","locationId":"loc_bs_esoteric_order_hall","factionId":"faction_bs_dagon_order","dialogueId":"dlg_bs_deaconess_selena","description":"Regal, unsettlingly ageless Innsmouth noblewoman draped in sea-green silk, testing whether outsiders dare learn the Three Oaths of Dagon.","equipment":{},"inventory":[],"drachmae":35,"vitals":{"health":28,"maxHealth":28,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_bs_caleb_turner","name":"Foreman Caleb Turner","role":"Alder Creek Sawmill Master","title":"Alder Creek Sawmill Master","locationId":"loc_bs_alder_creek","factionId":"faction_bs_redhook_mariners","dialogueId":"dlg_bs_caleb_turner","description":"Square-jawed timberman keeping Alder Creek's waterwheel turning and organizing night watches against the hill-birds from Dunwich.","equipment":{},"inventory":[],"drachmae":35,"vitals":{"health":28,"maxHealth":28,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_bs_zebulon_whateley","name":"Old Zebulon Whateley","role":"Dunwich Crossroads Elder","title":"Dunwich Crossroads Elder","locationId":"loc_bs_dunwich_village","factionId":"faction_bs_dunwich_clans","dialogueId":"dlg_bs_zebulon_whateley","description":"A bent, white-bearded cousin of the healthier branch of the Whateleys who quietly dreads what Wilbur's kin summoned atop Sentinel Hill.","equipment":{},"inventory":[],"drachmae":35,"vitals":{"health":28,"maxHealth":28,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_bs_dr_eli_marsh","name":"Dr. Eli Marsh","role":"Miskatonic Field Geologist","title":"Miskatonic Field Geologist","locationId":"loc_bs_heath_perimeter","factionId":"faction_bs_miskatonic","dialogueId":"dlg_bs_dr_eli_marsh","description":"Dust-coated university scientist camped behind the Blasted Heath quarantine stakes, measuring strange purple static from the Gardner well.","equipment":{},"inventory":[],"drachmae":35,"vitals":{"health":28,"maxHealth":28,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_bs_gus_kowalski","name":"Foreman Gus Kowalski","role":"Blackstone Quarry Blaster","title":"Blackstone Quarry Blaster","locationId":"loc_bs_blackstone_quarry","factionId":"faction_bs_redhook_mariners","dialogueId":"dlg_bs_gus_kowalski","description":"Stocky quarryman nursing a bandaged shoulder after five-pointed star fossils and winged shapes chased his blasting crew off the upper ledge.","equipment":{},"inventory":[],"drachmae":35,"vitals":{"health":28,"maxHealth":28,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_bs_trapper_gideon","name":"Gideon Cole","role":"Black Woods Trapper","title":"Black Woods Trapper","locationId":"loc_bs_black_woods_trail","factionId":"faction_bs_redhook_mariners","dialogueId":"dlg_bs_trapper_gideon","description":"Quiet hill trapper tracking giant crab-like tracks in the spruce mud toward Round Hill's sealed tin workings.","equipment":{},"inventory":[],"drachmae":35,"vitals":{"health":28,"maxHealth":28,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_bs_pickman_pupil","name":"The Hooded Sketcher","role":"Pickman's Catacomb Pupil","title":"Pickman's Catacomb Pupil","locationId":"loc_bs_christchurch_crypt","factionId":"faction_bs_pickman_circle","dialogueId":"dlg_bs_pickman_pupil","description":"An eccentric charcoal artist perched calmly atop an overturned sarcophagus, trading underground secrets with the ghouls of Christchurch.","equipment":{},"inventory":[],"drachmae":35,"vitals":{"health":28,"maxHealth":28,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_bs_veiled_seeker","name":"Randolph's Veiled Confidant","role":"Dreamlands Seeker","title":"Dreamlands Seeker","locationId":"loc_bs_st_jude_parish","factionId":"faction_bs_dreamlands_seekers","dialogueId":"dlg_bs_veiled_seeker","description":"A soft-spoken scholar in a grey wool shawl seeking the two parted halves of Randolph Carter's Silver Key before the Fourth Tide crests.","equipment":{},"inventory":[],"drachmae":35,"vitals":{"health":28,"maxHealth":28,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_bs_mate_halvorsen","name":"Erik Halvorsen","role":"Hospitalized Sailor from the Alert","title":"Hospitalized Sailor from the Alert","locationId":"loc_bs_arkham_sanitarium","factionId":"faction_bs_sanitarium","dialogueId":"dlg_bs_mate_halvorsen","description":"A feverish Norwegian deckhand clutching charcoal stubs in Ward C, muttering endlessly about green stone doors and the yacht Alert.","equipment":{},"inventory":[],"drachmae":35,"vitals":{"health":28,"maxHealth":28,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_bs_cult_courier","name":"Joe Sargent's Bus Runner","role":"Innsmouth Turnpike Informant","title":"Innsmouth Turnpike Informant","locationId":"loc_bs_innsmouth_turnpike","factionId":"faction_bs_marsh_syndicate","dialogueId":"dlg_bs_cult_courier","description":"A nervous coast runner waiting beside the sagging bus-post, willing to whisper turnpike warnings for cash or clout.","equipment":{},"inventory":[],"drachmae":35,"vitals":{"health":28,"maxHealth":28,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_bs_prof_hale_relay","name":"Prof. Gordon Hale (Cylinder Voice)","role":"Captive Miskatonic Archaeologist","title":"Captive Miskatonic Archaeologist","locationId":"loc_bs_migo_outpost","factionId":"faction_bs_miskatonic","dialogueId":"dlg_bs_prof_hale_relay","description":"Through the tuned brass vocal horn of a gleaming nickel brain-cylinder speaks your missing mentor, miraculously lucid inside the Mi-Go vault.","equipment":{},"inventory":[],"drachmae":35,"vitals":{"health":28,"maxHealth":28,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_bs_nyarlathotep","name":"The Black Pharaoh","role":"Avatar of Nyarlathotep","title":"Avatar of Nyarlathotep","locationId":"loc_bs_whispering_gallery","factionId":"faction_bs_cthulhu_cult","dialogueId":"dlg_bs_nyarlathotep","description":"Tall, bronze-skinned, and impeccably draped in dark linen shot through with gold dust; the Crawling Chaos smiles like a chessmaster offering a private bargain.","equipment":{"neck":"item_bs_nyarlathotep_ankh"},"inventory":[],"drachmae":35,"vitals":{"health":120,"maxHealth":120,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":19,"attackBonus":11,"damage":"3d8+5"}},{"id":"npc_bs_nodens_echo","name":"Grey-Cloaked Hunter of the Abyss","role":"Emissary of Nodens","title":"Emissary of Nodens","locationId":"loc_bs_star_observatory","factionId":"faction_bs_dreamlands_seekers","dialogueId":"dlg_bs_nodens_echo","description":"A silver-bearded figure wrapped in sea-spray and starlight atop the Astral Spire, watching mortals who dare defy Great Cthulhu and Nyarlathotep alike.","equipment":{},"inventory":[],"drachmae":35,"vitals":{"health":28,"maxHealth":28,"stamina":18,"maxStamina":18,"morale":14},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}}]}
+{
+  "characters": [
+    {
+      "id": "npc_bs_dr_armitage",
+      "name": "Dr. Henry Armitage",
+      "role": "Chief Librarian of Orne Library",
+      "title": "Chief Librarian of Orne Library",
+      "locationId": "loc_bs_orne_library",
+      "factionId": "faction_bs_miskatonic",
+      "dialogueId": "dlg_bs_dr_armitage",
+      "description": "Silver-haired Miskatonic scholar with keen eyes behind wire spectacles, guardian of the chained Restricted Stacks and veteran of Arkham's darkest secrets.",
+      "equipment": {
+        "body": "item_bs_trench_coat",
+        "back": "item_bs_miskatonic_mantle",
+        "ring": "item_bs_miskatonic_signet"
+      },
+      "inventory": [
+        "item_bs_orne_passkey",
+        "item_bs_smelling_salts"
+      ],
+      "drachmae": 65,
+      "vitals": {
+        "health": 32,
+        "maxHealth": 32,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Trim silver hair frames a lined, scholarly face sharpened by keen eyes peering through thin wire-rimmed spectacles. He wears a dark wool academic mantle over a neat tweed coat, a heavy university signet glinting on his ink-stained hand amidst the scent of old leather bindings."
+    },
+    {
+      "id": "npc_bs_agent_malone",
+      "name": "Agent Thomas Malone",
+      "role": "Federal Treasury Investigator",
+      "title": "Federal Treasury Investigator",
+      "locationId": "loc_bs_arkham_square",
+      "factionId": "faction_bs_federal_bureau",
+      "dialogueId": "dlg_bs_agent_malone",
+      "description": "Sharp-jawed Treasury Department operative in a rain-darkened wool overcoat, quietly assembling the federal dossier on Innsmouth smuggling and Devil Reef.",
+      "equipment": {
+        "main_hand": "item_bs_heavy_automatic",
+        "body": "item_bs_federal_vest",
+        "head": "item_bs_investigator_fedora"
+      },
+      "inventory": [
+        "item_bs_federal_warrant",
+        "item_bs_smelling_salts"
+      ],
+      "drachmae": 80,
+      "vitals": {
+        "health": 42,
+        "maxHealth": 42,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 15,
+        "attackBonus": 6,
+        "damage": "1d10+3"
+      },
+      "appearance": "Rainwater beads along the brim of his tilted felt fedora and darkens the broad shoulders of his tailored wool overcoat. With a square jaw, cool appraising eyes, and the quiet bulk of a heavy automatic resting beneath his lapel, he carries himself with crisp federal poise."
+    },
+    {
+      "id": "npc_bs_captain_zadok",
+      "name": "Old Zadok Allen",
+      "role": "Weather-Beaten Harbor Pilot",
+      "title": "Weather-Beaten Harbor Pilot",
+      "locationId": "loc_bs_greyrock_pier",
+      "factionId": "faction_bs_redhook_mariners",
+      "dialogueId": "dlg_bs_captain_zadok",
+      "description": "A ninety-year-old coastal mariner whose trembling hands still splice hemp faster than men half his age. He alone remembers Obed Marsh's first midnight pact on Devil Reef.",
+      "equipment": {
+        "body": "item_bs_oilskin_parka",
+        "feet": "item_bs_deck_boots"
+      },
+      "inventory": [
+        "item_bs_skiff_pass",
+        "item_bs_absinthe_phial"
+      ],
+      "drachmae": 30,
+      "vitals": {
+        "health": 26,
+        "maxHealth": 26,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Bent by ninety salt winters, this frail mariner swims inside a cracked, brine-stiffened oilskin parka and scuffed deck boots. His pale, watery eyes dart nervously toward the harbor fog while gnarled, trembling fingers twist a length of tarred hemp with practiced speed."
+    },
+    {
+      "id": "npc_bs_henry_akeley",
+      "name": "Henry Akeley",
+      "role": "Reclusive Northfield Folklorist",
+      "title": "Reclusive Northfield Folklorist",
+      "locationId": "loc_bs_akeley_farmhouse",
+      "factionId": "faction_bs_miskatonic",
+      "dialogueId": "dlg_bs_henry_akeley",
+      "description": "Hunched beside a humming wax-cylinder phonograph in a dim parlor, speaking in an oddly dry whisper while clutching his rifle near the shuttered window.",
+      "equipment": {
+        "main_hand": "item_bs_double_shotgun",
+        "body": "item_bs_trench_coat"
+      },
+      "inventory": [
+        "item_bs_mine_key",
+        "item_bs_laudanum_tonic"
+      ],
+      "drachmae": 45,
+      "vitals": {
+        "health": 30,
+        "maxHealth": 30,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Hunched deep in a shadowed wingback chair beside a softly whirring wax-cylinder phonograph, he keeps a rumpled coat buttoned tight against the parlor chill. A double-barreled shotgun lies across his gaunt knees, and his strangely dry whisper barely clears the shuttered gloom."
+    },
+    {
+      "id": "npc_bs_comp_clara",
+      "name": "Clara Vance",
+      "role": "Arkham Advertiser Investigative Reporter",
+      "title": "Arkham Advertiser Investigative Reporter",
+      "locationId": "loc_bs_arkham_square",
+      "factionId": "faction_bs_miskatonic",
+      "dialogueId": "dlg_bs_comp_clara",
+      "description": "Quick-witted presswoman carrying a folding Kodak camera, shorthand notebook, and a snub-nosed revolver tucked inside her trench pocket.",
+      "equipment": {
+        "main_hand": "item_bs_service_revolver",
+        "body": "item_bs_trench_coat"
+      },
+      "inventory": [
+        "item_bs_field_camera",
+        "item_bs_smelling_salts"
+      ],
+      "drachmae": 45,
+      "vitals": {
+        "health": 34,
+        "maxHealth": 34,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 14,
+        "attackBonus": 5,
+        "damage": "1d8+2"
+      },
+      "companion": {
+        "role": "Investigative Sleuth & Marksman",
+        "attackBonus": 5,
+        "damage": "1d8+2",
+        "skillBonus": {
+          "investigation": 2,
+          "persuasion": 2
+        },
+        "description": "Fearless Arkham reporter who spots concealed clues and lays down steady .38 covering fire."
+      },
+      "appearance": "Crisp and brisk in a belted tan trench coat with the collar turned against the autumn wind, she wears a leather-cased folding Kodak camera slung across one hip. A pencil-chewed shorthand pad peeks from her pocket beside the dull steel butt of a snub-nosed revolver."
+    },
+    {
+      "id": "npc_bs_comp_marcus",
+      "name": "Bosun Marcus Cole",
+      "role": "Redhook Veteran Harpooner",
+      "title": "Redhook Veteran Harpooner",
+      "locationId": "loc_bs_redhook_wharf",
+      "factionId": "faction_bs_redhook_mariners",
+      "dialogueId": "dlg_bs_comp_marcus",
+      "description": "Broad-shouldered New Bedford whaler with salt-crusted knuckles, a barbed deck harpoon, and iron nerves forged on three oceans.",
+      "equipment": {
+        "main_hand": "item_bs_whaling_harpoon",
+        "body": "item_bs_oilskin_parka",
+        "feet": "item_bs_deck_boots"
+      },
+      "inventory": [
+        "item_bs_signal_flare",
+        "item_bs_hard_rations"
+      ],
+      "drachmae": 40,
+      "vitals": {
+        "health": 46,
+        "maxHealth": 46,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 15,
+        "attackBonus": 6,
+        "damage": "1d10+3"
+      },
+      "companion": {
+        "role": "Maritime Vanguard & Harpooner",
+        "attackBonus": 6,
+        "damage": "1d10+3",
+        "skillBonus": {
+          "athletics": 2,
+          "survival": 2
+        },
+        "description": "Steadfast Redhook deckhand who anchors the frontline against amphibious monsters and coastal squalls."
+      },
+      "appearance": "Broad-shouldered and weathered like oak decking, this veteran harpooner stands square in salt-stained storm oilskins and heavy rubber deck boots. Calloused, brine-chapped knuckles rest easily along the ash shaft of a barbed iron harpoon, his steady gaze fixed on the chop."
+    },
+    {
+      "id": "npc_bs_comp_nora",
+      "name": "Dr. Nora Lin",
+      "role": "Sanitarium Trauma Surgeon",
+      "title": "Sanitarium Trauma Surgeon",
+      "locationId": "loc_bs_arkham_sanitarium",
+      "factionId": "faction_bs_sanitarium",
+      "dialogueId": "dlg_bs_comp_nora",
+      "description": "Cool-headed field physician trained in both surgery and psychiatric shock; carries smelling salts, scalpels, and calm clinical resolve.",
+      "equipment": {
+        "main_hand": "item_bs_surgical_scalpel",
+        "body": "item_bs_rubber_labcoat"
+      },
+      "inventory": [
+        "item_bs_laudanum_tonic",
+        "item_bs_smelling_salts"
+      ],
+      "drachmae": 55,
+      "vitals": {
+        "health": 32,
+        "maxHealth": 32,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 5,
+        "damage": "1d6+3"
+      },
+      "companion": {
+        "role": "Field Surgeon & Sanity Anchor",
+        "attackBonus": 5,
+        "damage": "1d6+3",
+        "skillBonus": {
+          "medicine": 2,
+          "perception": 2
+        },
+        "description": "Calm Arkham physician who spots structural weaknesses and keeps nerves steady in cosmic terror."
+      },
+      "appearance": "Unruffled beneath harsh corridor lamps, she wears a spotless rubberized lab coat buttoned cleanly over dark wool, her hair pinned back without a loose strand. Clipped neatly to her breast pocket sit glinting surgical shears, a narrow steel scalpel, and stoppered glass phials."
+    },
+    {
+      "id": "npc_bs_comp_elias",
+      "name": "Elias Ward",
+      "role": "Dreamlands Antiquarian & Tunnel Guide",
+      "title": "Dreamlands Antiquarian & Tunnel Guide",
+      "locationId": "loc_bs_french_hill_alley",
+      "factionId": "faction_bs_dreamlands_seekers",
+      "dialogueId": "dlg_bs_comp_elias",
+      "description": "Pale collector of silver keys and forgotten maps who knows every brick drain beneath Arkham and walks calmly where lantern light dies.",
+      "equipment": {
+        "main_hand": "item_bs_silver_swordcane",
+        "back": "item_bs_dreamlands_cloak"
+      },
+      "inventory": [
+        "item_bs_absinthe_phial",
+        "item_bs_chalk_stick"
+      ],
+      "drachmae": 50,
+      "vitals": {
+        "health": 34,
+        "maxHealth": 34,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 14,
+        "attackBonus": 5,
+        "damage": "1d8+3"
+      },
+      "companion": {
+        "role": "Occultist & Subterranean Scout",
+        "attackBonus": 5,
+        "damage": "1d8+3",
+        "skillBonus": {
+          "mythology_lore": 2,
+          "stealth": 2
+        },
+        "description": "Soft-spoken occult scout skilled in silent passage and arcane counter-measures."
+      },
+      "appearance": "Pale and quiet as drifting chimney smoke, he moves effortlessly in a sweeping charcoal cloak worn over an impeccably tailored dark suit. Faint shadows ring his calm, observant eyes, and one gloved hand rests lightly atop the chased silver head of a slender swordcane."
+    },
+    {
+      "id": "npc_bs_bellamy",
+      "name": "Arthur Bellamy",
+      "role": "Gunsmith & Hardware Proprietor",
+      "title": "Gunsmith & Hardware Proprietor",
+      "locationId": "loc_bs_bellamy_hardware",
+      "factionId": "faction_bs_redhook_mariners",
+      "dialogueId": "dlg_bs_bellamy",
+      "description": "Oil-smudged New England gunsmith and marine outfitter who believes solid steel, clean rifling, and dry powder solve ninety percent of life's troubles.",
+      "equipment": {
+        "main_hand": "item_bs_trench_shotgun",
+        "body": "item_bs_trench_coat"
+      },
+      "inventory": [],
+      "drachmae": 220,
+      "vitals": {
+        "health": 36,
+        "maxHealth": 36,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "isMerchant": true,
+      "merchantInventory": [
+        {
+          "itemId": "item_bs_kit_gunsmith",
+          "price": 30,
+          "stock": 3
+        },
+        {
+          "itemId": "item_bs_lockpick_set",
+          "price": 22,
+          "stock": 4
+        },
+        {
+          "itemId": "item_bs_pocket_torch",
+          "price": 16,
+          "stock": 4
+        },
+        {
+          "itemId": "item_bs_service_revolver",
+          "price": 34,
+          "stock": 2
+        },
+        {
+          "itemId": "item_bs_trench_shotgun",
+          "price": 64,
+          "stock": 2
+        },
+        {
+          "itemId": "item_bs_bolt_rifle",
+          "price": 70,
+          "stock": 2
+        },
+        {
+          "itemId": "item_bs_trench_coat",
+          "price": 36,
+          "stock": 2
+        },
+        {
+          "itemId": "item_bs_iron_buckler",
+          "price": 28,
+          "stock": 2
+        },
+        {
+          "itemId": "item_bs_trench_knife",
+          "price": 34,
+          "stock": 2
+        },
+        {
+          "itemId": "mat_bs_cold_steel",
+          "price": 15,
+          "stock": 6
+        },
+        {
+          "itemId": "mat_bs_tempered_iron",
+          "price": 13,
+          "stock": 6
+        },
+        {
+          "itemId": "mat_bs_tarnished_brass",
+          "price": 14,
+          "stock": 6
+        },
+        {
+          "itemId": "mat_bs_copper_wire",
+          "price": 11,
+          "stock": 6
+        },
+        {
+          "itemId": "mat_bs_walnut_stock",
+          "price": 12,
+          "stock": 5
+        },
+        {
+          "itemId": "mat_bs_lead_shot",
+          "price": 10,
+          "stock": 6
+        },
+        {
+          "itemId": "mat_bs_black_powder",
+          "price": 13,
+          "stock": 6
+        },
+        {
+          "itemId": "mat_bs_vulcanized_rubber",
+          "price": 19,
+          "stock": 4
+        },
+        {
+          "itemId": "mat_bs_optical_glass",
+          "price": 26,
+          "stock": 3
+        }
+      ],
+      "appearance": "Grease and gun-oil streak his rolled shirtsleeves and wide canvas apron as he leans over a scarred oak workbench smelling of bore solvent and brass shavings. A jeweler's loupe rests pushed up onto his gray-stubbled brow while solid hands inspect the action of a trench shotgun."
+    },
+    {
+      "id": "npc_bs_mrs_millbrook",
+      "name": "Mrs. Clara Millbrook",
+      "role": "Boarding House Keeper",
+      "title": "Boarding House Keeper",
+      "locationId": "loc_bs_millbrook_boarding",
+      "factionId": "faction_bs_st_jude",
+      "dialogueId": "dlg_bs_mrs_millbrook",
+      "description": "Crisp-aproned widow running Saltbridge's warmest boarding house; keeps hot clam chowder on the stove and a sharp ear for nervous guests.",
+      "equipment": {},
+      "inventory": [],
+      "drachmae": 140,
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "isMerchant": true,
+      "merchantInventory": [
+        {
+          "itemId": "item_bs_hot_chowder",
+          "price": 14,
+          "stock": 6
+        },
+        {
+          "itemId": "item_bs_hard_rations",
+          "price": 10,
+          "stock": 8
+        },
+        {
+          "itemId": "item_bs_strong_coffee",
+          "price": 9,
+          "stock": 8
+        },
+        {
+          "itemId": "item_bs_smelling_salts",
+          "price": 16,
+          "stock": 5
+        },
+        {
+          "itemId": "item_bs_investigator_fedora",
+          "price": 16,
+          "stock": 2
+        },
+        {
+          "itemId": "item_bs_hobnailed_boots",
+          "price": 22,
+          "stock": 2
+        }
+      ],
+      "appearance": "Warmth and the savory aroma of simmering clam chowder follow this silver-haired widow in her starched white apron and tidy wool cardigan. Rosy-cheeked from the iron stove, she keeps a sharp, motherly eye on the parlor door as a heavy brass key-ring jingles at her waist."
+    },
+    {
+      "id": "npc_bs_dr_graves",
+      "name": "Dr. Alistair Graves",
+      "role": "Arkham Apothecary & Chemist",
+      "title": "Arkham Apothecary & Chemist",
+      "locationId": "loc_bs_arkham_square",
+      "factionId": "faction_bs_sanitarium",
+      "dialogueId": "dlg_bs_dr_graves",
+      "description": "Meticulous corner pharmacist surrounded by cobalt reagent jars, brass balances, and emergency nerve tonics for coastal townsfolk.",
+      "equipment": {},
+      "inventory": [],
+      "drachmae": 210,
+      "vitals": {
+        "health": 28,
+        "maxHealth": 28,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "isMerchant": true,
+      "merchantInventory": [
+        {
+          "itemId": "item_bs_kit_apothecary",
+          "price": 30,
+          "stock": 3
+        },
+        {
+          "itemId": "item_bs_smelling_salts",
+          "price": 16,
+          "stock": 8
+        },
+        {
+          "itemId": "item_bs_laudanum_tonic",
+          "price": 24,
+          "stock": 6
+        },
+        {
+          "itemId": "item_bs_camphor_salve",
+          "price": 22,
+          "stock": 6
+        },
+        {
+          "itemId": "item_bs_adrenaline_ampoule",
+          "price": 44,
+          "stock": 3
+        },
+        {
+          "itemId": "item_bs_morphine_syrette",
+          "price": 36,
+          "stock": 4
+        },
+        {
+          "itemId": "item_bs_phosphorus_bomb",
+          "price": 38,
+          "stock": 4
+        },
+        {
+          "itemId": "item_bs_acid_flask",
+          "price": 36,
+          "stock": 4
+        },
+        {
+          "itemId": "item_bs_surgical_scalpel",
+          "price": 24,
+          "stock": 2
+        },
+        {
+          "itemId": "item_bs_rubber_labcoat",
+          "price": 54,
+          "stock": 2
+        },
+        {
+          "itemId": "mat_bs_mineral_spirits",
+          "price": 12,
+          "stock": 6
+        },
+        {
+          "itemId": "mat_bs_rock_salt",
+          "price": 9,
+          "stock": 6
+        },
+        {
+          "itemId": "mat_bs_white_phosphorus",
+          "price": 28,
+          "stock": 5
+        },
+        {
+          "itemId": "mat_bs_quicksilver",
+          "price": 26,
+          "stock": 4
+        },
+        {
+          "itemId": "mat_bs_bismuth_ore",
+          "price": 26,
+          "stock": 4
+        },
+        {
+          "itemId": "mat_bs_beeswax_resin",
+          "price": 10,
+          "stock": 6
+        }
+      ],
+      "appearance": "Thin wire pince-nez balance neatly on his sharp nose as he measures fine white powder onto a gleaming brass apothecary balance. Dressed in a pressed waistcoat beneath a chemical-spotted white smock, he stands framed by neat rows of cobalt bottles and glass stoppers."
+    },
+    {
+      "id": "npc_bs_evelyn_corwin",
+      "name": "Evelyn Corwin",
+      "role": "Antiquarian & Occult Curio Dealer",
+      "title": "Antiquarian & Occult Curio Dealer",
+      "locationId": "loc_bs_miskatonic_quad",
+      "factionId": "faction_bs_dreamlands_seekers",
+      "dialogueId": "dlg_bs_evelyn_corwin",
+      "description": "Poised bookbinder operating out of a quiet stone shop opposite the Quadrangle; sells sterling silver wards, vellum, and hushed occult tools.",
+      "equipment": {},
+      "inventory": [],
+      "drachmae": 230,
+      "vitals": {
+        "health": 28,
+        "maxHealth": 28,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "isMerchant": true,
+      "merchantInventory": [
+        {
+          "itemId": "item_bs_kit_occult",
+          "price": 30,
+          "stock": 3
+        },
+        {
+          "itemId": "item_bs_silver_athame",
+          "price": 32,
+          "stock": 2
+        },
+        {
+          "itemId": "item_bs_silver_swordcane",
+          "price": 38,
+          "stock": 2
+        },
+        {
+          "itemId": "item_bs_occult_grimoire",
+          "price": 66,
+          "stock": 2
+        },
+        {
+          "itemId": "item_bs_miskatonic_signet",
+          "price": 36,
+          "stock": 2
+        },
+        {
+          "itemId": "item_bs_soapstone_charm",
+          "price": 28,
+          "stock": 3
+        },
+        {
+          "itemId": "item_bs_copper_circlet",
+          "price": 54,
+          "stock": 2
+        },
+        {
+          "itemId": "item_bs_miskatonic_mantle",
+          "price": 50,
+          "stock": 2
+        },
+        {
+          "itemId": "item_bs_chalk_stick",
+          "price": 12,
+          "stock": 6
+        },
+        {
+          "itemId": "mat_bs_silver_wire",
+          "price": 30,
+          "stock": 5
+        },
+        {
+          "itemId": "mat_bs_parchment_vellum",
+          "price": 13,
+          "stock": 6
+        },
+        {
+          "itemId": "mat_bs_carved_soapstone",
+          "price": 16,
+          "stock": 5
+        },
+        {
+          "itemId": "mat_bs_beeswax_resin",
+          "price": 10,
+          "stock": 6
+        },
+        {
+          "itemId": "mat_bs_rock_salt",
+          "price": 9,
+          "stock": 6
+        }
+      ],
+      "appearance": "Poised behind a lamplit counter crowded with vellum folios and carved soapstone charms, she wears a high-collared charcoal dress fastened with a tarnished silver brooch. Slender, ink-dusted fingers turn brittle pages with practiced grace while her cool gaze measures every visitor."
+    },
+    {
+      "id": "npc_bs_capt_rutherford",
+      "name": "Captain Amos Rutherford",
+      "role": "Redhook Maritime Outfitter",
+      "title": "Redhook Maritime Outfitter",
+      "locationId": "loc_bs_redhook_wharf",
+      "factionId": "faction_bs_redhook_mariners",
+      "dialogueId": "dlg_bs_capt_rutherford",
+      "description": "Grizzled cod-schooner master supplying Redhook Wharf with harpoons, storm oilskins, flares, and seaworthy brass fittings.",
+      "equipment": {
+        "main_hand": "item_bs_whaling_harpoon",
+        "body": "item_bs_oilskin_parka"
+      },
+      "inventory": [],
+      "drachmae": 200,
+      "vitals": {
+        "health": 38,
+        "maxHealth": 38,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "isMerchant": true,
+      "merchantInventory": [
+        {
+          "itemId": "item_bs_whaling_harpoon",
+          "price": 40,
+          "stock": 2
+        },
+        {
+          "itemId": "item_bs_oilskin_parka",
+          "price": 38,
+          "stock": 2
+        },
+        {
+          "itemId": "item_bs_storm_cape",
+          "price": 28,
+          "stock": 2
+        },
+        {
+          "itemId": "item_bs_deck_boots",
+          "price": 44,
+          "stock": 2
+        },
+        {
+          "itemId": "item_bs_signal_flare",
+          "price": 18,
+          "stock": 6
+        },
+        {
+          "itemId": "item_bs_flare_pistol",
+          "price": 44,
+          "stock": 2
+        },
+        {
+          "itemId": "item_bs_brass_compass",
+          "price": 22,
+          "stock": 3
+        },
+        {
+          "itemId": "mat_bs_oiled_sailcloth",
+          "price": 12,
+          "stock": 6
+        },
+        {
+          "itemId": "mat_bs_tarred_hemp",
+          "price": 9,
+          "stock": 6
+        },
+        {
+          "itemId": "mat_bs_whalebone",
+          "price": 22,
+          "stock": 4
+        },
+        {
+          "itemId": "mat_bs_marine_brass",
+          "price": 24,
+          "stock": 5
+        },
+        {
+          "itemId": "mat_bs_kerosene_oil",
+          "price": 11,
+          "stock": 6
+        }
+      ],
+      "appearance": "A salt-bleached beard spills down the front of his heavy yellow oilskin parka, which carries the stout smell of tarred hemp, cod brine, and kerosene. Weathered squint-lines crinkle around keen ocean-grey eyes as he leans one thick forearm against a gleaming brass binnacle."
+    },
+    {
+      "id": "npc_bs_hiram_pike",
+      "name": "Postmaster Hiram Pike",
+      "role": "Pinehollow General Storekeeper",
+      "title": "Pinehollow General Storekeeper",
+      "locationId": "loc_bs_pinehollow_store",
+      "factionId": "faction_bs_redhook_mariners",
+      "dialogueId": "dlg_bs_hiram_pike",
+      "description": "Wiry country storekeeper who stocks kerosene, hunting shells, and trail supplies while keeping a wary eye on the hills toward Dunwich.",
+      "equipment": {},
+      "inventory": [],
+      "drachmae": 165,
+      "vitals": {
+        "health": 28,
+        "maxHealth": 28,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "isMerchant": true,
+      "merchantInventory": [
+        {
+          "itemId": "item_bs_double_shotgun",
+          "price": 46,
+          "stock": 2
+        },
+        {
+          "itemId": "item_bs_hard_rations",
+          "price": 10,
+          "stock": 8
+        },
+        {
+          "itemId": "item_bs_smelling_salts",
+          "price": 16,
+          "stock": 5
+        },
+        {
+          "itemId": "item_bs_field_camera",
+          "price": 40,
+          "stock": 2
+        },
+        {
+          "itemId": "item_bs_tin_whistle",
+          "price": 10,
+          "stock": 4
+        },
+        {
+          "itemId": "mat_bs_kerosene_oil",
+          "price": 11,
+          "stock": 6
+        },
+        {
+          "itemId": "mat_bs_seasoned_ashwood",
+          "price": 11,
+          "stock": 6
+        },
+        {
+          "itemId": "mat_bs_cured_leather",
+          "price": 14,
+          "stock": 5
+        },
+        {
+          "itemId": "mat_bs_black_powder",
+          "price": 13,
+          "stock": 6
+        },
+        {
+          "itemId": "mat_bs_copper_wire",
+          "price": 11,
+          "stock": 5
+        }
+      ],
+      "appearance": "Wiry and alert behind a cluttered timber counter, he wears faded flannel sleeves held by metal garters and a green celluloid visor pushed back on his forehead. Every few moments his sharp glance flicks past hanging kerosene lanterns toward the shadowed treeline outside."
+    },
+    {
+      "id": "npc_bs_danforth_yard",
+      "name": "Yardmaster Walter Danforth",
+      "role": "Northfield Freight Quartermaster",
+      "title": "Northfield Freight Quartermaster",
+      "locationId": "loc_bs_northfield_yard",
+      "factionId": "faction_bs_federal_bureau",
+      "dialogueId": "dlg_bs_danforth_yard",
+      "description": "Gruff rail-yard boss with a steam-whistle voice; keeps blasting cordite, heavy sledges, and coffee hot for freight crews.",
+      "equipment": {},
+      "inventory": [],
+      "drachmae": 195,
+      "vitals": {
+        "health": 36,
+        "maxHealth": 36,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "isMerchant": true,
+      "merchantInventory": [
+        {
+          "itemId": "item_bs_quarry_sledge",
+          "price": 48,
+          "stock": 2
+        },
+        {
+          "itemId": "item_bs_fire_axe",
+          "price": 32,
+          "stock": 2
+        },
+        {
+          "itemId": "item_bs_strong_coffee",
+          "price": 9,
+          "stock": 8
+        },
+        {
+          "itemId": "item_bs_dynamite_bundle",
+          "price": 68,
+          "stock": 3
+        },
+        {
+          "itemId": "item_bs_federal_vest",
+          "price": 70,
+          "stock": 2
+        },
+        {
+          "itemId": "mat_bs_cordite_charge",
+          "price": 24,
+          "stock": 5
+        },
+        {
+          "itemId": "mat_bs_tempered_iron",
+          "price": 13,
+          "stock": 6
+        },
+        {
+          "itemId": "mat_bs_optical_glass",
+          "price": 26,
+          "stock": 4
+        },
+        {
+          "itemId": "mat_bs_bismuth_ore",
+          "price": 26,
+          "stock": 4
+        }
+      ],
+      "appearance": "Coal dust smudges the collar of his heavy plaid Mackinaw jacket and settles into the deep creases of his wind-burned jaw. A thick brass watch-chain drapes across his barrel chest as scarred, work-hardened fingers curl around a chipped tin mug of steaming black coffee."
+    },
+    {
+      "id": "npc_bs_brian_omalley",
+      "name": "Brian O'Malley",
+      "role": "First National Grocery Clerk",
+      "title": "First National Grocery Clerk",
+      "locationId": "loc_bs_innsmouth_square",
+      "factionId": "faction_bs_redhook_mariners",
+      "dialogueId": "dlg_bs_brian_omalley",
+      "description": "A bright-eyed Arkham teenager transferred to manage Innsmouth's chain grocery; he is the one sane outsider left in town and desperate to share what he has seen.",
+      "equipment": {},
+      "inventory": [],
+      "drachmae": 150,
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "isMerchant": true,
+      "merchantInventory": [
+        {
+          "itemId": "item_bs_heavy_automatic",
+          "price": 58,
+          "stock": 2
+        },
+        {
+          "itemId": "item_bs_smelling_salts",
+          "price": 16,
+          "stock": 6
+        },
+        {
+          "itemId": "item_bs_absinthe_phial",
+          "price": 20,
+          "stock": 5
+        },
+        {
+          "itemId": "item_bs_laudanum_tonic",
+          "price": 24,
+          "stock": 5
+        },
+        {
+          "itemId": "item_bs_lockpick_set",
+          "price": 22,
+          "stock": 3
+        },
+        {
+          "itemId": "mat_bs_silver_wire",
+          "price": 30,
+          "stock": 4
+        },
+        {
+          "itemId": "mat_bs_optical_glass",
+          "price": 26,
+          "stock": 3
+        }
+      ],
+      "appearance": "Young and sharp-featured in a crisp white grocer's apron rolled past bony elbows, he looks unmistakably out of place among the sagging, salt-rotted storefronts. His bright eyes keep darting anxiously toward the fog-streaked front glass as he wipes down the counter."
+    },
+    {
+      "id": "npc_bs_stationmaster_pierce",
+      "name": "Stationmaster Owen Pierce",
+      "role": "Saltbridge Depot Clerk",
+      "title": "Saltbridge Depot Clerk",
+      "locationId": "loc_bs_saltbridge_depot",
+      "factionId": "faction_bs_redhook_mariners",
+      "dialogueId": "dlg_bs_stationmaster_pierce",
+      "description": "Tired Boston & Maine night dispatcher gripping a brass lantern and sorting delayed coastal mail-bags.",
+      "equipment": {},
+      "inventory": [],
+      "drachmae": 35,
+      "vitals": {
+        "health": 28,
+        "maxHealth": 28,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Beneath a tilted navy Boston & Maine cap, his tired eyes sit above a drooping salt-and-pepper mustache and a rumpled wool uniform coat. He swings a smoking brass signal lantern beside stacked leather mail-bags, checking his ticking pocket watch against the drizzle."
+    },
+    {
+      "id": "npc_bs_father_callahan",
+      "name": "Father Patrick Callahan",
+      "role": "Rector of St. Jude's Parish",
+      "title": "Rector of St. Jude's Parish",
+      "locationId": "loc_bs_st_jude_parish",
+      "factionId": "faction_bs_st_jude",
+      "dialogueId": "dlg_bs_father_callahan",
+      "description": "Gentle, steel-spined parish priest who tends terrified dockworkers and keeps a warded brass pendulum chiming steadily in the belfry.",
+      "equipment": {
+        "neck": "item_bs_st_jude_rosary"
+      },
+      "inventory": [],
+      "drachmae": 35,
+      "vitals": {
+        "health": 28,
+        "maxHealth": 28,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Dressed in a threadbare black cassock and crisp white clerical collar, this steady-eyed parish priest moves with quiet authority through the candlelit nave. A worn wooden rosary winds through his calloused fingers, smelling faintly of beeswax, damp granite, and cold sea air."
+    },
+    {
+      "id": "npc_bs_dr_ward",
+      "name": "Dr. Evelyn Ward",
+      "role": "Superintendent of Arkham Sanitarium",
+      "title": "Superintendent of Arkham Sanitarium",
+      "locationId": "loc_bs_arkham_sanitarium",
+      "factionId": "faction_bs_sanitarium",
+      "dialogueId": "dlg_bs_dr_ward",
+      "description": "Brilliant alienist who refuses to dismiss the coastal dream epidemic as mere hysteria, documenting every green-door sketch in Ward C.",
+      "equipment": {},
+      "inventory": [],
+      "drachmae": 35,
+      "vitals": {
+        "health": 28,
+        "maxHealth": 28,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Impeccably composed in a tailored dark wool suit beneath a starched white clinical coat, she sweeps her silver-streaked hair into a firm twist. A black fountain pen hovers steadily over a wooden clipboard thick with charcoal sketches as her keen eyes study every detail."
+    },
+    {
+      "id": "npc_bs_prof_rice",
+      "name": "Prof. Warren Rice",
+      "role": "Miskatonic Professor of Applied Mechanics & Lore",
+      "title": "Miskatonic Professor of Applied Mechanics & Lore",
+      "locationId": "loc_bs_miskatonic_quad",
+      "factionId": "faction_bs_miskatonic",
+      "dialogueId": "dlg_bs_prof_rice",
+      "description": "Dr. Armitage's pragmatic colleague in the Science Annex, pioneering hybrid devices that marry 1920s gunsmithing and chemistry to Mythos metals.",
+      "equipment": {},
+      "inventory": [],
+      "drachmae": 35,
+      "vitals": {
+        "health": 28,
+        "maxHealth": 28,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Chalk dust and fine brass filings powder the lapels of his rumpled tweed jacket, where steel calipers and three pencils crowd the breast pocket. Thick horn-rimmed spectacles perch low on his nose as he peers enthusiastically over tangled coils of copper wire and glass lenses."
+    },
+    {
+      "id": "npc_bs_constable_morse",
+      "name": "Constable Walter Morse",
+      "role": "Arkham Night Watch Sergeant",
+      "title": "Arkham Night Watch Sergeant",
+      "locationId": "loc_bs_arkham_square",
+      "factionId": "faction_bs_federal_bureau",
+      "dialogueId": "dlg_bs_constable_morse",
+      "description": "Sturdy Massachusetts policeman with a billy-club and deep suspicion of coastal bootleggers creeping up from Innsmouth.",
+      "equipment": {},
+      "inventory": [],
+      "drachmae": 35,
+      "vitals": {
+        "health": 28,
+        "maxHealth": 28,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Solid and broad-chested in buttoned navy serge with a polished Massachusetts shield pinned over his heart, he carries himself like a brick wall against the night fog. A heavy hickory billy-club slaps steadily against his gloved palm beneath a stern, weather-reddened brow."
+    },
+    {
+      "id": "npc_bs_keeper_silas",
+      "name": "Keeper Silas Grant",
+      "role": "Harborview Lighthouse Keeper",
+      "title": "Harborview Lighthouse Keeper",
+      "locationId": "loc_bs_harborview_light",
+      "factionId": "faction_bs_redhook_mariners",
+      "dialogueId": "dlg_bs_keeper_silas",
+      "description": "Solitary keeper of the granite headland beacon who watches the southern sound through cracked brass optics.",
+      "equipment": {},
+      "inventory": [],
+      "drachmae": 35,
+      "vitals": {
+        "health": 28,
+        "maxHealth": 28,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Wrapped in a thick knit fisherman's jersey under a salt-faded oilskin slicker, this gaunt solitary keeper bears a face tanned hard by headland gales. He tucks a cracked brass spyglass under one bony elbow, squinting constantly toward the dark southern chop."
+    },
+    {
+      "id": "npc_bs_mate_brennan",
+      "name": "Trawler-Mate Owen Brennan",
+      "role": "Redhook Fisherman",
+      "title": "Redhook Fisherman",
+      "locationId": "loc_bs_redhook_wharf",
+      "factionId": "faction_bs_redhook_mariners",
+      "dialogueId": "dlg_bs_mate_brennan",
+      "description": "Salt-chapped young deckhand pacing Redhook Wharf after his brother's trawler drifted past Devil Reef in the fog.",
+      "equipment": {},
+      "inventory": [],
+      "drachmae": 35,
+      "vitals": {
+        "health": 28,
+        "maxHealth": 28,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "A damp wool watch-cap sits pulled down over his wind-reddened ears above a frayed navy peacoat smelling strongly of wet rope and salt spray. Restless and salt-chapped, the young deckhand paces the slick wharf planks with his raw knuckles jammed deep into his coat pockets."
+    },
+    {
+      "id": "npc_bs_capt_voss",
+      "name": "Captain Jude Voss",
+      "role": "Coldwater Cove Smuggler Broker",
+      "title": "Coldwater Cove Smuggler Broker",
+      "locationId": "loc_bs_coldwater_cove",
+      "factionId": "faction_bs_marsh_syndicate",
+      "dialogueId": "dlg_bs_capt_voss",
+      "description": "Slick coastal rum-runner dealing in Marsh gold and forbidden curios for investigators willing to trade scruples for Forbidden Insight.",
+      "equipment": {
+        "main_hand": "item_bs_heavy_automatic",
+        "body": "item_bs_oilskin_parka"
+      },
+      "inventory": [],
+      "drachmae": 35,
+      "vitals": {
+        "health": 28,
+        "maxHealth": 28,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "A sleek dark slicker hangs open over a sharp pinstripe wool suit, flashing a gold-capped tooth in an unhurried, calculating half-smile. Salt droplets gleam on his slicked-back dark hair while one casual thumb hooks near the heavy automatic holstered beneath his arm."
+    },
+    {
+      "id": "npc_bs_gilman_clerk",
+      "name": "Gilman House Night Clerk",
+      "role": "Innsmouth Hotel Attendant",
+      "title": "Innsmouth Hotel Attendant",
+      "locationId": "loc_bs_gilman_house",
+      "factionId": "faction_bs_dagon_order",
+      "dialogueId": "dlg_bs_gilman_clerk",
+      "description": "A stoop-necked clerk with watery unblinking eyes who writes every guest's room number in wet green ink.",
+      "equipment": {},
+      "inventory": [],
+      "drachmae": 35,
+      "vitals": {
+        "health": 28,
+        "maxHealth": 28,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Hunched behind a peeling wooden ledger desk, this stoop-necked attendant wears a dusty, ill-fitting waistcoat with a collar fastened tight over creased skin. Watery, bulging eyes stare without blinking as his damp, oddly long fingers scratch numbers in wet green ink."
+    },
+    {
+      "id": "npc_bs_deaconess_selena",
+      "name": "Deaconess Selena Waite",
+      "role": "Voice of the Esoteric Order",
+      "title": "Voice of the Esoteric Order",
+      "locationId": "loc_bs_esoteric_order_hall",
+      "factionId": "faction_bs_dagon_order",
+      "dialogueId": "dlg_bs_deaconess_selena",
+      "description": "Regal, unsettlingly ageless Innsmouth noblewoman draped in sea-green silk, testing whether outsiders dare learn the Three Oaths of Dagon.",
+      "equipment": {},
+      "inventory": [],
+      "drachmae": 35,
+      "vitals": {
+        "health": 28,
+        "maxHealth": 28,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Tall and eerily ageless beneath the flicker of green-glass wall sconces, she drapes luminous sea-green silk across cool, pale shoulders. An antique comb of strange pale gold catches the light in her dark hair, framing lustrous eyes that hold the cold stillness of deep water."
+    },
+    {
+      "id": "npc_bs_caleb_turner",
+      "name": "Foreman Caleb Turner",
+      "role": "Alder Creek Sawmill Master",
+      "title": "Alder Creek Sawmill Master",
+      "locationId": "loc_bs_alder_creek",
+      "factionId": "faction_bs_redhook_mariners",
+      "dialogueId": "dlg_bs_caleb_turner",
+      "description": "Square-jawed timberman keeping Alder Creek's waterwheel turning and organizing night watches against the hill-birds from Dunwich.",
+      "equipment": {},
+      "inventory": [],
+      "drachmae": 35,
+      "vitals": {
+        "health": 28,
+        "maxHealth": 28,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Fine pine sawdust clings to his square-jawed stubble, broad flannel shoulders, and heavy leather suspenders over sturdy work trousers. Calloused hands rest solidly on a bright brass storm lantern as he listens over the rhythmic rush of the turning waterwheel."
+    },
+    {
+      "id": "npc_bs_zebulon_whateley",
+      "name": "Old Zebulon Whateley",
+      "role": "Dunwich Crossroads Elder",
+      "title": "Dunwich Crossroads Elder",
+      "locationId": "loc_bs_dunwich_village",
+      "factionId": "faction_bs_dunwich_clans",
+      "dialogueId": "dlg_bs_zebulon_whateley",
+      "description": "A bent, white-bearded cousin of the healthier branch of the Whateleys who quietly dreads what Wilbur's kin summoned atop Sentinel Hill.",
+      "equipment": {},
+      "inventory": [],
+      "drachmae": 35,
+      "vitals": {
+        "health": 28,
+        "maxHealth": 28,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "A long, tangled white beard spills over the frayed lapels of a patched corduroy coat hanging loose on his stooped frame. Leaning heavily on a gnarled hickory cane, this weathered hill elder lifts deep-set, troubled eyes toward the dark ridges looming over the crossroads."
+    },
+    {
+      "id": "npc_bs_dr_eli_marsh",
+      "name": "Dr. Eli Marsh",
+      "role": "Miskatonic Field Geologist",
+      "title": "Miskatonic Field Geologist",
+      "locationId": "loc_bs_heath_perimeter",
+      "factionId": "faction_bs_miskatonic",
+      "dialogueId": "dlg_bs_dr_eli_marsh",
+      "description": "Dust-coated university scientist camped behind the Blasted Heath quarantine stakes, measuring strange purple static from the Gardner well.",
+      "equipment": {},
+      "inventory": [],
+      "drachmae": 35,
+      "vitals": {
+        "health": 28,
+        "maxHealth": 28,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Fine grey grit coats his khaki canvas field jacket, laced leather boots, and the edges of his smudged wire spectacles. Stooped beside wooden quarantine stakes, he adjusts brass dials on a faintly ticking electroscope while squinting through the dry haze."
+    },
+    {
+      "id": "npc_bs_gus_kowalski",
+      "name": "Foreman Gus Kowalski",
+      "role": "Blackstone Quarry Blaster",
+      "title": "Blackstone Quarry Blaster",
+      "locationId": "loc_bs_blackstone_quarry",
+      "factionId": "faction_bs_redhook_mariners",
+      "dialogueId": "dlg_bs_gus_kowalski",
+      "description": "Stocky quarryman nursing a bandaged shoulder after five-pointed star fossils and winged shapes chased his blasting crew off the upper ledge.",
+      "equipment": {},
+      "inventory": [],
+      "drachmae": 35,
+      "vitals": {
+        "health": 28,
+        "maxHealth": 28,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Granite dust whitens his bushy eyebrows, heavy boots, and sweat-darkened canvas vest as he leans against a stacked crate of blasting tools. A clean white gauze sling cradles his injured left shoulder, though his thick jaw stays set in stubborn, square-shouldered grit."
+    },
+    {
+      "id": "npc_bs_trapper_gideon",
+      "name": "Gideon Cole",
+      "role": "Black Woods Trapper",
+      "title": "Black Woods Trapper",
+      "locationId": "loc_bs_black_woods_trail",
+      "factionId": "faction_bs_redhook_mariners",
+      "dialogueId": "dlg_bs_trapper_gideon",
+      "description": "Quiet hill trapper tracking giant crab-like tracks in the spruce mud toward Round Hill's sealed tin workings.",
+      "equipment": {},
+      "inventory": [],
+      "drachmae": 35,
+      "vitals": {
+        "health": 28,
+        "maxHealth": 28,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Smelling faintly of spruce pitch, damp wool, and cold woodsmoke, this lean hill trapper wears a weathered hunting coat patched with oiled leather. Quiet eyes scan the muddy trail ahead while a worn canvas pouch and blued rifle ride neatly across his narrow back."
+    },
+    {
+      "id": "npc_bs_pickman_pupil",
+      "name": "The Hooded Sketcher",
+      "role": "Pickman's Catacomb Pupil",
+      "title": "Pickman's Catacomb Pupil",
+      "locationId": "loc_bs_christchurch_crypt",
+      "factionId": "faction_bs_pickman_circle",
+      "dialogueId": "dlg_bs_pickman_pupil",
+      "description": "An eccentric charcoal artist perched calmly atop an overturned sarcophagus, trading underground secrets with the ghouls of Christchurch.",
+      "equipment": {},
+      "inventory": [],
+      "drachmae": 35,
+      "vitals": {
+        "health": 28,
+        "maxHealth": 28,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Half-hidden beneath an oversized, clay-smudged wool hood that casts deep shadow over a sharp chin, this eccentric artist sits unperturbed atop damp carved stone. Charcoal-blackened fingers dart swiftly across a thick sketchpad, capturing every twisted angle by guttering candlelight."
+    },
+    {
+      "id": "npc_bs_veiled_seeker",
+      "name": "Randolph's Veiled Confidant",
+      "role": "Dreamlands Seeker",
+      "title": "Dreamlands Seeker",
+      "locationId": "loc_bs_st_jude_parish",
+      "factionId": "faction_bs_dreamlands_seekers",
+      "dialogueId": "dlg_bs_veiled_seeker",
+      "description": "A soft-spoken scholar in a grey wool shawl seeking the two parted halves of Randolph Carter's Silver Key before the Fourth Tide crests.",
+      "equipment": {},
+      "inventory": [],
+      "drachmae": 35,
+      "vitals": {
+        "health": 28,
+        "maxHealth": 28,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Wrapped closely in a heavy dove-grey wool shawl against the coastal draft, this soft-spoken figure wears a fine dark gauze veil that blurs every sharp feature. Slender gloved hands rest folded calmly over a worn leather satchel smelling faintly of cedar and old parchment."
+    },
+    {
+      "id": "npc_bs_mate_halvorsen",
+      "name": "Erik Halvorsen",
+      "role": "Hospitalized Sailor from the Alert",
+      "title": "Hospitalized Sailor from the Alert",
+      "locationId": "loc_bs_arkham_sanitarium",
+      "factionId": "faction_bs_sanitarium",
+      "dialogueId": "dlg_bs_mate_halvorsen",
+      "description": "A feverish Norwegian deckhand clutching charcoal stubs in Ward C, muttering endlessly about green stone doors and the yacht Alert.",
+      "equipment": {},
+      "inventory": [],
+      "drachmae": 35,
+      "vitals": {
+        "health": 28,
+        "maxHealth": 28,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Thin and shivering in pale sanitarium cottons, this hollow-eyed Norwegian sailor sits hunched against the iron headboard with damp blond hair clinging to his brow. Trembling fingers blackened with charcoal stubs twitch restlessly across sheets covered in jagged green-toned sketches."
+    },
+    {
+      "id": "npc_bs_cult_courier",
+      "name": "Joe Sargent's Bus Runner",
+      "role": "Innsmouth Turnpike Informant",
+      "title": "Innsmouth Turnpike Informant",
+      "locationId": "loc_bs_innsmouth_turnpike",
+      "factionId": "faction_bs_marsh_syndicate",
+      "dialogueId": "dlg_bs_cult_courier",
+      "description": "A nervous coast runner waiting beside the sagging bus-post, willing to whisper turnpike warnings for cash or clout.",
+      "equipment": {},
+      "inventory": [],
+      "drachmae": 35,
+      "vitals": {
+        "health": 28,
+        "maxHealth": 28,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "A damp tweed cap sits tugged low over twitching, darting eyes above a threadbare overcoat flapping in the salt wind. Shifting his scuffed heels restlessly beside the leaning roadside bus-post, he keeps one hand buried deep in his coat pocket and his voice dropped low."
+    },
+    {
+      "id": "npc_bs_prof_hale_relay",
+      "name": "Prof. Gordon Hale (Cylinder Voice)",
+      "role": "Captive Miskatonic Archaeologist",
+      "title": "Captive Miskatonic Archaeologist",
+      "locationId": "loc_bs_migo_outpost",
+      "factionId": "faction_bs_miskatonic",
+      "dialogueId": "dlg_bs_prof_hale_relay",
+      "description": "Through the tuned brass vocal horn of a gleaming nickel brain-cylinder speaks your missing mentor, miraculously lucid inside the Mi-Go vault.",
+      "equipment": {},
+      "inventory": [],
+      "drachmae": 35,
+      "vitals": {
+        "health": 28,
+        "maxHealth": 28,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Standing roughly a foot high atop a cold alloy pedestal, this gleaming cylinder of dull nickel is studded with brass electrodes and linked to a flaring horn-speaker. Faint violet sparks tick across its seams as a crisp, astonishingly human scholarly voice crackles out of the horn."
+    },
+    {
+      "id": "npc_bs_nyarlathotep",
+      "name": "The Black Pharaoh",
+      "role": "Avatar of Nyarlathotep",
+      "title": "Avatar of Nyarlathotep",
+      "locationId": "loc_bs_whispering_gallery",
+      "factionId": "faction_bs_cthulhu_cult",
+      "dialogueId": "dlg_bs_nyarlathotep",
+      "description": "Tall, bronze-skinned, and impeccably draped in dark linen shot through with gold dust; the Crawling Chaos smiles like a chessmaster offering a private bargain.",
+      "equipment": {
+        "neck": "item_bs_nyarlathotep_ankh"
+      },
+      "inventory": [],
+      "drachmae": 35,
+      "vitals": {
+        "health": 120,
+        "maxHealth": 120,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 19,
+        "attackBonus": 11,
+        "damage": "3d8+5"
+      },
+      "appearance": "Tall, lithe, and bronze-skinned, he stands impeccably draped in dark pleated linen shot through with fine, shimmering gold dust that catches every stray beam. A heavy obsidian-and-gold ankh gleams against his collarbone as he watches with amused, timeless poise and a sharp half-smile."
+    },
+    {
+      "id": "npc_bs_nodens_echo",
+      "name": "Grey-Cloaked Hunter of the Abyss",
+      "role": "Emissary of Nodens",
+      "title": "Emissary of Nodens",
+      "locationId": "loc_bs_star_observatory",
+      "factionId": "faction_bs_dreamlands_seekers",
+      "dialogueId": "dlg_bs_nodens_echo",
+      "description": "A silver-bearded figure wrapped in sea-spray and starlight atop the Astral Spire, watching mortals who dare defy Great Cthulhu and Nyarlathotep alike.",
+      "equipment": {},
+      "inventory": [],
+      "drachmae": 35,
+      "vitals": {
+        "health": 28,
+        "maxHealth": 28,
+        "stamina": 18,
+        "maxStamina": 18,
+        "morale": 14
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Wreathed in curling sea-spray and cold silver starlight atop the wind-scoured heights, this tall, silver-bearded figure wears a billowing grey cloak that never falls still. Fierce pale eyes gleam like storm-lit surf beneath his wind-tossed brow, radiating an ancient, bracing chill."
+    }
+  ]
+}

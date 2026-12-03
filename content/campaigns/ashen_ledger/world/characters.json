@@ -1,1 +1,1369 @@
-{"characters":[{"id":"npc_al_ferryman_corvus","name":"Oar-Keeper Corvus","role":"Senior Weir Ferryman","locationId":"loc_al_ferry_quay","factionId":"faction_al_weir_ferrymen","moralPreference":"positive","dialogueId":"dlg_al_ferryman_corvus","description":"A salt-bearded river warden wrapped in tarred oilskin who remembers when the Mist-Weir carried the dead to peace instead of ledger-desks.","equipment":{"main_hand":"item_al_weir_harpoon","body":"item_al_weir_oilskin"},"inventory":["item_al_salted_biscuit","item_al_brass_tallow_lamp"],"drachmae":28,"title":"Senior Weir Ferryman","vitals":{"health":24,"maxHealth":24,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_al_clerk_maren","name":"Clerk Maren Vance","role":"Quiet Reformer Archivist","locationId":"loc_al_customs_hall","factionId":"faction_al_lantern_reformers","moralPreference":"positive","dialogueId":"dlg_al_clerk_maren","description":"A weary, ink-stained customs clerk who secretly alters debt-tallies to keep desperate arrivals out of the Great Ash-Quarry.","equipment":{"hands":"item_al_scribe_gloves","neck":"item_al_lantern_reformer_pin"},"inventory":["item_al_tallow_salve","item_al_audit_cipher"],"drachmae":35,"title":"Quiet Reformer Archivist","vitals":{"health":24,"maxHealth":24,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_al_merchant_tamsin","name":"Brine-Mother Halda","role":"Lantern-Row Provisions & Weapons Merchant","locationId":"loc_al_lantern_market","factionId":"faction_al_weir_ferrymen","isMerchant":true,"dialogueId":"dlg_al_merchant_halda","description":"A sharp-tongued quay outfitter selling harbor steel, tallow lamps, healing balms, and artisan toolkits beneath a yellow oilskin awning.","equipment":{"body":"item_al_weir_oilskin","main_hand":"item_al_dock_cutlass"},"inventory":["item_al_tallow_salve","item_al_smoked_eel"],"drachmae":90,"merchantInventory":[{"itemId":"item_al_tallow_salve","price":14,"stock":6},{"itemId":"item_al_salted_biscuit","price":6,"stock":8},{"itemId":"item_al_dock_cutlass","price":18,"stock":3},{"itemId":"item_al_weir_harpoon","price":24,"stock":2},{"itemId":"item_al_salt_longbow","price":28,"stock":2},{"itemId":"item_al_dock_buckler","price":18,"stock":3},{"itemId":"item_al_pale_whetstone","price":15,"stock":3},{"itemId":"item_al_kit_foundry","price":28,"stock":2},{"itemId":"item_al_kit_leather","price":24,"stock":2},{"itemId":"mat_al_pale_iron","price":14,"stock":5},{"itemId":"mat_al_weir_ashwood","price":12,"stock":5}],"title":"Lantern-Row Provisions & Weapons Merchant","vitals":{"health":24,"maxHealth":24,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_al_innkeeper_bram","name":"Bram of the Salt-Wick","role":"Boardinghouse Keeper & Broth-Brewer","locationId":"loc_al_salt_boardinghouse","factionId":"faction_al_weir_ferrymen","isMerchant":true,"moralPreference":"positive","dialogueId":"dlg_al_innkeeper_bram","description":"A broad-shouldered ex-ferryman who keeps the hearth stoked and asks no guest for their Chancery stamp.","equipment":{"body":"item_al_weir_oilskin"},"inventory":["item_al_barley_broth"],"drachmae":65,"merchantInventory":[{"itemId":"item_al_barley_broth","price":9,"stock":8},{"itemId":"item_al_tallow_salve","price":14,"stock":5},{"itemId":"item_al_salt_tea","price":10,"stock":6},{"itemId":"item_al_smoked_eel","price":8,"stock":6},{"itemId":"item_al_ash_antidote","price":14,"stock":4}],"title":"Boardinghouse Keeper & Broth-Brewer","vitals":{"health":24,"maxHealth":24,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_al_broker_vespera","name":"Broker Vespera Null","role":"Black-Ledger Debt Factor","locationId":"loc_al_drowned_piers","factionId":"faction_al_toll_corsairs","moralPreference":"negative","isMerchant":true,"dialogueId":"dlg_al_broker_vespera","description":"Dressed in immaculate mourning-velvet despite the pier mud, Vespera deals in seized soul-contracts, stilettos, and ruthless profit.","equipment":{"main_hand":"item_al_debt_stiletto","ring_2":"item_al_ring_black_interest"},"inventory":["item_al_lockpick_set","item_al_cinder_oil"],"drachmae":140,"merchantInventory":[{"itemId":"item_al_tallow_salve","price":15,"stock":5},{"itemId":"item_al_debt_stiletto","price":32,"stock":2},{"itemId":"item_al_lockpick_set","price":18,"stock":4},{"itemId":"item_al_cinder_oil","price":24,"stock":4},{"itemId":"item_al_ring_black_interest","price":92,"stock":1},{"itemId":"mat_al_void_salt","price":22,"stock":4}],"title":"Black-Ledger Debt Factor","vitals":{"health":24,"maxHealth":24,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_al_smuggler_rooks","name":"Tallow-Jack Rooks","role":"Freebooter Quartermaster","locationId":"loc_al_smuggler_cistern","factionId":"faction_al_salt_smugglers","isMerchant":true,"dialogueId":"dlg_al_smuggler_rooks","description":"A grinning frontier runner with blue soot under his fingernails who smuggles unstamped arrivals past the Lantern-Wall for the right price.","equipment":{"body":"item_al_salt_cloak","main_hand":"item_al_dock_cutlass"},"inventory":["item_al_lockpick_set","item_al_cinder_stimulant"],"drachmae":110,"merchantInventory":[{"itemId":"item_al_tallow_salve","price":14,"stock":5},{"itemId":"item_al_salt_cloak","price":36,"stock":2},{"itemId":"item_al_frontier_striders","price":76,"stock":1},{"itemId":"item_al_lockpick_set","price":18,"stock":4},{"itemId":"item_al_cinder_oil","price":24,"stock":3},{"itemId":"mat_al_salt_hide","price":13,"stock":5},{"itemId":"mat_al_oilskin_canvas","price":11,"stock":5}],"title":"Freebooter Quartermaster","vitals":{"health":24,"maxHealth":24,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_al_baron_vane","name":"Furnace Baron Orlov Vane","role":"Master of the Cinder Foundries","locationId":"loc_al_cinder_foundries","factionId":"faction_al_cinder_syndicate","moralPreference":"negative","dialogueId":"dlg_al_baron_vane","description":"An oil-slick industrialist with brass-rimmed spectacles who genuinely believes Vesper-Threshold's lamps justify any human cost.","equipment":{"body":"item_al_foundry_apron","ring_1":"item_al_ring_cinder_seal"},"inventory":["item_al_cinder_stimulant","mat_al_cinder_slag"],"drachmae":180,"title":"Master of the Cinder Foundries","vitals":{"health":38,"maxHealth":38,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_al_archivist_solene","name":"Chief Archivist Solene","role":"Keeper of the Three-Century Rolls","locationId":"loc_al_audit_archives","factionId":"faction_al_lantern_reformers","moralPreference":"positive","dialogueId":"dlg_al_archivist_solene","description":"An austere scholar whose photographic memory of Chancery law makes her the Reformers' sharpest weapon against High Auditor Crassus.","equipment":{"hands":"item_al_scribe_gloves"},"inventory":["item_al_quiet_incense"],"drachmae":55,"title":"Keeper of the Three-Century Rolls","vitals":{"health":24,"maxHealth":24,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_al_mintmaster_gideon","name":"Mintmaster Gideon","role":"Brass-Works Quartermaster & Factor","locationId":"loc_al_bone_mint","factionId":"faction_al_chancery_auditors","isMerchant":true,"dialogueId":"dlg_al_mintmaster_gideon","description":"A meticulous coin-assayer selling Chancery greatcoats, foundry gear, brasswork moulds, and stamped materials.","equipment":{"body":"item_al_auditor_greatcoat","main_hand":"item_al_auditor_baton"},"inventory":["mat_al_chancery_brass"],"drachmae":150,"merchantInventory":[{"itemId":"item_al_tallow_salve","price":15,"stock":5},{"itemId":"item_al_auditor_greatcoat","price":48,"stock":2},{"itemId":"item_al_auditor_baton","price":22,"stock":2},{"itemId":"item_al_foundry_gauntlets","price":20,"stock":3},{"itemId":"item_al_kit_brasswork","price":30,"stock":2},{"itemId":"mat_al_chancery_brass","price":16,"stock":6},{"itemId":"mat_al_cinder_slag","price":24,"stock":4}],"title":"Brass-Works Quartermaster & Factor","vitals":{"health":24,"maxHealth":24,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_al_prior_aldous","name":"Prior Aldous of the Last Bell","role":"Monastic Bell-Founder","locationId":"loc_al_bellwright_square","factionId":"faction_al_bellwright_order","moralPreference":"positive","isMerchant":true,"dialogueId":"dlg_al_prior_aldous","description":"A calm, burn-scarred monk whose bronze bells ring out peace for the weary dead and shield travelers from despair.","equipment":{"main_hand":"item_al_bell_hammer","back":"item_al_quiet_mantle"},"inventory":["item_al_bellwright_cordial","mat_al_bell_bronze"],"drachmae":80,"merchantInventory":[{"itemId":"item_al_bellwright_cordial","price":26,"stock":5},{"itemId":"item_al_quiet_incense","price":20,"stock":5},{"itemId":"item_al_bell_tower_shield","price":46,"stock":2},{"itemId":"item_al_bell_hammer","price":85,"stock":1},{"itemId":"item_al_kit_alchemy","price":30,"stock":2},{"itemId":"mat_al_bell_bronze","price":26,"stock":4},{"itemId":"mat_al_tallow_herbs","price":10,"stock":6}],"title":"Monastic Bell-Founder","vitals":{"health":24,"maxHealth":24,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_al_gutter_informant","name":"Sluice-Rat Pem","role":"Under-City Scavenger & Scout","locationId":"loc_al_sewer_sluice","factionId":"faction_al_salt_smugglers","dialogueId":"dlg_al_gutter_informant","description":"A sharp-eared youth who maps every runoff tunnel and secret grate beneath the Chancery.","equipment":{"head":"item_al_coal_hood"},"inventory":["item_al_salted_biscuit"],"drachmae":22,"title":"Under-City Scavenger & Scout","vitals":{"health":24,"maxHealth":24,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"},"companion":{"role":"Sluice-Runner & Lockbreaker","attackBonus":4,"damage":"1d6+2","skillBonus":{"stealth":2,"sleight_of_hand":2},"description":"Quick-fingered informant who knows every back-alley ambush and lock tumbler in Weir-Port."}},{"id":"npc_al_magistrate_lyra","name":"Magistrate Lyra Thorne","role":"Reformist High Councilor","locationId":"loc_al_high_chancery","factionId":"faction_al_lantern_reformers","moralPreference":"positive","dialogueId":"dlg_al_magistrate_lyra","description":"One of the few senior councilors who still remembers what justice meant before longevity elixirs corrupted the Velvet Court.","equipment":{"neck":"item_al_pendant_brass_scale"},"inventory":["item_al_patrician_vintage"],"drachmae":120,"title":"Reformist High Councilor","vitals":{"health":24,"maxHealth":24,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_al_savant_elara","name":"Savant Elara Glasswright","role":"Dean of the Mnemonic Collegium","locationId":"loc_al_glass_conservatory","factionId":"faction_al_glass_scholars","isMerchant":true,"dialogueId":"dlg_al_savant_elara","description":"A silver-haired arcanist surrounded by chiming glass phials who trades mnemonic foci, scribing tools, and distilled essences.","equipment":{"main_hand":"item_al_mnemonic_staff","head":"item_al_glass_circlet","body":"item_al_shroudweave_robe"},"inventory":["item_al_memory_draught","mat_al_distilled_memory"],"drachmae":160,"merchantInventory":[{"itemId":"item_al_memory_draught","price":48,"stock":4},{"itemId":"item_al_bellwright_cordial","price":26,"stock":5},{"itemId":"item_al_mnemonic_staff","price":52,"stock":2},{"itemId":"item_al_glass_circlet","price":82,"stock":1},{"itemId":"item_al_scribe_gloves","price":34,"stock":2},{"itemId":"item_al_kit_scribing","price":32,"stock":2},{"itemId":"mat_al_distilled_memory","price":48,"stock":3},{"itemId":"mat_al_tallow_herbs","price":10,"stock":6}],"title":"Dean of the Mnemonic Collegium","vitals":{"health":24,"maxHealth":24,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_al_auctioneer_kestrel","name":"Lord-Auctioneer Kestrel","role":"Master of the Velvet Court","locationId":"loc_al_velvet_court","factionId":"faction_al_chancery_auditors","moralPreference":"negative","dialogueId":"dlg_al_auctioneer_kestrel","description":"A silk-robed patrician who sips golden longevity wine while auctioning off forgotten lives with polite detachment.","equipment":{"neck":"item_al_pendant_brass_scale"},"inventory":["item_al_patrician_vintage"],"drachmae":220,"title":"Master of the Velvet Court","vitals":{"health":24,"maxHealth":24,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_al_horologist_tomas","name":"Horologist Tomas","role":"Keeper of the Clockwork Belfry","locationId":"loc_al_clockwork_belfry","factionId":"faction_al_bellwright_order","dialogueId":"dlg_al_horologist_tomas","description":"A deafened clockmaker who reads time in the vibration of brass gears and guards the legend of the Thirteenth Chime.","equipment":{"body":"item_al_weir_oilskin"},"inventory":["mat_al_chancery_brass"],"drachmae":42,"title":"Keeper of the Clockwork Belfry","vitals":{"health":24,"maxHealth":24,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_al_strike_leader_dara","name":"Dara Iron-Palm","role":"Quarry Labor Organizer","locationId":"loc_al_penitent_camp","factionId":"faction_al_lantern_reformers","moralPreference":"positive","dialogueId":"dlg_al_strike_leader_dara","description":"A fierce former smith who rallied the indebted quarry crews after the Furnace Guild doubled shifts to feed the Upper Terraces.","equipment":{"main_hand":"item_al_foundry_cleaver","hands":"item_al_foundry_gauntlets"},"inventory":["item_al_cinder_stimulant"],"drachmae":30,"title":"Quarry Labor Organizer","vitals":{"health":24,"maxHealth":24,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_al_quarry_overseer_brent","name":"Overseer Brent","role":"Disillusioned Quarry Clerk","locationId":"loc_al_quarry_pit","factionId":"faction_al_cinder_syndicate","dialogueId":"dlg_al_quarry_overseer_brent","description":"A nervous tally-keeper torn between his Furnace Guild paycheck and his horror at the strikebreaker automatons.","equipment":{"body":"item_al_auditor_greatcoat"},"inventory":["item_al_tallow_salve"],"drachmae":45,"title":"Disillusioned Quarry Clerk","vitals":{"health":24,"maxHealth":24,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"},"isGuard":true},{"id":"npc_al_warden_scout_fenn","name":"Scout Fenn","role":"Viaduct Beacon-Watcher","locationId":"loc_al_rusted_viaduct","factionId":"faction_al_pale_wardens","dialogueId":"dlg_al_warden_scout_fenn","description":"A wind-chapped ranger perched along the iron trestle, keeping watch over the smoking salt-gorge.","equipment":{"main_hand":"item_al_salt_longbow","head":"item_al_warden_helm"},"inventory":["item_al_salt_tea"],"drachmae":32,"title":"Viaduct Beacon-Watcher","vitals":{"health":24,"maxHealth":24,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"},"companion":{"role":"Frontier Ranger & Marksman","attackBonus":5,"damage":"1d8+2","skillBonus":{"perception":2,"tracking":2},"description":"A sharp-eyed viaduct ranger who covers your flank with salt-iron arrows."}},{"id":"npc_al_captain_voss","name":"Captain Astrid Voss","role":"Commander of Lantern-Wall Bastion","locationId":"loc_al_lantern_wall_gate","factionId":"faction_al_pale_wardens","isMerchant":true,"dialogueId":"dlg_al_captain_voss","description":"A scarred frontier veteran who fiercely protects her rangers while suspecting the Chancery uses her garrison as disposable fodder.","equipment":{"main_hand":"item_al_lantern_halberd","body":"item_al_warden_brigandine","head":"item_al_warden_helm"},"inventory":["item_al_bellwright_cordial","item_al_salt_tea"],"drachmae":135,"merchantInventory":[{"itemId":"item_al_bellwright_cordial","price":26,"stock":5},{"itemId":"item_al_tallow_salve","price":14,"stock":6},{"itemId":"item_al_brass_crossbow","price":54,"stock":2},{"itemId":"item_al_warden_brigandine","price":96,"stock":1},{"itemId":"item_al_warden_helm","price":38,"stock":2},{"itemId":"item_al_ring_salt_ward","price":46,"stock":2},{"itemId":"mat_al_void_salt","price":22,"stock":4}],"title":"Commander of Lantern-Wall Bastion","vitals":{"health":38,"maxHealth":38,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"},"isGuard":true},{"id":"npc_al_cairn_hermit","name":"Old Cairn-Keeper Yarrow","role":"Wandering Memory-Seer","locationId":"loc_al_drifting_cairns","factionId":"faction_al_weir_ferrymen","dialogueId":"dlg_al_cairn_hermit","description":"A blind hermit who stacks stones for every forgotten soul lost in the Reach and whispers of the Pre-Chancery Ferry.","equipment":{"back":"item_al_salt_cloak"},"inventory":["item_al_quiet_incense","item_al_salt_tea"],"drachmae":18,"title":"Wandering Memory-Seer","vitals":{"health":24,"maxHealth":24,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_al_mire_herbalist","name":"Reed-Witch Senna","role":"Frontier Apothecary & Salvager","locationId":"loc_al_whispering_mire","factionId":"faction_al_unwritten_court","isMerchant":true,"dialogueId":"dlg_al_mire_herbalist","description":"An exiled alchemist dwelling among the reed-fens who trades rare amber varnishes, frontier reagents, and curative elixirs.","equipment":{"body":"item_al_shroudweave_robe"},"inventory":["mat_al_tallow_herbs","mat_al_wraith_silk"],"drachmae":120,"merchantInventory":[{"itemId":"item_al_strong_salve","price":54,"stock":3},{"itemId":"item_al_bellwright_cordial","price":26,"stock":5},{"itemId":"item_al_amber_varnish","price":38,"stock":3},{"itemId":"item_al_ash_antidote","price":14,"stock":5},{"itemId":"mat_al_weeping_amber","price":42,"stock":3},{"itemId":"mat_al_wraith_silk","price":44,"stock":3},{"itemId":"mat_al_ash_quartz","price":45,"stock":2}],"title":"Frontier Apothecary & Salvager","vitals":{"health":24,"maxHealth":24,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_al_regent_malcor_envoy","name":"Herald Calen of the Unwritten","role":"Voice of the Hollow Nave","locationId":"loc_al_hollow_cathedral","factionId":"faction_al_unwritten_court","dialogueId":"dlg_al_regent_malcor_envoy","description":"A porcelain-masked exile whose cracked throat speaks with quiet dignity on behalf of Regent Malcor and the Unwritten Court.","equipment":{"main_hand":"item_al_unwritten_edge","body":"item_al_ossuary_plate"},"inventory":["mat_al_ossuary_marrow"],"drachmae":65,"title":"Voice of the Hollow Nave","vitals":{"health":24,"maxHealth":24,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_al_weeping_serena","name":"Serena the Amber-Bound","role":"Grieving Frontier Captain","locationId":"loc_al_weeping_orchard","factionId":"faction_al_pale_wardens","moralPreference":"positive","dialogueId":"dlg_al_weeping_serena","description":"Half-encased in translucent golden resin, Serena stands sentinel over the graves of abandoned refugees. Compassion may reach her where steel fails.","equipment":{"main_hand":"item_al_lantern_halberd","neck":"item_al_locket_unforgotten"},"inventory":["mat_al_weeping_amber"],"drachmae":40,"title":"Grieving Frontier Captain","vitals":{"health":24,"maxHealth":24,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_al_silent_architect_echo","name":"Echo of the Silent Architect","role":"Remnant of the First Seal's Builder","locationId":"loc_al_broken_ferry_arch","factionId":"faction_al_glass_scholars","dialogueId":"dlg_al_silent_architect_echo","description":"A serene, flickering silhouette seated upon the dry basalt pier, waiting centuries for someone unstamped to weigh the true cost of the Seal.","equipment":{"neck":"item_al_talisman_first_oar"},"inventory":[],"drachmae":0,"title":"Remnant of the First Seal's Builder","vitals":{"health":24,"maxHealth":24,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_al_master_orla","name":"Master Crucible-Smith Orla Vane-Kin","role":"Independent Master Artisan & Forge Outfitter","locationId":"loc_al_crucible_wharf","factionId":"faction_al_weir_ferrymen","isMerchant":true,"dialogueId":"dlg_al_master_orla","moralPreference":{"preferredBand":"positive","bonusDiscount":0.1},"description":"Estranged cousin of Furnace Baron Orlov Vane, Orla broke with the Furnace Guild to run an untaxed crucible where honest craft serves survival rather than debt. Her racks hold every artisan toolkit in Vesper-Threshold.","equipment":{"body":"item_al_pitch_coated_cloak","head":"item_al_artificer_goggles","main_hand":"item_al_slag_cleaver"},"inventory":["item_al_cinder_flash_tonic","item_al_orla_guild_stamp"],"drachmae":160,"merchantInventory":[{"itemId":"item_al_kit_foundry","price":26,"stock":3},{"itemId":"item_al_kit_brasswork","price":28,"stock":3},{"itemId":"item_al_kit_leather","price":24,"stock":3},{"itemId":"item_al_kit_alchemy","price":30,"stock":2},{"itemId":"item_al_kit_scribing","price":32,"stock":2},{"itemId":"item_al_kit_clockwork","price":34,"stock":3},{"itemId":"mat_al_pale_iron","price":13,"stock":8},{"itemId":"mat_al_bell_bronze","price":18,"stock":6},{"itemId":"mat_al_weir_ashwood","price":11,"stock":8},{"itemId":"mat_al_salt_hide","price":12,"stock":6},{"itemId":"mat_al_kiln_glass","price":22,"stock":5},{"itemId":"mat_al_clockwork_springs","price":25,"stock":5},{"itemId":"item_al_artificer_goggles","price":44,"stock":2},{"itemId":"item_al_cinder_flash_tonic","price":20,"stock":6}],"title":"Independent Master Artisan & Forge Outfitter","vitals":{"health":38,"maxHealth":38,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"},"merchantStock":[{"itemId":"mat_al_verdigris_copper","quantity":3,"price":14},{"itemId":"mat_al_ember_velvet","quantity":3,"price":28},{"itemId":"mat_al_bone_ivory","quantity":3,"price":30},{"itemId":"mat_al_tally_mercury","quantity":3,"price":48},{"itemId":"mat_al_starlight_cinder","quantity":1,"price":72}]},{"id":"npc_al_scribe_cassian","name":"Bell-Scribe Cassian","role":"Monastic Bell-Tuner & Bronze Purveyor","locationId":"loc_al_bellwright_square","factionId":"faction_al_bellwright_order","isMerchant":true,"dialogueId":"dlg_al_scribe_cassian","moralPreference":{"preferredBand":"positive","bonusDiscount":0.1},"description":"A soot-fingered novice of the Order of the Last Bell who catalogs the pitch of every silenced bell buried in the Ossuary Bastions.","equipment":{"body":"item_al_weir_oilskin"},"inventory":["item_al_tallow_salve"],"drachmae":110,"merchantInventory":[{"itemId":"mat_al_bell_bronze","price":17,"stock":6},{"itemId":"mat_al_tallow_herbs","price":11,"stock":6},{"itemId":"mat_al_chancery_brass","price":20,"stock":4},{"itemId":"item_al_kit_brasswork","price":28,"stock":2},{"itemId":"item_al_tallow_salve","price":14,"stock":6},{"itemId":"item_al_resonant_balm","price":36,"stock":2}],"title":"Monastic Bell-Tuner & Bronze Purveyor","vitals":{"health":24,"maxHealth":24,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}},{"id":"npc_al_astronomer_vael","name":"Astronomer Vael","role":"Exiled Star-Cartographer of the Mnemonic Collegium","locationId":"loc_al_glass_conservatory","factionId":"faction_al_glass_scholars","isMerchant":false,"dialogueId":"dlg_al_astronomer_vael","description":"A grey-cloaked lens-grinder peering upward through the conservatory's smoke-stained skylight, convinced the old stars still shine above the Chancery smog.","equipment":{"body":"item_al_weir_oilskin"},"inventory":["item_al_starlight_astrolabe"],"drachmae":65,"title":"Exiled Star-Cartographer of the Mnemonic Collegium","vitals":{"health":24,"maxHealth":24,"stamina":16,"maxStamina":16,"morale":12},"combatStats":{"armorClass":13,"attackBonus":4,"damage":"1d6+2"}}]}
+{
+  "characters": [
+    {
+      "id": "npc_al_ferryman_corvus",
+      "name": "Oar-Keeper Corvus",
+      "role": "Senior Weir Ferryman",
+      "locationId": "loc_al_ferry_quay",
+      "factionId": "faction_al_weir_ferrymen",
+      "moralPreference": "positive",
+      "dialogueId": "dlg_al_ferryman_corvus",
+      "description": "A salt-bearded river warden wrapped in tarred oilskin who remembers when the Mist-Weir carried the dead to peace instead of ledger-desks.",
+      "equipment": {
+        "main_hand": "item_al_weir_harpoon",
+        "body": "item_al_weir_oilskin"
+      },
+      "inventory": [
+        "item_al_salted_biscuit",
+        "item_al_brass_tallow_lamp"
+      ],
+      "drachmae": 28,
+      "title": "Senior Weir Ferryman",
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Broad-backed and weathered by decades on the river, Corvus stands wrapped in a heavy tarred oilskin coat slick with harbor drizzle. A thick salt-streaked beard frames grave, deep-set eyes that miss nothing moving across the fogbound pilings. One calloused hand rests on the ashwood shaft of a barbed weir-harpoon while a brass tallow lamp swings softly from his belt."
+    },
+    {
+      "id": "npc_al_clerk_maren",
+      "name": "Clerk Maren Vance",
+      "role": "Quiet Reformer Archivist",
+      "locationId": "loc_al_customs_hall",
+      "factionId": "faction_al_lantern_reformers",
+      "moralPreference": "positive",
+      "dialogueId": "dlg_al_clerk_maren",
+      "description": "A weary, ink-stained customs clerk who secretly alters debt-tallies to keep desperate arrivals out of the Great Ash-Quarry.",
+      "equipment": {
+        "hands": "item_al_scribe_gloves",
+        "neck": "item_al_lantern_reformer_pin"
+      },
+      "inventory": [
+        "item_al_tallow_salve",
+        "item_al_audit_cipher"
+      ],
+      "drachmae": 35,
+      "title": "Quiet Reformer Archivist",
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Slight and stoop-shouldered from endless hours over slate desks, Maren wears a neatly brushed charcoal clerk's coat with ink-smudged cuffs and snug leather scribe's gloves. Dark shadows underline alert, sympathetic eyes that flick carefully over passing bailiffs before meeting yours. Pinned half-hidden beneath her lapel glints a tiny brass lantern badge."
+    },
+    {
+      "id": "npc_al_merchant_tamsin",
+      "name": "Brine-Mother Halda",
+      "role": "Lantern-Row Provisions & Weapons Merchant",
+      "locationId": "loc_al_lantern_market",
+      "factionId": "faction_al_weir_ferrymen",
+      "isMerchant": true,
+      "dialogueId": "dlg_al_merchant_halda",
+      "description": "A sharp-tongued quay outfitter selling harbor steel, tallow lamps, healing balms, and artisan toolkits beneath a yellow oilskin awning.",
+      "equipment": {
+        "body": "item_al_weir_oilskin",
+        "main_hand": "item_al_dock_cutlass"
+      },
+      "inventory": [
+        "item_al_tallow_salve",
+        "item_al_smoked_eel"
+      ],
+      "drachmae": 90,
+      "merchantInventory": [
+        {
+          "itemId": "item_al_tallow_salve",
+          "price": 14,
+          "stock": 6
+        },
+        {
+          "itemId": "item_al_salted_biscuit",
+          "price": 6,
+          "stock": 8
+        },
+        {
+          "itemId": "item_al_dock_cutlass",
+          "price": 18,
+          "stock": 3
+        },
+        {
+          "itemId": "item_al_weir_harpoon",
+          "price": 24,
+          "stock": 2
+        },
+        {
+          "itemId": "item_al_salt_longbow",
+          "price": 28,
+          "stock": 2
+        },
+        {
+          "itemId": "item_al_dock_buckler",
+          "price": 18,
+          "stock": 3
+        },
+        {
+          "itemId": "item_al_pale_whetstone",
+          "price": 15,
+          "stock": 3
+        },
+        {
+          "itemId": "item_al_kit_foundry",
+          "price": 28,
+          "stock": 2
+        },
+        {
+          "itemId": "item_al_kit_leather",
+          "price": 24,
+          "stock": 2
+        },
+        {
+          "itemId": "mat_al_pale_iron",
+          "price": 14,
+          "stock": 5
+        },
+        {
+          "itemId": "mat_al_weir_ashwood",
+          "price": 12,
+          "stock": 5
+        }
+      ],
+      "title": "Lantern-Row Provisions & Weapons Merchant",
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Stout, brassy, and bundled in a salt-crusted oilskin waistcoat with rolled sleeves, Halda leans solidly against a trestle piled with oiled tools and wrapped harbor steel. Wind-reddened cheeks crinkle around shrewd grey eyes beneath a knotted wool kerchief. A well-used dock cutlass hangs effortlessly at her hip within easy reach of her coin-scales."
+    },
+    {
+      "id": "npc_al_innkeeper_bram",
+      "name": "Bram of the Salt-Wick",
+      "role": "Boardinghouse Keeper & Broth-Brewer",
+      "locationId": "loc_al_salt_boardinghouse",
+      "factionId": "faction_al_weir_ferrymen",
+      "isMerchant": true,
+      "moralPreference": "positive",
+      "dialogueId": "dlg_al_innkeeper_bram",
+      "description": "A broad-shouldered ex-ferryman who keeps the hearth stoked and asks no guest for their Chancery stamp.",
+      "equipment": {
+        "body": "item_al_weir_oilskin"
+      },
+      "inventory": [
+        "item_al_barley_broth"
+      ],
+      "drachmae": 65,
+      "merchantInventory": [
+        {
+          "itemId": "item_al_barley_broth",
+          "price": 9,
+          "stock": 8
+        },
+        {
+          "itemId": "item_al_tallow_salve",
+          "price": 14,
+          "stock": 5
+        },
+        {
+          "itemId": "item_al_salt_tea",
+          "price": 10,
+          "stock": 6
+        },
+        {
+          "itemId": "item_al_smoked_eel",
+          "price": 8,
+          "stock": 6
+        },
+        {
+          "itemId": "item_al_ash_antidote",
+          "price": 14,
+          "stock": 4
+        }
+      ],
+      "title": "Boardinghouse Keeper & Broth-Brewer",
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Broad-shouldered and thick-armed from old years at the sweep-oar, Bram wears a flour-dusted linen apron tied over a faded oilskin vest. Silver stubble softens a square, scarred jaw, and his warm craggy face glows ruddy in the light of the hearth-kettle. He smells faintly of simmering barley, wet wool, and woodsmoke as he wipes stoneware mugs with steady hands."
+    },
+    {
+      "id": "npc_al_broker_vespera",
+      "name": "Broker Vespera Null",
+      "role": "Black-Ledger Debt Factor",
+      "locationId": "loc_al_drowned_piers",
+      "factionId": "faction_al_toll_corsairs",
+      "moralPreference": "negative",
+      "isMerchant": true,
+      "dialogueId": "dlg_al_broker_vespera",
+      "description": "Dressed in immaculate mourning-velvet despite the pier mud, Vespera deals in seized soul-contracts, stilettos, and ruthless profit.",
+      "equipment": {
+        "main_hand": "item_al_debt_stiletto",
+        "ring_2": "item_al_ring_black_interest"
+      },
+      "inventory": [
+        "item_al_lockpick_set",
+        "item_al_cinder_oil"
+      ],
+      "drachmae": 140,
+      "merchantInventory": [
+        {
+          "itemId": "item_al_tallow_salve",
+          "price": 15,
+          "stock": 5
+        },
+        {
+          "itemId": "item_al_debt_stiletto",
+          "price": 32,
+          "stock": 2
+        },
+        {
+          "itemId": "item_al_lockpick_set",
+          "price": 18,
+          "stock": 4
+        },
+        {
+          "itemId": "item_al_cinder_oil",
+          "price": 24,
+          "stock": 4
+        },
+        {
+          "itemId": "item_al_ring_black_interest",
+          "price": 92,
+          "stock": 1
+        },
+        {
+          "itemId": "mat_al_void_salt",
+          "price": 22,
+          "stock": 4
+        }
+      ],
+      "title": "Black-Ledger Debt Factor",
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Impossibly spotless amid the pier mud, Vespera cuts a crisp silhouette in tailored black mourning-velvet with high bone-buttoned cuffs. Pale, composed features watch calmly from beneath a wide brimmed hat, dark eyes measuring every flaw. A black-inlaid signet glints on one slender finger while her other hand rests near a narrow stiletto hilt."
+    },
+    {
+      "id": "npc_al_smuggler_rooks",
+      "name": "Tallow-Jack Rooks",
+      "role": "Freebooter Quartermaster",
+      "locationId": "loc_al_smuggler_cistern",
+      "factionId": "faction_al_salt_smugglers",
+      "isMerchant": true,
+      "dialogueId": "dlg_al_smuggler_rooks",
+      "description": "A grinning frontier runner with blue soot under his fingernails who smuggles unstamped arrivals past the Lantern-Wall for the right price.",
+      "equipment": {
+        "body": "item_al_salt_cloak",
+        "main_hand": "item_al_dock_cutlass"
+      },
+      "inventory": [
+        "item_al_lockpick_set",
+        "item_al_cinder_stimulant"
+      ],
+      "drachmae": 110,
+      "merchantInventory": [
+        {
+          "itemId": "item_al_tallow_salve",
+          "price": 14,
+          "stock": 5
+        },
+        {
+          "itemId": "item_al_salt_cloak",
+          "price": 36,
+          "stock": 2
+        },
+        {
+          "itemId": "item_al_frontier_striders",
+          "price": 76,
+          "stock": 1
+        },
+        {
+          "itemId": "item_al_lockpick_set",
+          "price": 18,
+          "stock": 4
+        },
+        {
+          "itemId": "item_al_cinder_oil",
+          "price": 24,
+          "stock": 3
+        },
+        {
+          "itemId": "mat_al_salt_hide",
+          "price": 13,
+          "stock": 5
+        },
+        {
+          "itemId": "mat_al_oilskin_canvas",
+          "price": 11,
+          "stock": 5
+        }
+      ],
+      "title": "Freebooter Quartermaster",
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Lanky and quick-moving in a patched, salt-bleached frontier cloak, Rooks perches casually atop a stamped cargo crate with one mud-caked boot swinging. Blue tallow-soot rims his nimble fingernails and dusts his cheek beneath a crooked, knowing grin. A curved dock cutlass rests across his knee alongside a jingling ring of skeleton keys and waxed twine."
+    },
+    {
+      "id": "npc_al_baron_vane",
+      "name": "Furnace Baron Orlov Vane",
+      "role": "Master of the Cinder Foundries",
+      "locationId": "loc_al_cinder_foundries",
+      "factionId": "faction_al_cinder_syndicate",
+      "moralPreference": "negative",
+      "dialogueId": "dlg_al_baron_vane",
+      "description": "An oil-slick industrialist with brass-rimmed spectacles who genuinely believes Vesper-Threshold's lamps justify any human cost.",
+      "equipment": {
+        "body": "item_al_foundry_apron",
+        "ring_1": "item_al_ring_cinder_seal"
+      },
+      "inventory": [
+        "item_al_cinder_stimulant",
+        "mat_al_cinder_slag"
+      ],
+      "drachmae": 180,
+      "title": "Master of the Cinder Foundries",
+      "vitals": {
+        "health": 38,
+        "maxHealth": 38,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Compact, immaculate, and radiating brisk impatience, Baron Vane wears a heavy embossed leather foundry apron buckled straight over tailored charcoal wool. Brass-rimmed spectacles reflect the orange glow of distant retorts across slick, pomaded hair and a close-clipped beard. On his right hand, a massive ember-set signet ring taps steadily against a brass pocket watch."
+    },
+    {
+      "id": "npc_al_archivist_solene",
+      "name": "Chief Archivist Solene",
+      "role": "Keeper of the Three-Century Rolls",
+      "locationId": "loc_al_audit_archives",
+      "factionId": "faction_al_lantern_reformers",
+      "moralPreference": "positive",
+      "dialogueId": "dlg_al_archivist_solene",
+      "description": "An austere scholar whose photographic memory of Chancery law makes her the Reformers' sharpest weapon against High Auditor Crassus.",
+      "equipment": {
+        "hands": "item_al_scribe_gloves"
+      },
+      "inventory": [
+        "item_al_quiet_incense"
+      ],
+      "drachmae": 55,
+      "title": "Keeper of the Three-Century Rolls",
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Tall and arrow-straight in severe slate-grey robes fastened with silver clasps, Solene carries herself like a living pillar of the vaulted stacks. Her iron-grey hair is coiled into a tight braid, framing sharp cheekbones and cool, tireless eyes behind thin reading lenses. Fitted calfskin scribe's gloves keep her hands crisp as she flips brittle ledger leaves without a sound."
+    },
+    {
+      "id": "npc_al_mintmaster_gideon",
+      "name": "Mintmaster Gideon",
+      "role": "Brass-Works Quartermaster & Factor",
+      "locationId": "loc_al_bone_mint",
+      "factionId": "faction_al_chancery_auditors",
+      "isMerchant": true,
+      "dialogueId": "dlg_al_mintmaster_gideon",
+      "description": "A meticulous coin-assayer selling Chancery greatcoats, foundry gear, brasswork moulds, and stamped materials.",
+      "equipment": {
+        "body": "item_al_auditor_greatcoat",
+        "main_hand": "item_al_auditor_baton"
+      },
+      "inventory": [
+        "mat_al_chancery_brass"
+      ],
+      "drachmae": 150,
+      "merchantInventory": [
+        {
+          "itemId": "item_al_tallow_salve",
+          "price": 15,
+          "stock": 5
+        },
+        {
+          "itemId": "item_al_auditor_greatcoat",
+          "price": 48,
+          "stock": 2
+        },
+        {
+          "itemId": "item_al_auditor_baton",
+          "price": 22,
+          "stock": 2
+        },
+        {
+          "itemId": "item_al_foundry_gauntlets",
+          "price": 20,
+          "stock": 3
+        },
+        {
+          "itemId": "item_al_kit_brasswork",
+          "price": 30,
+          "stock": 2
+        },
+        {
+          "itemId": "mat_al_chancery_brass",
+          "price": 16,
+          "stock": 6
+        },
+        {
+          "itemId": "mat_al_cinder_slag",
+          "price": 24,
+          "stock": 4
+        }
+      ],
+      "title": "Brass-Works Quartermaster & Factor",
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Trim and exacting in a double-breasted Chancery greatcoat edged with freshly polished brass buttons, Gideon stands squarely beside a tray of gleaming coin-blanks. Fine metallic dust powders his neatly trimmed moustache and the knuckles of his hand gripping a weighted brass baton. A jeweler's loupe dangles on a slim chain against his chest, clinking softly whenever he bows."
+    },
+    {
+      "id": "npc_al_prior_aldous",
+      "name": "Prior Aldous of the Last Bell",
+      "role": "Monastic Bell-Founder",
+      "locationId": "loc_al_bellwright_square",
+      "factionId": "faction_al_bellwright_order",
+      "moralPreference": "positive",
+      "isMerchant": true,
+      "dialogueId": "dlg_al_prior_aldous",
+      "description": "A calm, burn-scarred monk whose bronze bells ring out peace for the weary dead and shield travelers from despair.",
+      "equipment": {
+        "main_hand": "item_al_bell_hammer",
+        "back": "item_al_quiet_mantle"
+      },
+      "inventory": [
+        "item_al_bellwright_cordial",
+        "mat_al_bell_bronze"
+      ],
+      "drachmae": 80,
+      "merchantInventory": [
+        {
+          "itemId": "item_al_bellwright_cordial",
+          "price": 26,
+          "stock": 5
+        },
+        {
+          "itemId": "item_al_quiet_incense",
+          "price": 20,
+          "stock": 5
+        },
+        {
+          "itemId": "item_al_bell_tower_shield",
+          "price": 46,
+          "stock": 2
+        },
+        {
+          "itemId": "item_al_bell_hammer",
+          "price": 85,
+          "stock": 1
+        },
+        {
+          "itemId": "item_al_kit_alchemy",
+          "price": 30,
+          "stock": 2
+        },
+        {
+          "itemId": "mat_al_bell_bronze",
+          "price": 26,
+          "stock": 4
+        },
+        {
+          "itemId": "mat_al_tallow_herbs",
+          "price": 10,
+          "stock": 6
+        }
+      ],
+      "title": "Monastic Bell-Founder",
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Draped in a heavy undyed wool mantle scarred along the hem by old foundry sparks, Prior Aldous moves with unhurried monastic calm. Pale burn marks lace his forearms and one temple beneath a tonsured crown of grey hair, yet his dark eyes shine with steady gentleness. A short-handled bronze tuning hammer hangs from a knotted hemp cord at his waist."
+    },
+    {
+      "id": "npc_al_gutter_informant",
+      "name": "Sluice-Rat Pem",
+      "role": "Under-City Scavenger & Scout",
+      "locationId": "loc_al_sewer_sluice",
+      "factionId": "faction_al_salt_smugglers",
+      "dialogueId": "dlg_al_gutter_informant",
+      "description": "A sharp-eared youth who maps every runoff tunnel and secret grate beneath the Chancery.",
+      "equipment": {
+        "head": "item_al_coal_hood"
+      },
+      "inventory": [
+        "item_al_salted_biscuit"
+      ],
+      "drachmae": 22,
+      "title": "Under-City Scavenger & Scout",
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "companion": {
+        "role": "Sluice-Runner & Lockbreaker",
+        "attackBonus": 4,
+        "damage": "1d6+2",
+        "skillBonus": {
+          "stealth": 2,
+          "sleight_of_hand": 2
+        },
+        "description": "Quick-fingered informant who knows every back-alley ambush and lock tumbler in Weir-Port."
+      },
+      "appearance": "Wiry and barely taller than a wharf bollard, Pem hunches beneath an oversized, soot-darkened coal hood that shadows quick, darting eyes. Torn oilcloth wraps thin wrists smudged with brick dust and canal grease, and pockets bulge with salvaged wire, chalk stubs, and bent nails. Barely pausing in one spot, the youth shifts weight constantly with a runner's coiled stillness."
+    },
+    {
+      "id": "npc_al_magistrate_lyra",
+      "name": "Magistrate Lyra Thorne",
+      "role": "Reformist High Councilor",
+      "locationId": "loc_al_high_chancery",
+      "factionId": "faction_al_lantern_reformers",
+      "moralPreference": "positive",
+      "dialogueId": "dlg_al_magistrate_lyra",
+      "description": "One of the few senior councilors who still remembers what justice meant before longevity elixirs corrupted the Velvet Court.",
+      "equipment": {
+        "neck": "item_al_pendant_brass_scale"
+      },
+      "inventory": [
+        "item_al_patrician_vintage"
+      ],
+      "drachmae": 120,
+      "title": "Reformist High Councilor",
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Dignified in sweeping council robes of deep indigo wool trimmed with tarnished silver braid, Magistrate Thorne bears the quiet fatigue of long nights spent arguing before cold peers. Crisp streaks of white thread her dark swept-up hair, and steady amber eyes gaze forth without aristocratic vanity. At her collar rests a worn brass scale pendant, its twin pans hung cleanly level."
+    },
+    {
+      "id": "npc_al_savant_elara",
+      "name": "Savant Elara Glasswright",
+      "role": "Dean of the Mnemonic Collegium",
+      "locationId": "loc_al_glass_conservatory",
+      "factionId": "faction_al_glass_scholars",
+      "isMerchant": true,
+      "dialogueId": "dlg_al_savant_elara",
+      "description": "A silver-haired arcanist surrounded by chiming glass phials who trades mnemonic foci, scribing tools, and distilled essences.",
+      "equipment": {
+        "main_hand": "item_al_mnemonic_staff",
+        "head": "item_al_glass_circlet",
+        "body": "item_al_shroudweave_robe"
+      },
+      "inventory": [
+        "item_al_memory_draught",
+        "mat_al_distilled_memory"
+      ],
+      "drachmae": 160,
+      "merchantInventory": [
+        {
+          "itemId": "item_al_memory_draught",
+          "price": 48,
+          "stock": 4
+        },
+        {
+          "itemId": "item_al_bellwright_cordial",
+          "price": 26,
+          "stock": 5
+        },
+        {
+          "itemId": "item_al_mnemonic_staff",
+          "price": 52,
+          "stock": 2
+        },
+        {
+          "itemId": "item_al_glass_circlet",
+          "price": 82,
+          "stock": 1
+        },
+        {
+          "itemId": "item_al_scribe_gloves",
+          "price": 34,
+          "stock": 2
+        },
+        {
+          "itemId": "item_al_kit_scribing",
+          "price": 32,
+          "stock": 2
+        },
+        {
+          "itemId": "mat_al_distilled_memory",
+          "price": 48,
+          "stock": 3
+        },
+        {
+          "itemId": "mat_al_tallow_herbs",
+          "price": 10,
+          "stock": 6
+        }
+      ],
+      "title": "Dean of the Mnemonic Collegium",
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Slender and luminous beneath the conservatory dome, Elara glides in pale grey shroudweave robes embroidered with fine silver alembic diagrams. A delicate circlet of clear blown glass crowns her swept silver hair, catching soft amber gleams from nearby memory-phials. In one poised hand she balances a slender brass-shod staff topped with a humming crystal sphere."
+    },
+    {
+      "id": "npc_al_auctioneer_kestrel",
+      "name": "Lord-Auctioneer Kestrel",
+      "role": "Master of the Velvet Court",
+      "locationId": "loc_al_velvet_court",
+      "factionId": "faction_al_chancery_auditors",
+      "moralPreference": "negative",
+      "dialogueId": "dlg_al_auctioneer_kestrel",
+      "description": "A silk-robed patrician who sips golden longevity wine while auctioning off forgotten lives with polite detachment.",
+      "equipment": {
+        "neck": "item_al_pendant_brass_scale"
+      },
+      "inventory": [
+        "item_al_patrician_vintage"
+      ],
+      "drachmae": 220,
+      "title": "Master of the Velvet Court",
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Draped in wine-dark silk brocade edged with gold embroidery, Kestrel lounges beside the ebony auction rail with languid, manicured grace. Unnaturally smooth features betray no age beneath powdered curls, save for bored, pale eyes that flicker sharply whenever high bids rise. A gold-plated scale medallion gleams above lace cuffs as he swirls pale golden wine in a crystal stem."
+    },
+    {
+      "id": "npc_al_horologist_tomas",
+      "name": "Horologist Tomas",
+      "role": "Keeper of the Clockwork Belfry",
+      "locationId": "loc_al_clockwork_belfry",
+      "factionId": "faction_al_bellwright_order",
+      "dialogueId": "dlg_al_horologist_tomas",
+      "description": "A deafened clockmaker who reads time in the vibration of brass gears and guards the legend of the Thirteenth Chime.",
+      "equipment": {
+        "body": "item_al_weir_oilskin"
+      },
+      "inventory": [
+        "mat_al_chancery_brass"
+      ],
+      "drachmae": 42,
+      "title": "Keeper of the Clockwork Belfry",
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Lean and hunched beneath a grease-spotted oilskin coat bristling with pocket calipers and brass screwdrivers, Tomas keeps one gnarled palm pressed lightly to a vibrating gear-housing. Wisps of wild white hair frame a deeply lined face, and multi-lensed brass spectacles sit pushed up onto his forehead. His eyes track the swinging pendulum with quiet, lip-reading concentration."
+    },
+    {
+      "id": "npc_al_strike_leader_dara",
+      "name": "Dara Iron-Palm",
+      "role": "Quarry Labor Organizer",
+      "locationId": "loc_al_penitent_camp",
+      "factionId": "faction_al_lantern_reformers",
+      "moralPreference": "positive",
+      "dialogueId": "dlg_al_strike_leader_dara",
+      "description": "A fierce former smith who rallied the indebted quarry crews after the Furnace Guild doubled shifts to feed the Upper Terraces.",
+      "equipment": {
+        "main_hand": "item_al_foundry_cleaver",
+        "hands": "item_al_foundry_gauntlets"
+      },
+      "inventory": [
+        "item_al_cinder_stimulant"
+      ],
+      "drachmae": 30,
+      "title": "Quarry Labor Organizer",
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Broad-shouldered and solid as an anvil block, Dara wears chalk-dusted canvas trousers and a sleeveless leather vest over corded, burn-scarred arms. Thick iron-studded foundry gauntlets hang ready from her belt beside a heavy, well-honed cleaver. With dark braided hair tied back in red cloth, her fierce gaze cuts sharply through the drifting camp smoke."
+    },
+    {
+      "id": "npc_al_quarry_overseer_brent",
+      "name": "Overseer Brent",
+      "role": "Disillusioned Quarry Clerk",
+      "locationId": "loc_al_quarry_pit",
+      "factionId": "faction_al_cinder_syndicate",
+      "dialogueId": "dlg_al_quarry_overseer_brent",
+      "description": "A nervous tally-keeper torn between his Furnace Guild paycheck and his horror at the strikebreaker automatons.",
+      "equipment": {
+        "body": "item_al_auditor_greatcoat"
+      },
+      "inventory": [
+        "item_al_tallow_salve"
+      ],
+      "drachmae": 45,
+      "title": "Disillusioned Quarry Clerk",
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "isGuard": true,
+      "appearance": "Wearing an ill-fitting Chancery greatcoat powdered white to the knees with quarry chalk, Brent clutches a wooden tally-board tightly against his ribs. Beads of nervous sweat track through the grey dust on his forehead, and his bloodshot eyes keep darting toward the clanking cranes behind him. Ink stains smear his trembling thumb as he taps a chewed graphite pencil."
+    },
+    {
+      "id": "npc_al_warden_scout_fenn",
+      "name": "Scout Fenn",
+      "role": "Viaduct Beacon-Watcher",
+      "locationId": "loc_al_rusted_viaduct",
+      "factionId": "faction_al_pale_wardens",
+      "dialogueId": "dlg_al_warden_scout_fenn",
+      "description": "A wind-chapped ranger perched along the iron trestle, keeping watch over the smoking salt-gorge.",
+      "equipment": {
+        "main_hand": "item_al_salt_longbow",
+        "head": "item_al_warden_helm"
+      },
+      "inventory": [
+        "item_al_salt_tea"
+      ],
+      "drachmae": 32,
+      "title": "Viaduct Beacon-Watcher",
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "companion": {
+        "role": "Frontier Ranger & Marksman",
+        "attackBonus": 5,
+        "damage": "1d8+2",
+        "skillBonus": {
+          "perception": 2,
+          "tracking": 2
+        },
+        "description": "A sharp-eyed viaduct ranger who covers your flank with salt-iron arrows."
+      },
+      "appearance": "Crouched easily along the rusted iron rail like a wind-hardened kestrel, Fenn wears layered salt-stained wool beneath a dented steel warden's helm with leather ear-flaps. Chapped cheeks and wind-narrowed eyes scan the pale gorge below with calm frontier patience. Across one shoulder hangs an unstrung pale-wood longbow beside a weathered quiver of salt-iron arrows."
+    },
+    {
+      "id": "npc_al_captain_voss",
+      "name": "Captain Astrid Voss",
+      "role": "Commander of Lantern-Wall Bastion",
+      "locationId": "loc_al_lantern_wall_gate",
+      "factionId": "faction_al_pale_wardens",
+      "isMerchant": true,
+      "dialogueId": "dlg_al_captain_voss",
+      "description": "A scarred frontier veteran who fiercely protects her rangers while suspecting the Chancery uses her garrison as disposable fodder.",
+      "equipment": {
+        "main_hand": "item_al_lantern_halberd",
+        "body": "item_al_warden_brigandine",
+        "head": "item_al_warden_helm"
+      },
+      "inventory": [
+        "item_al_bellwright_cordial",
+        "item_al_salt_tea"
+      ],
+      "drachmae": 135,
+      "merchantInventory": [
+        {
+          "itemId": "item_al_bellwright_cordial",
+          "price": 26,
+          "stock": 5
+        },
+        {
+          "itemId": "item_al_tallow_salve",
+          "price": 14,
+          "stock": 6
+        },
+        {
+          "itemId": "item_al_brass_crossbow",
+          "price": 54,
+          "stock": 2
+        },
+        {
+          "itemId": "item_al_warden_brigandine",
+          "price": 96,
+          "stock": 1
+        },
+        {
+          "itemId": "item_al_warden_helm",
+          "price": 38,
+          "stock": 2
+        },
+        {
+          "itemId": "item_al_ring_salt_ward",
+          "price": 46,
+          "stock": 2
+        },
+        {
+          "itemId": "mat_al_void_salt",
+          "price": 22,
+          "stock": 4
+        }
+      ],
+      "title": "Commander of Lantern-Wall Bastion",
+      "vitals": {
+        "health": 38,
+        "maxHealth": 38,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "isGuard": true,
+      "appearance": "Formidable in salt-scoured brigandine studded with dull iron plates, Captain Voss stands squarely beneath the flaring ash-beacons. An old jagged scar cuts her brow below a battered warden's helm, framing an unflinching grey gaze. One gloved hand grounds a tall halberd fitted with a small hooded brass lantern."
+    },
+    {
+      "id": "npc_al_cairn_hermit",
+      "name": "Old Cairn-Keeper Yarrow",
+      "role": "Wandering Memory-Seer",
+      "locationId": "loc_al_drifting_cairns",
+      "factionId": "faction_al_weir_ferrymen",
+      "dialogueId": "dlg_al_cairn_hermit",
+      "description": "A blind hermit who stacks stones for every forgotten soul lost in the Reach and whispers of the Pre-Chancery Ferry.",
+      "equipment": {
+        "back": "item_al_salt_cloak"
+      },
+      "inventory": [
+        "item_al_quiet_incense",
+        "item_al_salt_tea"
+      ],
+      "drachmae": 18,
+      "title": "Wandering Memory-Seer",
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Stooped and frail inside a billowing cloak crusted white with frontier salt, Yarrow kneels calmly beside a half-finished stack of grey stones. Milky, sightless eyes turn with eerie precision toward approaching footsteps, framed by tangled silver hair and a beard knotted with faded cloth ribbons. Rough, chalk-white fingers tap each stone gently as though listening for a pulse."
+    },
+    {
+      "id": "npc_al_mire_herbalist",
+      "name": "Reed-Witch Senna",
+      "role": "Frontier Apothecary & Salvager",
+      "locationId": "loc_al_whispering_mire",
+      "factionId": "faction_al_unwritten_court",
+      "isMerchant": true,
+      "dialogueId": "dlg_al_mire_herbalist",
+      "description": "An exiled alchemist dwelling among the reed-fens who trades rare amber varnishes, frontier reagents, and curative elixirs.",
+      "equipment": {
+        "body": "item_al_shroudweave_robe"
+      },
+      "inventory": [
+        "mat_al_tallow_herbs",
+        "mat_al_wraith_silk"
+      ],
+      "drachmae": 120,
+      "merchantInventory": [
+        {
+          "itemId": "item_al_strong_salve",
+          "price": 54,
+          "stock": 3
+        },
+        {
+          "itemId": "item_al_bellwright_cordial",
+          "price": 26,
+          "stock": 5
+        },
+        {
+          "itemId": "item_al_amber_varnish",
+          "price": 38,
+          "stock": 3
+        },
+        {
+          "itemId": "item_al_ash_antidote",
+          "price": 14,
+          "stock": 5
+        },
+        {
+          "itemId": "mat_al_weeping_amber",
+          "price": 42,
+          "stock": 3
+        },
+        {
+          "itemId": "mat_al_wraith_silk",
+          "price": 44,
+          "stock": 3
+        },
+        {
+          "itemId": "mat_al_ash_quartz",
+          "price": 45,
+          "stock": 2
+        }
+      ],
+      "title": "Frontier Apothecary & Salvager",
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Draped in damp-hemmed grey shroudweave belted with dozens of stoppered amber vials and dried reed bundles, Senna moves lightly across mossy mire-planks. Dark hair streaked with marsh-silver spills around sharp, watchful features smeared faintly with pale protective salve. The air around her smells pungently of crushed tallow-herbs, warm resin, and woodsmoke."
+    },
+    {
+      "id": "npc_al_regent_malcor_envoy",
+      "name": "Herald Calen of the Unwritten",
+      "role": "Voice of the Hollow Nave",
+      "locationId": "loc_al_hollow_cathedral",
+      "factionId": "faction_al_unwritten_court",
+      "dialogueId": "dlg_al_regent_malcor_envoy",
+      "description": "A porcelain-masked exile whose cracked throat speaks with quiet dignity on behalf of Regent Malcor and the Unwritten Court.",
+      "equipment": {
+        "main_hand": "item_al_unwritten_edge",
+        "body": "item_al_ossuary_plate"
+      },
+      "inventory": [
+        "mat_al_ossuary_marrow"
+      ],
+      "drachmae": 65,
+      "title": "Voice of the Hollow Nave",
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Tall and eerily composed in segmented pale ossuary plate, Herald Calen wears a smooth white porcelain mask cracked neatly from brow to chin. Through the narrow eye-slits, steady dark eyes observe without hostility, while a weathered wool scarf wraps high around a scarred throat. One armored hand rests calmly atop the pommel of a long, pale-etched sword."
+    },
+    {
+      "id": "npc_al_weeping_serena",
+      "name": "Serena the Amber-Bound",
+      "role": "Grieving Frontier Captain",
+      "locationId": "loc_al_weeping_orchard",
+      "factionId": "faction_al_pale_wardens",
+      "moralPreference": "positive",
+      "dialogueId": "dlg_al_weeping_serena",
+      "description": "Half-encased in translucent golden resin, Serena stands sentinel over the graves of abandoned refugees. Compassion may reach her where steel fails.",
+      "equipment": {
+        "main_hand": "item_al_lantern_halberd",
+        "neck": "item_al_locket_unforgotten"
+      },
+      "inventory": [
+        "mat_al_weeping_amber"
+      ],
+      "drachmae": 40,
+      "title": "Grieving Frontier Captain",
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Standing solemn guard amidst the glass trunks, Serena's battered Frontier armor is half-overgrown with clear golden amber that catches the twilight like stained glass. Tears of warm resin bead along her pale cheek and drip slowly onto a tarnished silver locket resting against her breastplate. Her long halberd stays planted point-down in the pale grass like a grave-marker."
+    },
+    {
+      "id": "npc_al_silent_architect_echo",
+      "name": "Echo of the Silent Architect",
+      "role": "Remnant of the First Seal's Builder",
+      "locationId": "loc_al_broken_ferry_arch",
+      "factionId": "faction_al_glass_scholars",
+      "dialogueId": "dlg_al_silent_architect_echo",
+      "description": "A serene, flickering silhouette seated upon the dry basalt pier, waiting centuries for someone unstamped to weigh the true cost of the Seal.",
+      "equipment": {
+        "neck": "item_al_talisman_first_oar"
+      },
+      "inventory": [],
+      "drachmae": 0,
+      "title": "Remnant of the First Seal's Builder",
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Seated calmly upon the edge of the shattered basalt pier, this slender figure flickers softly like lantern-light seen through drifting silver dust. Simple, timeless robes of pale woven mist hang without stirring in the dry canyon breeze, leaving its serene face half-translucent. Suspended at its collar glows a slender carved silver oar-talisman."
+    },
+    {
+      "id": "npc_al_master_orla",
+      "name": "Master Crucible-Smith Orla Vane-Kin",
+      "role": "Independent Master Artisan & Forge Outfitter",
+      "locationId": "loc_al_crucible_wharf",
+      "factionId": "faction_al_weir_ferrymen",
+      "isMerchant": true,
+      "dialogueId": "dlg_al_master_orla",
+      "moralPreference": {
+        "preferredBand": "positive",
+        "bonusDiscount": 0.1
+      },
+      "description": "Estranged cousin of Furnace Baron Orlov Vane, Orla broke with the Furnace Guild to run an untaxed crucible where honest craft serves survival rather than debt. Her racks hold every artisan toolkit in Vesper-Threshold.",
+      "equipment": {
+        "body": "item_al_pitch_coated_cloak",
+        "head": "item_al_artificer_goggles",
+        "main_hand": "item_al_slag_cleaver"
+      },
+      "inventory": [
+        "item_al_cinder_flash_tonic",
+        "item_al_orla_guild_stamp"
+      ],
+      "drachmae": 160,
+      "merchantInventory": [
+        {
+          "itemId": "item_al_kit_foundry",
+          "price": 26,
+          "stock": 3
+        },
+        {
+          "itemId": "item_al_kit_brasswork",
+          "price": 28,
+          "stock": 3
+        },
+        {
+          "itemId": "item_al_kit_leather",
+          "price": 24,
+          "stock": 3
+        },
+        {
+          "itemId": "item_al_kit_alchemy",
+          "price": 30,
+          "stock": 2
+        },
+        {
+          "itemId": "item_al_kit_scribing",
+          "price": 32,
+          "stock": 2
+        },
+        {
+          "itemId": "item_al_kit_clockwork",
+          "price": 34,
+          "stock": 3
+        },
+        {
+          "itemId": "mat_al_pale_iron",
+          "price": 13,
+          "stock": 8
+        },
+        {
+          "itemId": "mat_al_bell_bronze",
+          "price": 18,
+          "stock": 6
+        },
+        {
+          "itemId": "mat_al_weir_ashwood",
+          "price": 11,
+          "stock": 8
+        },
+        {
+          "itemId": "mat_al_salt_hide",
+          "price": 12,
+          "stock": 6
+        },
+        {
+          "itemId": "mat_al_kiln_glass",
+          "price": 22,
+          "stock": 5
+        },
+        {
+          "itemId": "mat_al_clockwork_springs",
+          "price": 25,
+          "stock": 5
+        },
+        {
+          "itemId": "item_al_artificer_goggles",
+          "price": 44,
+          "stock": 2
+        },
+        {
+          "itemId": "item_al_cinder_flash_tonic",
+          "price": 20,
+          "stock": 6
+        }
+      ],
+      "title": "Independent Master Artisan & Forge Outfitter",
+      "vitals": {
+        "health": 38,
+        "maxHealth": 38,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "merchantStock": [
+        {
+          "itemId": "mat_al_verdigris_copper",
+          "quantity": 3,
+          "price": 14
+        },
+        {
+          "itemId": "mat_al_ember_velvet",
+          "quantity": 3,
+          "price": 28
+        },
+        {
+          "itemId": "mat_al_bone_ivory",
+          "quantity": 3,
+          "price": 30
+        },
+        {
+          "itemId": "mat_al_tally_mercury",
+          "quantity": 3,
+          "price": 48
+        },
+        {
+          "itemId": "mat_al_starlight_cinder",
+          "quantity": 1,
+          "price": 72
+        }
+      ],
+      "appearance": "Sturdy and brisk in a heavy pitch-coated leather cloak dusted with silver filings, Orla works beside her open coals with crisp, practiced grace. Multi-lensed brass artificer goggles rest pushed up into her iron-grey curls, revealing fierce, intelligent eyes smudged with soot. A heavy slag-cleaver hangs within reach beside neatly ranked tongs, calipers, and oiled spring-cases."
+    },
+    {
+      "id": "npc_al_scribe_cassian",
+      "name": "Bell-Scribe Cassian",
+      "role": "Monastic Bell-Tuner & Bronze Purveyor",
+      "locationId": "loc_al_bellwright_square",
+      "factionId": "faction_al_bellwright_order",
+      "isMerchant": true,
+      "dialogueId": "dlg_al_scribe_cassian",
+      "moralPreference": {
+        "preferredBand": "positive",
+        "bonusDiscount": 0.1
+      },
+      "description": "A soot-fingered novice of the Order of the Last Bell who catalogs the pitch of every silenced bell buried in the Ossuary Bastions.",
+      "equipment": {
+        "body": "item_al_weir_oilskin"
+      },
+      "inventory": [
+        "item_al_tallow_salve"
+      ],
+      "drachmae": 110,
+      "merchantInventory": [
+        {
+          "itemId": "mat_al_bell_bronze",
+          "price": 17,
+          "stock": 6
+        },
+        {
+          "itemId": "mat_al_tallow_herbs",
+          "price": 11,
+          "stock": 6
+        },
+        {
+          "itemId": "mat_al_chancery_brass",
+          "price": 20,
+          "stock": 4
+        },
+        {
+          "itemId": "item_al_kit_brasswork",
+          "price": 28,
+          "stock": 2
+        },
+        {
+          "itemId": "item_al_tallow_salve",
+          "price": 14,
+          "stock": 6
+        },
+        {
+          "itemId": "item_al_resonant_balm",
+          "price": 36,
+          "stock": 2
+        }
+      ],
+      "title": "Monastic Bell-Tuner & Bronze Purveyor",
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Slender and ink-stained in a patched oilskin cloak worn over monastic grey homespun, Cassian keeps a string of small bronze tuning forks knotted to his leather satchel. Fine charcoal soot darkens his knuckles and cuffs as he bends over rolled parchment charts of bell-pitches. Whenever he shifts, soft metallic harmonics chime lightly from his pockets."
+    },
+    {
+      "id": "npc_al_astronomer_vael",
+      "name": "Astronomer Vael",
+      "role": "Exiled Star-Cartographer of the Mnemonic Collegium",
+      "locationId": "loc_al_glass_conservatory",
+      "factionId": "faction_al_glass_scholars",
+      "isMerchant": false,
+      "dialogueId": "dlg_al_astronomer_vael",
+      "description": "A grey-cloaked lens-grinder peering upward through the conservatory's smoke-stained skylight, convinced the old stars still shine above the Chancery smog.",
+      "equipment": {
+        "body": "item_al_weir_oilskin"
+      },
+      "inventory": [
+        "item_al_starlight_astrolabe"
+      ],
+      "drachmae": 65,
+      "title": "Exiled Star-Cartographer of the Mnemonic Collegium",
+      "vitals": {
+        "health": 24,
+        "maxHealth": 24,
+        "stamina": 16,
+        "maxStamina": 16,
+        "morale": 12
+      },
+      "combatStats": {
+        "armorClass": 13,
+        "attackBonus": 4,
+        "damage": "1d6+2"
+      },
+      "appearance": "Gaunt and tilted upward toward the smoky skylight, Vael wears a faded oilskin coat chalked along the sleeves with faint star-charts. Thin spectacles glint over sunken, earnest eyes, and untidy silver hair spills past his collar. Between ink-stained fingers he turns a brass astrolabe whose slender rings click softly as he tracks unseen skies."
+    }
+  ]
+}

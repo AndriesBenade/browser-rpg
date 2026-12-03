@@ -697,53 +697,78 @@ async function bootBeyondShore(opts = {}) {
     assert.strictEqual(bs.state.worldState.quests.quest_bs_moral_lucid_02_federal.completed, true, 'Opening smuggler cache second completes Federal Raid');
   });
 
-  await test('Beyond Shore 13: Hovering places, creatures, and people shows descriptive paragraphs in combat and outside of combat', async () => {
+  await test('Beyond Shore 13: Hovering places, creatures, and people shows descriptive paragraphs in combat and outside of combat across all 5 campaigns', async () => {
+    // 0. Every location, creature, and character across all 5 campaigns has a rich appearance paragraph (>= 160 chars, 0 em/en dashes)
+    const allCamps = ['tutorial', 'northern_realms', 'ashen_ledger', 'vermin', 'beyond_shore'];
+    let totalEntities = 0;
+    for (const cid of allCamps) {
+      for (const kind of ['locations', 'creatures', 'characters']) {
+        const filePath = path.join(ROOT, 'content', 'campaigns', cid, 'world', `${kind}.json`);
+        const raw = fs.readFileSync(filePath, 'utf8');
+        assert.ok(!/[\u2014\u2013]/.test(raw), `${cid}/${kind}.json contains zero em/en dashes`);
+        const entries = JSON.parse(raw)[kind] || [];
+        assert.ok(entries.length > 0, `${cid}/${kind}.json has entries`);
+        for (const entry of entries) {
+          totalEntities++;
+          const app = String(entry.appearance || '').trim();
+          assert.ok(app.length >= 160, `${cid}/${kind}/${entry.id} has rich appearance paragraph (${app.length} chars)`);
+        }
+      }
+    }
+    assert.ok(totalEntities >= 300, `All 5 campaigns have rich appearance paragraphs (${totalEntities} entities)`);
+
     const { env, engine } = await bootBeyondShore();
 
     // 1. Core helper produces rich paragraphs for Place, Person, Creature, and NPC-in-combat
     const depot = engine.getLocation('loc_bs_saltbridge_depot');
     const pierce = engine.getCharacter('npc_bs_stationmaster_pierce');
-    const cr = (engine.world.creatures || []).find(c => c && c.description && c.description.length > 40);
+    const cr = (engine.world.creatures || []).find(c => c && c.appearance && c.appearance.length >= 160);
     assert.ok(depot && pierce && cr, 'Beyond Shore depot, NPC, and creature exist');
 
+    const depotLook = engine.plainText(depot.appearance || depot.narrative.overview);
+    const pierceLook = engine.plainText(pierce.appearance || pierce.description);
+    const crLook = engine.plainText(cr.appearance || cr.description);
+
     const placeTip = engine.buildEntityLookTooltip('place', depot);
-    assert.ok(placeTip.includes(depot.name) && placeTip.includes(engine.plainText(depot.narrative.overview).slice(0, 35)), 'Place hover tooltip includes full descriptive paragraph');
+    assert.ok(placeTip.includes(depot.name) && placeTip.includes(depotLook.slice(0, 35)), 'Place hover tooltip includes full appearance paragraph');
 
     const npcTip = engine.buildEntityLookTooltip('npc', pierce);
-    assert.ok(npcTip.includes(pierce.name) && npcTip.includes(engine.plainText(pierce.description).slice(0, 35)), 'NPC hover tooltip includes full descriptive paragraph');
+    assert.ok(npcTip.includes(pierce.name) && npcTip.includes(pierceLook.slice(0, 35)), 'NPC hover tooltip includes full appearance paragraph');
 
     const crTip = engine.buildEntityLookTooltip('creature', cr);
-    assert.ok(crTip.includes(cr.name) && crTip.includes(engine.plainText(cr.description).slice(0, 35)), 'Creature hover tooltip includes full descriptive paragraph');
+    assert.ok(crTip.includes(cr.name) && crTip.includes(crLook.slice(0, 35)), 'Creature hover tooltip includes full appearance paragraph');
 
     const npcInCombatTip = engine.buildEntityLookTooltip('creature', { id: pierce.id, name: pierce.name, isNpc: true });
-    assert.ok(npcInCombatTip.includes(engine.plainText(pierce.description).slice(0, 35)), 'Hostile NPC in combat resolves person description instead of creature lookup');
+    assert.ok(npcInCombatTip.includes(pierceLook.slice(0, 35)), 'Hostile NPC in combat resolves person appearance instead of creature lookup');
 
     // 2. Out-of-combat surfaces: location title, presence list (NPC + creature), travel links, companions, action deck (focus + lists), dialogue, map hover
     const origCreatures = depot.presentCreatures ? depot.presentCreatures.slice() : [];
     depot.presentCreatures = [cr.id];
     const compNpc = (engine.world.characters || []).find(c => c && c.companion) || pierce;
+    const compLook = engine.plainText(compNpc.appearance || compNpc.description);
     engine.state.worldState.companions = [{ id: compNpc.id, hp: 18 }];
     engine.renderStoryPanel();
 
     const locTitleTip = env.el('story-location-title').getAttribute('data-tooltip') || '';
-    assert.ok(locTitleTip.includes(engine.plainText(depot.narrative.overview).slice(0, 35)), 'Current location title carries descriptive hover paragraph');
+    assert.ok(locTitleTip.includes(depotLook.slice(0, 35)), 'Current location title carries descriptive hover paragraph');
 
     const decodeHtml = (s) => String(s || '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#10;/g, '\n');
 
     const presenceHtml = env.el('side-presence-list').innerHTML;
     const presenceDecoded = decodeHtml(presenceHtml);
-    assert.ok(presenceHtml.includes('data-tooltip=') && presenceDecoded.includes(engine.plainText(pierce.description).slice(0, 30)), 'Nearby Presence NPC carries descriptive hover paragraph');
-    assert.ok(presenceDecoded.includes(engine.plainText(cr.description).slice(0, 30)), 'Nearby Presence creature carries descriptive hover paragraph');
+    assert.ok(presenceHtml.includes('data-tooltip=') && presenceDecoded.includes(pierceLook.slice(0, 30)), 'Nearby Presence NPC carries descriptive hover paragraph');
+    assert.ok(presenceDecoded.includes(crLook.slice(0, 30)), 'Nearby Presence creature carries descriptive hover paragraph');
     assert.ok(!/\stitle="/.test(presenceHtml), 'Nearby Presence uses zero native title attributes');
 
     const travelHtml = env.el('side-travel-links').innerHTML;
     const travelDecoded = decodeHtml(travelHtml);
     const firstConn = (depot.connections || []).find(c => engine.evaluateConnectionAccess(c).open);
     const firstTarget = firstConn ? engine.getLocation(firstConn.targetLocationId) : null;
-    assert.ok(firstTarget && travelHtml.includes('data-tooltip=') && travelDecoded.includes(engine.plainText(firstTarget.narrative.overview).slice(0, 30)), 'Open travel pathway carries destination descriptive paragraph');
+    const firstTargetLook = firstTarget ? engine.plainText(firstTarget.appearance || firstTarget.narrative.overview) : '';
+    assert.ok(firstTarget && travelHtml.includes('data-tooltip=') && travelDecoded.includes(firstTargetLook.slice(0, 30)), 'Open travel pathway carries destination descriptive paragraph');
 
     const compHtml = env.el('side-companions-list').innerHTML;
-    assert.ok(compHtml.includes('data-tooltip=') && decodeHtml(compHtml).includes(engine.plainText(compNpc.description).slice(0, 30)), 'Sidebar companion carries descriptive hover paragraph');
+    assert.ok(compHtml.includes('data-tooltip=') && decodeHtml(compHtml).includes(compLook.slice(0, 30)), 'Sidebar companion carries descriptive hover paragraph');
 
     // Action deck (Focus mode): multi-action entity chips + single-action travel tiles
     const focusBtns = [];
@@ -754,9 +779,9 @@ async function bootBeyondShore(opts = {}) {
     };
     walk(env.el('context-actions-container'));
     const npcChip = focusBtns.find(b => String(b.innerHTML || '').includes(pierce.name));
-    assert.ok(npcChip && String(npcChip.getAttribute('data-tooltip') || '').includes(engine.plainText(pierce.description).slice(0, 30)), 'Focus-mode NPC chip carries descriptive hover paragraph');
+    assert.ok(npcChip && String(npcChip.getAttribute('data-tooltip') || '').includes(pierceLook.slice(0, 30)), 'Focus-mode NPC chip carries descriptive hover paragraph');
     const travelTile = focusBtns.find(b => firstTarget && String(b.innerHTML || '').includes(firstTarget.name));
-    assert.ok(travelTile && String(travelTile.getAttribute('data-tooltip') || '').includes(engine.plainText(firstTarget.narrative.overview).slice(0, 30)), 'Focus-mode travel tile carries destination descriptive paragraph');
+    assert.ok(travelTile && String(travelTile.getAttribute('data-tooltip') || '').includes(firstTargetLook.slice(0, 30)), 'Focus-mode travel tile carries destination descriptive paragraph');
 
     // Action deck (Lists mode): <summary> headers carry entity look descriptions
     engine.setActionLayout('lists');
@@ -768,37 +793,38 @@ async function bootBeyondShore(opts = {}) {
     };
     walkSum(env.el('context-actions-container'));
     const npcSum = summaries.find(s => String(s.innerHTML || '').includes(pierce.name));
-    assert.ok(npcSum && String(npcSum.getAttribute('data-tooltip') || '').includes(engine.plainText(pierce.description).slice(0, 30)), 'Lists-mode entity summary carries descriptive hover paragraph');
+    assert.ok(npcSum && String(npcSum.getAttribute('data-tooltip') || '').includes(pierceLook.slice(0, 30)), 'Lists-mode entity summary carries descriptive hover paragraph');
     engine.setActionLayout('focus');
 
     // Dialogue speaker header
     engine.openDialogue(pierce.dialogueId || pierce.dialogueTreeId || 'dlg_bs_stationmaster_pierce');
     const dlgSpeakerTip = env.el('dialogue-speaker-name').getAttribute('data-tooltip') || '';
-    assert.ok(dlgSpeakerTip.includes(engine.plainText(pierce.description).slice(0, 30)), 'Dialogue speaker header carries descriptive hover paragraph');
+    assert.ok(dlgSpeakerTip.includes(pierceLook.slice(0, 30)), 'Dialogue speaker header carries descriptive hover paragraph');
     env.el('dialogue-modal').style.display = 'none';
 
     // World Map hover tooltip
     engine.showMapNodeTooltip(depot, 'Current Location', 200, 200);
     const mapTipHtml = decodeHtml(env.el('map-hover-tooltip').innerHTML);
-    assert.ok(mapTipHtml.includes(engine.plainText(depot.narrative.overview).slice(0, 30)), 'World Map node hover tooltip includes location descriptive paragraph');
+    assert.ok(mapTipHtml.includes(depotLook.slice(0, 30)), 'World Map node hover tooltip includes location descriptive paragraph');
 
     // 3. In-combat surfaces: single-enemy box, multi-enemy roster cards, combat companion chip, confrontation modal
     engine.startCombat(cr.id, { skipConfrontation: true });
     const eBoxTip = env.el('combat-enemy-box').getAttribute('data-tooltip') || '';
-    assert.ok(eBoxTip.includes(engine.plainText(cr.description).slice(0, 30)), 'Single-enemy combat card carries creature descriptive paragraph');
+    assert.ok(eBoxTip.includes(crLook.slice(0, 30)), 'Single-enemy combat card carries creature descriptive paragraph');
     const summaryTip = env.el('combat-target-summary').getAttribute('data-tooltip') || '';
-    assert.ok(summaryTip.includes(engine.plainText(cr.description).slice(0, 30)), 'Combat target summary bar carries creature descriptive paragraph');
+    assert.ok(summaryTip.includes(crLook.slice(0, 30)), 'Combat target summary bar carries creature descriptive paragraph');
 
     // Multi-enemy combat + companion ally chip
-    const cr2 = (engine.world.creatures || []).find(c => c && c.id !== cr.id && c.description && c.description.length > 40) || cr;
+    const cr2 = (engine.world.creatures || []).find(c => c && c.id !== cr.id && c.appearance && c.appearance.length >= 160) || cr;
+    const cr2Look = engine.plainText(cr2.appearance || cr2.description);
     engine.startCombat([cr.id, cr2.id], { encounterName: 'Harbor Ambush' });
     const rosterHtml = env.el('combat-enemies-roster').innerHTML;
     const rosterDecoded = decodeHtml(rosterHtml);
-    assert.ok(rosterHtml.includes('data-tooltip=') && rosterDecoded.includes(engine.plainText(cr.description).slice(0, 30)), 'Multi-enemy card #1 carries descriptive hover paragraph');
-    assert.ok(rosterDecoded.includes(engine.plainText(cr2.description).slice(0, 30)), 'Multi-enemy card #2 carries descriptive hover paragraph');
+    assert.ok(rosterHtml.includes('data-tooltip=') && rosterDecoded.includes(crLook.slice(0, 30)), 'Multi-enemy card #1 carries descriptive hover paragraph');
+    assert.ok(rosterDecoded.includes(cr2Look.slice(0, 30)), 'Multi-enemy card #2 carries descriptive hover paragraph');
     assert.ok(!/\stitle="/.test(rosterHtml), 'Multi-enemy roster uses zero native title attributes');
     const fxHtml = env.el('combat-effects-line').innerHTML;
-    assert.ok(fxHtml.includes('combat-ally-chip') && decodeHtml(fxHtml).includes(engine.plainText(compNpc.description).slice(0, 30)), 'Combat companion chip carries descriptive hover paragraph');
+    assert.ok(fxHtml.includes('combat-ally-chip') && decodeHtml(fxHtml).includes(compLook.slice(0, 30)), 'Combat companion chip carries descriptive hover paragraph');
     engine.combatSession = null;
 
     // Confrontation modal (multi-enemy formation)
@@ -819,9 +845,35 @@ async function bootBeyondShore(opts = {}) {
     engine.renderConfrontation();
     const cfHtml = env.el('confront-box').innerHTML;
     const cfDecoded = decodeHtml(cfHtml);
-    assert.ok(cfHtml.includes('data-tooltip=') && cfDecoded.includes(engine.plainText(cr.description).slice(0, 30)) && cfDecoded.includes(engine.plainText(cr2.description).slice(0, 30)), 'Confrontation modal header and roster items carry descriptive hover paragraphs');
+    assert.ok(cfHtml.includes('data-tooltip=') && cfDecoded.includes(crLook.slice(0, 30)) && cfDecoded.includes(cr2Look.slice(0, 30)), 'Confrontation modal header and roster items carry descriptive hover paragraphs');
 
     depot.presentCreatures = origCreatures;
+  });
+
+  await test('Beyond Shore 14: A recruited companion stays talkable so Clara can take the Marsh Ledger, and both Silver Key halves still forge the key', async () => {
+    const { engine } = await bootBeyondShore();
+    const w = engine.state.worldState;
+    w.currentLocationId = 'loc_bs_arkham_square';
+    engine.recruitCompanion('npc_bs_comp_clara');
+    assert.ok(engine.isCompanion('npc_bs_comp_clara'), 'Clara joined the party');
+    assert.ok(!engine.getNpcsAt('loc_bs_arkham_square').some(n => n.id === 'npc_bs_comp_clara'), 'A companion is not listed as a local NPC');
+    engine.startQuest('quest_bs_side_06_press_story');
+    engine.addItem('item_bs_marsh_ledger', 1);
+
+    const talk = engine.getContextualActionGroups().flatMap(g => g.actions).find(a => a.id === 'act_talk_npc_bs_comp_clara');
+    assert.ok(talk, 'Companion Clara still offers a Speak with action while travelling with you');
+    assert.strictEqual(talk.entity.kind, 'npc', 'The companion talk action groups under the person');
+
+    engine.selectDialogueChoice('dlg_bs_comp_clara', 'turnin_press');
+    assert.strictEqual(w.quests.quest_bs_side_06_press_story.completed, true, 'Delivering the ledger to a companion Clara completes the press-story quest');
+
+    // Silver Key halves forge cleanly and complete the first Act IV objective
+    engine.startQuest('quest_bs_main_04_silver_key');
+    engine.addItem('item_bs_silver_key_half_a', 1);
+    engine.addItem('item_bs_silver_key_half_b', 1);
+    engine.combineItems('item_bs_silver_key_half_a', 'item_bs_silver_key_half_b');
+    assert.ok(engine.hasItem('item_bs_silver_key'), 'Silver Key forged from both halves');
+    assert.strictEqual(w.quests.quest_bs_main_04_silver_key.objectives.obj_forge_silver_key.completed, true, 'Forge objective completes');
   });
 
   const failed = results.filter(r => !r.ok);

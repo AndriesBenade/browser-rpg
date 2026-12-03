@@ -1,1 +1,175 @@
-{"creatures":[{"id":"creature_tut_briar_wolf","name":"Briarthorn Wolf","type":"beast","level":1,"vitals":{"health":18,"maxHealth":18,"armorClass":11},"combatStats":{"attackBonus":3,"damageMin":2,"damageMax":5},"xpReward":40,"drachmaeReward":8,"lootTableId":"lt_tut_wolf","description":"A wiry coastal wolf with bramble-tangled fur prowling the Whispering Grove.","resistances":["frost"],"vulnerabilities":["fire"],"actions":[{"name":"Briar Fang","attackBonus":3,"damage":"1d4+2","damageType":"piercing","description":"Lunges with bramble-scarred jaws."},{"name":"Raking Claw","attackBonus":3,"damage":"1d4+1","damageType":"slashing","description":"Tears across your guard."}]},{"id":"creature_tut_raider_shield","name":"Ruins Shield-Raider","type":"humanoid","level":1,"vitals":{"health":20,"maxHealth":20,"armorClass":12},"combatStats":{"attackBonus":3,"damageMin":3,"damageMax":6},"xpReward":45,"drachmaeReward":12,"lootTableId":"lt_tut_raider","description":"A scrap-armored looter holding the front line with a dented buckler.","resistances":["slashing"],"vulnerabilities":["bludgeoning","storm"],"actions":[{"name":"Notched Hatchet","attackBonus":3,"damage":"1d6+2","damageType":"slashing","description":"Hacks over the rim of its dented buckler."},{"name":"Buckler Slam","attackBonus":3,"damage":"1d4+2","damageType":"bludgeoning","description":"Drives its iron-rimmed shield forward."}]},{"id":"creature_tut_raider_slinger","name":"Ruins Stone-Slinger","type":"humanoid","level":1,"ranged":true,"vitals":{"health":15,"maxHealth":15,"armorClass":11},"combatStats":{"attackBonus":3,"damageMin":2,"damageMax":5},"xpReward":40,"drachmaeReward":10,"lootTableId":"lt_tut_raider","description":"A nimble skirmisher peppering foes from the backline behind the Shield-Raider.","vulnerabilities":["piercing"],"actions":[{"name":"Sling Stone","attackBonus":3,"damage":"1d4+2","damageType":"bludgeoning","description":"Whips a smooth river stone from the rear."}]},{"id":"creature_tut_beacon_sentinel","name":"Cinder-Horn Sentinel","type":"construct","level":2,"isBoss":true,"vitals":{"health":34,"maxHealth":34,"armorClass":13},"combatStats":{"attackBonus":4,"damageMin":4,"damageMax":8},"xpReward":95,"drachmaeReward":25,"lootTableId":"lt_tut_sentinel","description":"An ancient bronze-and-stone guardian set atop Beacon Cliff to test every proving recruit.","resistances":["fire","piercing"],"vulnerabilities":["bludgeoning","storm"],"immune":["poisoned","bleeding"],"actions":[{"name":"Bronze Fist","attackBonus":4,"damage":"1d8+2","damageType":"bludgeoning","description":"Brings a heavy bronze gauntlet crashing down."},{"name":"Cinder-Horn Flare","attackBonus":4,"damage":"1d6+2","damageType":"fire","description":"Vents a scorching gust of beacon embers."}]}]}
+{
+  "creatures": [
+    {
+      "id": "creature_tut_briar_wolf",
+      "name": "Briarthorn Wolf",
+      "type": "beast",
+      "level": 1,
+      "vitals": {
+        "health": 18,
+        "maxHealth": 18,
+        "armorClass": 11
+      },
+      "combatStats": {
+        "attackBonus": 3,
+        "damageMin": 2,
+        "damageMax": 5
+      },
+      "xpReward": 40,
+      "drachmaeReward": 8,
+      "lootTableId": "lt_tut_wolf",
+      "description": "A wiry coastal wolf with bramble-tangled fur prowling the Whispering Grove.",
+      "resistances": [
+        "frost"
+      ],
+      "vulnerabilities": [
+        "fire"
+      ],
+      "actions": [
+        {
+          "name": "Briar Fang",
+          "attackBonus": 3,
+          "damage": "1d4+2",
+          "damageType": "piercing",
+          "description": "Lunges with bramble-scarred jaws."
+        },
+        {
+          "name": "Raking Claw",
+          "attackBonus": 3,
+          "damage": "1d4+1",
+          "damageType": "slashing",
+          "description": "Tears across your guard."
+        }
+      ],
+      "appearance": "Lean and sinewy, this coastal wolf carries a coarse grey-brown pelt snarled with dry burrs, pine needles, and twisted bramble thorns. Pale amber eyes glint beneath a scarred muzzle as it pads low through the ferns, jaws parted in a quiet, rasping snarl."
+    },
+    {
+      "id": "creature_tut_raider_shield",
+      "name": "Ruins Shield-Raider",
+      "type": "humanoid",
+      "level": 1,
+      "vitals": {
+        "health": 20,
+        "maxHealth": 20,
+        "armorClass": 12
+      },
+      "combatStats": {
+        "attackBonus": 3,
+        "damageMin": 3,
+        "damageMax": 6
+      },
+      "xpReward": 45,
+      "drachmaeReward": 12,
+      "lootTableId": "lt_tut_raider",
+      "description": "A scrap-armored looter holding the front line with a dented buckler.",
+      "resistances": [
+        "slashing"
+      ],
+      "vulnerabilities": [
+        "bludgeoning",
+        "storm"
+      ],
+      "actions": [
+        {
+          "name": "Notched Hatchet",
+          "attackBonus": 3,
+          "damage": "1d6+2",
+          "damageType": "slashing",
+          "description": "Hacks over the rim of its dented buckler."
+        },
+        {
+          "name": "Buckler Slam",
+          "attackBonus": 3,
+          "damage": "1d4+2",
+          "damageType": "bludgeoning",
+          "description": "Drives its iron-rimmed shield forward."
+        }
+      ],
+      "appearance": "Crouched behind a heavily dented iron-rimmed buckler, this weathered scavenger wears mismatched strips of salted leather and scavenged chain. A notched hatchet rests cocked at shoulder height, and watchful eyes squint from beneath a battered wool cap."
+    },
+    {
+      "id": "creature_tut_raider_slinger",
+      "name": "Ruins Stone-Slinger",
+      "type": "humanoid",
+      "level": 1,
+      "ranged": true,
+      "vitals": {
+        "health": 15,
+        "maxHealth": 15,
+        "armorClass": 11
+      },
+      "combatStats": {
+        "attackBonus": 3,
+        "damageMin": 2,
+        "damageMax": 5
+      },
+      "xpReward": 40,
+      "drachmaeReward": 10,
+      "lootTableId": "lt_tut_raider",
+      "description": "A nimble skirmisher peppering foes from the backline behind the Shield-Raider.",
+      "vulnerabilities": [
+        "piercing"
+      ],
+      "actions": [
+        {
+          "name": "Sling Stone",
+          "attackBonus": 3,
+          "damage": "1d4+2",
+          "damageType": "bludgeoning",
+          "description": "Whips a smooth river stone from the rear."
+        }
+      ],
+      "appearance": "Wiry and light on its feet, this hooded looter wears a patchwork tunic faded by salt spray and a bulging leather pouch of smooth river stones tied at the hip. A braided cord sling spins in a low, whistling blur beside a narrow, darting gaze."
+    },
+    {
+      "id": "creature_tut_beacon_sentinel",
+      "name": "Cinder-Horn Sentinel",
+      "type": "construct",
+      "level": 2,
+      "isBoss": true,
+      "vitals": {
+        "health": 34,
+        "maxHealth": 34,
+        "armorClass": 13
+      },
+      "combatStats": {
+        "attackBonus": 4,
+        "damageMin": 4,
+        "damageMax": 8
+      },
+      "xpReward": 95,
+      "drachmaeReward": 25,
+      "lootTableId": "lt_tut_sentinel",
+      "description": "An ancient bronze-and-stone guardian set atop Beacon Cliff to test every proving recruit.",
+      "resistances": [
+        "fire",
+        "piercing"
+      ],
+      "vulnerabilities": [
+        "bludgeoning",
+        "storm"
+      ],
+      "immune": [
+        "poisoned",
+        "bleeding"
+      ],
+      "actions": [
+        {
+          "name": "Bronze Fist",
+          "attackBonus": 4,
+          "damage": "1d8+2",
+          "damageType": "bludgeoning",
+          "description": "Brings a heavy bronze gauntlet crashing down."
+        },
+        {
+          "name": "Cinder-Horn Flare",
+          "attackBonus": 4,
+          "damage": "1d6+2",
+          "damageType": "fire",
+          "description": "Vents a scorching gust of beacon embers."
+        }
+      ],
+      "appearance": "Standing broad as a doorway, this ancient bronze-and-stone construct bears salt-green patina across heavy jointed plates and thick gauntlets. Curved brass horns crown its featureless helm, venting thin trails of orange sparks and drifting ash with each grinding step."
+    }
+  ]
+}
