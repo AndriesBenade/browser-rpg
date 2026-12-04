@@ -1223,6 +1223,31 @@
           "itemId": "item_al_cinder_flash_tonic",
           "price": 20,
           "stock": 6
+        },
+        {
+          "itemId": "mat_al_verdigris_copper",
+          "price": 14,
+          "stock": 3
+        },
+        {
+          "itemId": "mat_al_ember_velvet",
+          "price": 28,
+          "stock": 3
+        },
+        {
+          "itemId": "mat_al_bone_ivory",
+          "price": 30,
+          "stock": 3
+        },
+        {
+          "itemId": "mat_al_tally_mercury",
+          "price": 48,
+          "stock": 3
+        },
+        {
+          "itemId": "mat_al_starlight_cinder",
+          "price": 72,
+          "stock": 1
         }
       ],
       "title": "Independent Master Artisan & Forge Outfitter",
@@ -1238,33 +1263,6 @@
         "attackBonus": 4,
         "damage": "1d6+2"
       },
-      "merchantStock": [
-        {
-          "itemId": "mat_al_verdigris_copper",
-          "quantity": 3,
-          "price": 14
-        },
-        {
-          "itemId": "mat_al_ember_velvet",
-          "quantity": 3,
-          "price": 28
-        },
-        {
-          "itemId": "mat_al_bone_ivory",
-          "quantity": 3,
-          "price": 30
-        },
-        {
-          "itemId": "mat_al_tally_mercury",
-          "quantity": 3,
-          "price": 48
-        },
-        {
-          "itemId": "mat_al_starlight_cinder",
-          "quantity": 1,
-          "price": 72
-        }
-      ],
       "appearance": "Sturdy and brisk in a heavy pitch-coated leather cloak dusted with silver filings, Orla works beside her open coals with crisp, practiced grace. Multi-lensed brass artificer goggles rest pushed up into her iron-grey curls, revealing fierce, intelligent eyes smudged with soot. A heavy slag-cleaver hangs within reach beside neatly ranked tongs, calipers, and oiled spring-cases."
     },
     {

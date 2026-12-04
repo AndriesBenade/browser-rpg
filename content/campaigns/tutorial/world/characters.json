@@ -17,8 +17,8 @@
         "damageMin": 5,
         "damageMax": 9
       },
-      "description": "A grey-bearded veteran in a slate-and-gold surcoat who has trained hundreds of travelers for harsher lands.",
-      "appearance": "Broad-shouldered and steady as weathered timber, Warden Halrik wears a slate-and-gold Wayfarer surcoat over scuffed leather pauldrons and a salt-creased cloak. A neatly trimmed grey beard frames calm, crow-footed eyes that measure every recruit's footing at a glance."
+      "description": "Grey-bearded, patient, and gold-trimmed. He has seen a hundred travelers off from this courtyard and remembers every one who didn't write.",
+      "appearance": "Warden Halrik stands as if the ground and he came to an agreement long ago. His slate-and-gold surcoat has been mended more than once, his cloak is stiff with old salt, and the lines around his eyes deepen kindly when he watches how you set your feet."
     },
     {
       "id": "npc_tut_quartermaster_sera",
@@ -38,7 +38,7 @@
         "damageMin": 3,
         "damageMax": 6
       },
-      "description": "Keeps tidy shelves of rations, salves, lockpicks, toolkits, crafting reagents, and spare jewelry.",
+      "description": "Brisk, sharp and secretly soft. Rations, salves, lockpicks, toolkits, reagents and the odd ring, all counted twice.",
       "merchantInventory": [
         {
           "itemId": "item_tut_field_ration",
@@ -121,7 +121,7 @@
           "stock": 4
         }
       ],
-      "appearance": "Quartermaster Sera stands briskly behind her canvas-shaded counter in a practical wool apron bristling with chalk stubs, brass keys, and folded ledgers. Her dark hair is pinned back cleanly from sharp, appraising eyes as she straightens neat rows of waxed packs and salve jars."
+      "appearance": "Sera keeps her counter the way other people keep a promise. Chalk stubs and brass keys crowd her apron pockets, her dark hair is pinned out of the way, and while she tells you prices she is already looking at your boots and deciding you need better socks."
     },
     {
       "id": "npc_tut_artisan_brann",
@@ -140,8 +140,8 @@
         "damageMin": 4,
         "damageMax": 8
       },
-      "description": "A soot-smudged smith and alchemist who delights in teaching concealed crafting and inventory item combinations.",
-      "appearance": "Charcoal dust smudges the forearms and thick leather apron of Artisan Brann, whose braided beard smells faintly of coal smoke and crushed sunleaf. Brass tongs hang from his belt beside corked reagent vials, and his calloused hands move with practiced ease around the anvil."
+      "description": "A soot-streaked smith and herbalist who lights up every time a recruit makes something that works.",
+      "appearance": "Brann smells of coal smoke and crushed sunleaf, and there is usually some of both in his braided beard. His hands are huge, scarred and astonishingly gentle with a stoppered vial, and he talks to the iron under his breath while he works."
     },
     {
       "id": "npc_tut_scout_pippin",
@@ -152,26 +152,25 @@
       "dialogueId": "dlg_tut_scout_pippin",
       "disposition": 18,
       "canRecruit": true,
-      "companionData": {
-        "role": "Skirmisher Scout",
-        "combatBonus": 2,
-        "skillBonus": {
-          "perception": 2,
-          "survival": 1
-        },
-        "description": "Watches your flank in battle and helps spot hidden trails."
-      },
       "vitals": {
         "maxHealth": 28,
         "ac": 13
       },
       "combatStats": {
         "attackBonus": 4,
-        "damageMin": 3,
-        "damageMax": 7
+        "damage": "1d5+2"
       },
-      "description": "A cheerful young scout leaning against a pine trunk with a shortbow slung across his shoulder.",
-      "appearance": "Lean and bright-eyed in a pine-green cloak dusted with bark and moss, Scout Pippin lounges easily against a tree trunk with a recurve shortbow slung across his shoulder. A feathered cap sits tilted above an eager grin, though his gaze keeps flicking sharply along the creek bed."
+      "description": "A young scout with a quick grin, a shortbow, and nobody yet to watch his back.",
+      "appearance": "Pippin leans on a pine as though he has all afternoon, bow slung, feathered cap tipped back, grinning before you've said a word. Watch him a little longer and you notice his eyes never stop checking the creek, and that the grin gets thinner when the wolf is near.",
+      "companion": {
+        "role": "Skirmisher Scout",
+        "skillBonus": {
+          "perception": 2,
+          "survival": 1
+        },
+        "description": "Watches your flank in a fight and finds the trails you would walk straight past.",
+        "perksText": "+2 Perception and +1 Survival while Pippin walks with you; his arrows join your fights."
+      }
     }
   ]
 }

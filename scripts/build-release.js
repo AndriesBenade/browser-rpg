@@ -7,7 +7,7 @@
  *
  * Modes:
  *   npm run build        Standalone release (keeps offline file:// EMBEDDED_CONTENT + server.py,
- *                        and runs all 6 campaign & systems test suites against dist/index.html)
+ *                        and runs the campaign & systems test suites against dist/index.html)
  *   npm run build:web    Hosted Cloudflare Workers Static Assets build (--web): strips the
  *                        file://-only EMBEDDED_CONTENT blob (~400 KB of uncompressible base-91 text),
  *                        omits server.py, and writes Cloudflare _headers for edge caching & security
@@ -21,6 +21,11 @@ const zlib = require('zlib');
 const ROOT = path.join(__dirname, '..');
 const DIST = path.join(ROOT, 'dist');
 const WEB_MODE = process.argv.includes('--web');
+// Privacy-first, cookieless Cloudflare Web Analytics (RUM) token for browser-rpg.forfriends-abrm.workers.dev.
+// Injected ONLY in hosted --web builds so source index.html and standalone offline builds make zero network calls.
+const CF_WEB_ANALYTICS_TOKEN = process.env.CF_WEB_ANALYTICS_TOKEN !== undefined
+  ? process.env.CF_WEB_ANALYTICS_TOKEN.trim()
+  : 'fb4dd33975454a5c9d1150fd59f69570';
 
 let esbuild;
 try {
@@ -235,9 +240,16 @@ function buildHtml(src, { webMode = false } = {}) {
   // handlers and the test sandbox (which looks up GreekMythologyEngine) keep working.
   const jsMin = esbuild.transformSync(js, { loader: 'js', minify: true, target: 'es2022', legalComments: 'none', pure: ['console.log'] }).code.trim();
   if (/<\/script/i.test(jsMin)) throw new Error('Minified script contains "</script": refusing to inline it.');
+  const afterScript = minifyMarkup(src.slice(scriptClose + 9));
+  const webBeacon = (webMode && CF_WEB_ANALYTICS_TOKEN)
+    ? `<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"${CF_WEB_ANALYTICS_TOKEN}"}'></script>`
+    : '';
+  const tail = webBeacon && /<\/body>/i.test(afterScript)
+    ? afterScript.replace(/<\/body>/i, webBeacon + '</body>')
+    : afterScript + webBeacon;
   return minifyMarkup(src.slice(0, styleOpen), { stripNoCacheMeta: webMode }) + '\n<style>' + cssMin + '</style>\n'
     + minifyMarkup(src.slice(styleClose + 8, scriptOpen)) + '\n<script>' + jsMin + '</script>\n'
-    + minifyMarkup(src.slice(scriptClose + 9)) + '\n';
+    + tail + '\n';
 }
 
 function minifySvg(svgStr) {
@@ -312,6 +324,7 @@ function main() {
   console.log(`  index.html : ${kb(srcBuf.length)} -> ${kb(out.length)} (${Math.round(100 - out.length / srcBuf.length * 100)}% smaller); gzip ${kb(gz(srcBuf))} -> ${kb(gz(out))}; brotli ${kb(br(out))}`);
   console.log(`  content/   : ${content.count} JSON/SVG files, ${kb(content.before)} -> ${kb(content.after)}`);
   if (WEB_MODE) console.log('  _headers   : written for Cloudflare Workers Static Assets (caching + security headers)');
+  if (WEB_MODE && CF_WEB_ANALYTICS_TOKEN) console.log('  analytics  : Cloudflare Web Analytics (RUM) beacon injected for unique visitor & pageview tracking');
 
   if (process.argv.includes('--check')) {
     // Run campaign & systems suites against the built engine (the harness reads ENGINE_HTML).

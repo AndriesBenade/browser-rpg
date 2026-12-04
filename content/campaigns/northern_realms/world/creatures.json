@@ -26,7 +26,7 @@
           "chance": 0.5
         }
       ],
-      "description": "A muscular white wolf adapted to deep mountain snowdrifts. Hunts in coordinated packs with chilling howls.",
+      "description": "A heavy white wolf made for deep snow, hunting in a silent pack until the moment the howling starts.",
       "actions": [
         {
           "name": "Ripping Jaws",
@@ -83,7 +83,7 @@
           "chance": 0.6
         }
       ],
-      "description": "A desperate outlaw clad in salt-stiffened boiled leather, ambushing barge traffic along the Mistglen canals.",
+      "description": "A desperate outlaw in salt-stiffened leather who ambushes the barges. Hunger made him dangerous long before the blade did.",
       "actions": [
         {
           "name": "Rusted Cleaver",
@@ -138,7 +138,7 @@
           "chance": 0.5
         }
       ],
-      "description": "A mottled amphibian predator lurking beneath black peat mats, striking travellers with venom-barbed spines.",
+      "description": "A mottled, venom-spined thing that lies under the black peat, still as a log, until your foot is close enough.",
       "actions": [
         {
           "name": "Venomous Lunge",
@@ -205,7 +205,7 @@
           "chance": 0.3
         }
       ],
-      "description": "A frost-preserved First Age warrior animated by cold blue grave-light, gripping a rusted bearded axe.",
+      "description": "A frost-kept warrior of the First Age, dragged back from rest by cold blue grave-light and still clutching the axe he died with.",
       "actions": [
         {
           "name": "Barrow Axe Cleave",
@@ -264,7 +264,7 @@
           "chance": 0.45
         }
       ],
-      "description": "A robed fanatic bearing dragon-scale scars who smuggles obsidian relics to hasten the Frost Wyrm's awakening.",
+      "description": "A robed fanatic carved with dragon-scale scars, smuggling obsidian relics to hurry the Frost Wyrm awake, and weeping with joy as they do it.",
       "actions": [
         {
           "name": "Obsidian Ritual Blade",
@@ -332,7 +332,7 @@
           "chance": 0.8
         }
       ],
-      "description": "A hulking blue-furred monstrosity with three yellow eyes and stone-hard claws. Feared by miners and mountain travelers.",
+      "description": "A hulking, blue-furred brute with three yellow eyes and claws like slate. Miners say its name only in daylight.",
       "actions": [
         {
           "name": "Crushing Forearm Smash",
@@ -394,7 +394,7 @@
           "chance": 0.7
         }
       ],
-      "description": "A howling ribbon of animated blizzard mist and razor icicles guarding forgotten archive vaults.",
+      "description": "A shrieking ribbon of blizzard and razor ice that guards forgotten vaults, and takes the warmth out of anyone who trespasses.",
       "actions": [
         {
           "name": "Icicle Barrage",
@@ -460,7 +460,7 @@
           "chance": 0.56
         }
       ],
-      "description": "An ancient dwarven forge-warden of riveted iron and silver rune-plates awakened by Mount Wyrmfang's tremors.",
+      "description": "An ancient dwarven forge-warden of riveted iron and silver runes, woken by the mountain's tremors and still obeying an order no one living remembers giving.",
       "actions": [
         {
           "name": "Anvil-Fist Slam",
@@ -527,7 +527,7 @@
           "chance": 0.75
         }
       ],
-      "description": "Once a proud First-Age high chieftain betrayed in the binding of Vyr. Now a towering skeletal warlord wreathed in frozen blue flame.",
+      "description": "Once a proud chieftain of the First Age, betrayed when Vyr was bound. Now a towering dead warlord wreathed in cold blue flame, still waiting for someone to answer for it.",
       "actions": [
         {
           "name": "Runeblade Overhead Cleave",
@@ -605,7 +605,7 @@
           "chance": 1
         }
       ],
-      "description": "A colossal drake of slate-blue scales and glacial horns whose mere breath freezes mountain lakes solid.",
+      "description": "A colossal drake of slate-blue scale and glacial horn, older than every hall in the North, whose breath can freeze a mountain lake solid.",
       "actions": [
         {
           "name": "Glacial Breath Torrent",

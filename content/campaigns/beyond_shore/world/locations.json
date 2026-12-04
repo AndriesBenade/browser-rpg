@@ -14,7 +14,7 @@
       "appearance": "Rainwater streams off scalloped slate eaves onto dark brick platforms slick with soot and autumn leaves. Caged brass lamps halo the swirling coastal mist while cast-iron benches glisten beneath chalked timetable boards. The air smells sharp with coal cinder, wet wool, and a faint estuarine salt creeping up from the tracks.",
       "narrative": {
         "overview": "Steam hisses under a rain-slick slate canopy where the 11:40 Boston & Maine express drops passengers onto Saltbridge platform. Dim brass station lamps reflect off puddles smelling faintly of coal smoke and low tide.",
-        "firstVisit": "The Boston & Maine night train groans away into the November fog, leaving you on Saltbridge platform with Prof. Hale's brass case box and a single urgent telegram from Dr. Henry Armitage at Miskatonic University."
+        "firstVisit": "The Boston & Maine express groans away into the November fog, leaving you alone on the platform with Prof. Hale's brass case box and a single urgent telegram from Dr. Henry Armitage at Miskatonic University."
       },
       "connections": [
         {
@@ -65,7 +65,7 @@
           "dc": 10,
           "skill": "perception",
           "attribute": "wisdom",
-          "description": "A railway clerk's tin tucked beneath the rain-warped platform bench holds silver wire and tarnished brass fittings.",
+          "description": "Under the rain-warped platform bench, some railway clerk forgot his tin. Silver wire and tarnished brass fittings rattle inside, still dry.",
           "outcome": {
             "giveItems": [
               "mat_bs_silver_wire",
@@ -154,7 +154,7 @@
           "dc": 12,
           "skill": "investigation",
           "attribute": "intelligence",
-          "description": "Behind a loose hearth brick lies a cloth-wrapped vial of laudanum and a penciled tide note.",
+          "description": "A hearth brick shifts under your hand. Behind it, wrapped like something precious, are a vial of laudanum and a tide note pencilled in a shaking hand.",
           "outcome": {
             "giveItem": "item_bs_laudanum_tonic",
             "awardXP": 25,
@@ -224,7 +224,7 @@
           "dc": 11,
           "skill": "perception",
           "attribute": "wisdom",
-          "description": "Under broken oarlocks sits a coil of copper wire and a sound bar of cold steel Arthur tossed aside.",
+          "description": "Arthur's broken oarlocks hide what he tossed aside on a bad day: a coil of copper wire and a perfectly sound bar of cold steel.",
           "outcome": {
             "giveItems": [
               "mat_bs_copper_wire",
@@ -328,7 +328,7 @@
           "dc": 11,
           "skill": "investigation",
           "attribute": "intelligence",
-          "description": "Wedged inside the rain-soaked news-box is an unpublished galley proof linking Innsmouth gold to a 1925 Pacific wreck.",
+          "description": "Jammed inside the sodden news-box is a galley proof nobody dared print, tying Innsmouth gold to a Pacific wreck in 1925.",
           "outcome": {
             "unlockLore": "lore_bs_advertiser_galley",
             "giveItem": "mat_bs_parchment_vellum",
@@ -401,7 +401,7 @@
           "dc": 12,
           "skill": "perception",
           "attribute": "wisdom",
-          "description": "A mislabeled storage crate beside the basement steps holds raw white phosphorus and rock salt.",
+          "description": "A crate by the basement steps wears the wrong label. Inside, someone has packed raw white phosphorus and rock salt, and tried not to think about why.",
           "outcome": {
             "giveItems": [
               "mat_bs_white_phosphorus",
@@ -508,7 +508,7 @@
           "dc": 13,
           "skill": "investigation",
           "attribute": "intelligence",
-          "description": "Tucked behind Professor Angell's marsh dossier sits a cold bar of Meteorite Black Iron and a warded silver lens.",
+          "description": "Behind Professor Angell's marsh dossier, as though he meant someone to find them, wait a cold bar of meteorite black iron and a warded silver lens.",
           "outcome": {
             "giveItems": [
               "mat_bs_meteor_iron",
@@ -584,7 +584,7 @@
           "dc": 11,
           "skill": "perception",
           "attribute": "wisdom",
-          "description": "Inside an old brass censer box rest blocks of beeswax and consecrated rock salt.",
+          "description": "An old brass censer box smells of years of Sunday mornings. Blocks of beeswax and consecrated rock salt lie inside.",
           "outcome": {
             "giveItems": [
               "mat_bs_beeswax_resin",
@@ -644,7 +644,7 @@
           "dc": 12,
           "skill": "medicine",
           "attribute": "wisdom",
-          "description": "A sailor's frantic charcoal map marks the drifting shoal of the yacht Alert and yields fresh camphor bandages.",
+          "description": "A sailor's frantic charcoal map, scrawled in the dark, marks where the yacht Alert drifts. Fresh camphor bandages are folded behind it.",
           "outcome": {
             "giveItem": "item_bs_smelling_salts",
             "unlockLore": "lore_bs_patient_sketches",
@@ -713,7 +713,7 @@
           "dc": 13,
           "skill": "perception",
           "attribute": "wisdom",
-          "description": "Beneath dried turpentine rags lie flasks of mineral spirits and a strange brass key-blank.",
+          "description": "Beneath turpentine rags stiff with old paint you find flasks of mineral spirits and a strange brass key-blank nobody finished cutting.",
           "outcome": {
             "giveItems": [
               "mat_bs_mineral_spirits",
@@ -793,7 +793,7 @@
           "dc": 12,
           "skill": "survival",
           "attribute": "wisdom",
-          "description": "Caught in torn seine twine are oiled sailcloth strips and heavy whalebone needles.",
+          "description": "Snagged in torn seine twine are strips of oiled sailcloth and heavy whalebone needles, some mender's whole livelihood, left behind.",
           "outcome": {
             "giveItems": [
               "mat_bs_oiled_sailcloth",
@@ -881,7 +881,7 @@
             "failHpPenalty": 11,
             "failStaminaPenalty": 12,
             "failMoralePenalty": 6,
-            "successText": "Without a harbor skiff pass, you commandeer a leaking dory and fight freezing black swells all the way to the reef, arriving battered and soaked.",
+            "successText": "With no skiff pass, you steal a half-rotten dory and row past the outer buoys alone, bailing with your hat, the swells black and bigger than houses. You make it. Barely.",
             "failText": "A freezing comber slams your stolen dory back against the pilings, battering your ribs and soaking your coat!"
           }
         }
@@ -893,7 +893,7 @@
           "dc": 12,
           "skill": "perception",
           "attribute": "wisdom",
-          "description": "Tucked behind brass oars sit rubber gaskets and a waterproof signal flare.",
+          "description": "Behind the brass oars, someone stowed rubber gaskets and a waterproof flare against the night they would need them.",
           "outcome": {
             "giveItems": [
               "mat_bs_vulcanized_rubber",
@@ -957,7 +957,7 @@
           "dc": 13,
           "skill": "investigation",
           "attribute": "intelligence",
-          "description": "Packed in oiled wool sit an optical glass lens and high-grade paraffin kerosene.",
+          "description": "Swaddled in oiled wool, as carefully as a child, lie an optical glass lens and a can of high-grade paraffin kerosene.",
           "outcome": {
             "giveItems": [
               "mat_bs_optical_glass",
@@ -1029,7 +1029,7 @@
           "dc": 14,
           "skill": "perception",
           "attribute": "wisdom",
-          "description": "Wedged above the tide-mark rests a Marsh Syndicate bismuth ingot and dry black powder.",
+          "description": "Wedged just above the tide mark, where someone meant to come back for them, are a Marsh Syndicate bismuth ingot and dry black powder.",
           "outcome": {
             "giveItems": [
               "mat_bs_bismuth_ore",
@@ -1089,7 +1089,7 @@
           "dc": 13,
           "skill": "survival",
           "attribute": "wisdom",
-          "description": "Hidden under a stone culvert is a dry leather pouch holding buckshot shells and a coded federal note.",
+          "description": "A dry leather pouch hides under the stone culvert: buckshot shells and a coded federal note whose author never collected a reply.",
           "outcome": {
             "giveItems": [
               "mat_bs_lead_shot",
@@ -1166,7 +1166,7 @@
           "dc": 14,
           "skill": "perception",
           "attribute": "wisdom",
-          "description": "Wedged inside the clogged fountain drain glints a strangely heavy coin of Y'ha-nthlei Electrum.",
+          "description": "Something winks from the clogged fountain drain: a coin of Y'ha-nthlei electrum, far heavier than any coin has a right to be.",
           "outcome": {
             "giveItem": "mat_bs_yhanthlei_electrum",
             "awardXP": 40
@@ -1215,7 +1215,7 @@
           "dc": 13,
           "skill": "investigation",
           "attribute": "intelligence",
-          "description": "A prior federal scout hid smelling salts and a steel prybar behind the rusted radiator grate.",
+          "description": "Whoever hid these behind the rusted radiator grate expected trouble in the night: smelling salts and a steel prybar, left for whoever came next.",
           "outcome": {
             "giveItems": [
               "item_bs_smelling_salts",
@@ -1275,7 +1275,7 @@
           "dc": 14,
           "skill": "investigation",
           "attribute": "intelligence",
-          "description": "Clinging to a broken crucible lip are flakes of Y'ha-nthlei Electrum and heavy brass plate.",
+          "description": "Flakes of Y'ha-nthlei electrum and heavy brass plate cling to the lip of a broken crucible, still faintly warm to your touch.",
           "outcome": {
             "giveItems": [
               "mat_bs_yhanthlei_electrum",
@@ -1401,7 +1401,7 @@
             "failHpPenalty": 11,
             "failStaminaPenalty": 12,
             "failMoralePenalty": 6,
-            "successText": "Without a harbor skiff pass, you commandeer a leaking dory and fight freezing black swells all the way to the reef, arriving battered and soaked.",
+            "successText": "With no pass for the shoal channel, you take a borrowed dory through the Innsmouth breakers, teeth clenched, certain that something beneath is keeping pace with your oars.",
             "failText": "A freezing comber slams your stolen dory back against the pilings, battering your ribs and soaking your coat!"
           }
         }
@@ -1413,7 +1413,7 @@
           "dc": 13,
           "skill": "perception",
           "attribute": "wisdom",
-          "description": "Dry hemp cordage and a salvageable brass valve rest beneath rotten canvas.",
+          "description": "Under canvas gone soft with rot you salvage dry hemp cordage and a brass valve that still turns.",
           "outcome": {
             "giveItems": [
               "mat_bs_tarred_hemp",
@@ -1490,7 +1490,7 @@
           "dc": 14,
           "skill": "investigation",
           "attribute": "intelligence",
-          "description": "Tucked under the shattered compass card are carved soapstone shards and a dry phosphorus flare.",
+          "description": "Tucked beneath the shattered compass card, shards of carved soapstone and a dry phosphorus flare, saved for a last bad moment.",
           "outcome": {
             "giveItems": [
               "mat_bs_carved_soapstone",
@@ -1535,7 +1535,7 @@
           "dc": 15,
           "skill": "perception",
           "attribute": "wisdom",
-          "description": "Wrapped in oiled canvas sit pressure-glass plates and vulcanized diving seals.",
+          "description": "Wrapped in oiled canvas are pressure-glass plates and vulcanized diving seals, packed with the care of a man who knew his life depended on them.",
           "outcome": {
             "giveItems": [
               "mat_bs_optical_glass",
@@ -1612,7 +1612,7 @@
           "dc": 14,
           "skill": "survival",
           "attribute": "wisdom",
-          "description": "Trapped in kelp roots lie dense whalebone barbs and shimmering abyssal pearl-salt.",
+          "description": "Tangled in the kelp roots, whalebone barbs and abyssal pearl-salt gleam as though the sea set them out for you.",
           "outcome": {
             "giveItems": [
               "mat_bs_whalebone",
@@ -1699,7 +1699,7 @@
           "dc": 15,
           "skill": "investigation",
           "attribute": "intelligence",
-          "description": "Behind a tilted sea-urn rests a cold pouch of Abyssal Brine-Salt and Y'ha-nthlei Electrum.",
+          "description": "Behind a tilted sea-urn, cold as a drowned hand, sits a pouch of abyssal brine-salt and Y'ha-nthlei electrum.",
           "outcome": {
             "giveItems": [
               "mat_bs_abyssal_brine",
@@ -1819,7 +1819,7 @@
           "dc": 16,
           "skill": "perception",
           "attribute": "wisdom",
-          "description": "Beneath a shattered obsidian column lie flasks of Deep One Ichor and pure Y'ha-nthlei Electrum.",
+          "description": "Beneath a toppled obsidian column lie stoppered flasks of Deep One ichor and bright, pure Y'ha-nthlei electrum.",
           "outcome": {
             "giveItems": [
               "mat_bs_deep_ichor",
@@ -1863,7 +1863,7 @@
           "dc": 16,
           "skill": "investigation",
           "attribute": "intelligence",
-          "description": "Behind the obsidian altar sits a sealed phial of R'lyeh Basalt Dust and a star-etched tablet.",
+          "description": "Behind the obsidian altar waits a sealed phial of R'lyeh basalt dust and a tablet pricked with stars that match no sky you know.",
           "outcome": {
             "giveItems": [
               "mat_bs_rlyeh_basalt",
@@ -1924,7 +1924,7 @@
           "dc": 12,
           "skill": "perception",
           "attribute": "wisdom",
-          "description": "Wedged inside a carved beam pocket sit charred ashwood staves and dry pine-resin wax.",
+          "description": "A carved pocket in one beam holds charred ashwood staves and pine-resin wax, an old family's ward against the hill.",
           "outcome": {
             "giveItems": [
               "mat_bs_seasoned_ashwood",
@@ -1992,7 +1992,7 @@
           "dc": 12,
           "skill": "perception",
           "attribute": "wisdom",
-          "description": "Dry walnut gunstock blanks and coiled steel springs rest neatly above the saw-bench.",
+          "description": "Above the saw-bench, laid out neat as ever, rest dry walnut gunstock blanks and coiled steel springs.",
           "outcome": {
             "giveItems": [
               "mat_bs_walnut_stock",
@@ -2060,7 +2060,7 @@
           "dc": 12,
           "skill": "investigation",
           "attribute": "intelligence",
-          "description": "Behind empty cracker barrels sit tins of kerosene oil and copper lamp-wire.",
+          "description": "Behind the empty cracker barrels sit tins of kerosene and a roll of copper lamp-wire gathering dust.",
           "outcome": {
             "giveItems": [
               "mat_bs_kerosene_oil",
@@ -2153,7 +2153,7 @@
           "dc": 14,
           "skill": "perception",
           "attribute": "wisdom",
-          "description": "Under fallen plaster sit aged parchment leaves and a flask of mercury quicksilver.",
+          "description": "Under the fallen plaster you find aged parchment leaves and a flask of quicksilver that trembles when the hill does.",
           "outcome": {
             "giveItems": [
               "mat_bs_parchment_vellum",
@@ -2210,7 +2210,7 @@
             "failHpPenalty": 15,
             "failStaminaPenalty": 10,
             "failMoralePenalty": 12,
-            "successText": "Without an Arc-Lantern cutting the unnatural summit gloom, wind-lashed shale tears at your hands as unseen shapes hiss past your ears.",
+            "successText": "With no Arc-Lantern against the summit gloom, you climb by touch from the Whateley side, shale tearing your palms while unseen shapes hiss past your ears.",
             "failText": "The blinding hill-mist turns you around on jagged slate, sending you tumbling down the slope bruised and rattled!"
           }
         }
@@ -2222,7 +2222,7 @@
           "dc": 14,
           "skill": "investigation",
           "attribute": "intelligence",
-          "description": "Beside Wilbur's discarded overcoat rest vials of white phosphorus and star-slate chalk.",
+          "description": "Beside Wilbur's discarded overcoat, which still smells wrong, lie vials of white phosphorus and sticks of star-slate chalk.",
           "outcome": {
             "giveItems": [
               "mat_bs_white_phosphorus",
@@ -2275,7 +2275,7 @@
           "dc": 16,
           "skill": "mythology_lore",
           "attribute": "intelligence",
-          "description": "Fused to the lightning-scarred granite are droplets of Aether-Charged Ash and Meteorite Black Iron.",
+          "description": "Droplets of aether-charged ash and meteorite black iron are fused into the lightning-scarred granite, as if the sky struck here again and again.",
           "outcome": {
             "giveItems": [
               "mat_bs_colour_ash",
@@ -2388,7 +2388,7 @@
           "dc": 14,
           "skill": "investigation",
           "attribute": "intelligence",
-          "description": "Left beside a melted lantern are raw bismuth ore and a vitrified shard of Heath-Glass.",
+          "description": "Beside a lantern melted into a puddle of glass, whose owner is nowhere, lie raw bismuth ore and a shard of vitrified heath-glass.",
           "outcome": {
             "giveItems": [
               "mat_bs_bismuth_ore",
@@ -2493,7 +2493,7 @@
           "dc": 13,
           "skill": "perception",
           "attribute": "wisdom",
-          "description": "Dry cordite blasting caps and heavy forged iron spikes sit neatly beside railway flares.",
+          "description": "Cordite blasting caps and heavy forged spikes sit dry and orderly beside the railway flares, ready for men who never came back to use them.",
           "outcome": {
             "giveItems": [
               "mat_bs_cordite_charge",
@@ -2553,7 +2553,7 @@
           "dc": 14,
           "skill": "investigation",
           "attribute": "intelligence",
-          "description": "Chipped cleanly from the fresh blast wall are Star-Carved Slate and raw black powder.",
+          "description": "Chipped clean from the fresh blast face come star-carved slate and raw black powder.",
           "outcome": {
             "giveItems": [
               "mat_bs_star_slate",
@@ -2606,7 +2606,7 @@
           "dc": 14,
           "skill": "investigation",
           "attribute": "intelligence",
-          "description": "Beneath torn envelope scraps rest Akeley's silver-etched compass pin and black meteorite filings.",
+          "description": "Under torn envelope scraps lie Akeley's silver-etched compass pin and black meteorite filings, hidden by a man who no longer trusted his own door.",
           "outcome": {
             "giveItems": [
               "mat_bs_meteor_iron",
@@ -2699,7 +2699,7 @@
           "dc": 14,
           "skill": "survival",
           "attribute": "wisdom",
-          "description": "A vanished timber surveyor left fine tanned leather and a pouch of bismuth ore.",
+          "description": "A timber surveyor who never walked back out of these woods left behind fine tanned leather and a pouch of bismuth ore.",
           "outcome": {
             "giveItems": [
               "mat_bs_cured_leather",
@@ -2856,7 +2856,7 @@
           "dc": 15,
           "skill": "survival",
           "attribute": "wisdom",
-          "description": "Tucked beneath star-etched stone wedges sit luminous Yuggoth Spores and Void-Ink resin.",
+          "description": "Tucked under star-etched stone wedges, luminous Yuggoth spores and void-ink resin glow faintly, as though they have noticed you.",
           "outcome": {
             "giveItems": [
               "mat_bs_yuggoth_catalyst",
@@ -2916,7 +2916,7 @@
           "dc": 15,
           "skill": "perception",
           "attribute": "wisdom",
-          "description": "Inside a tin box beside a dog-eared sketchbook sit Ghoul-Tallow Wax and Void-Ink.",
+          "description": "A tin box lies beside a dog-eared sketchbook of faces from the tunnels. Inside are ghoul-tallow wax and void-ink.",
           "outcome": {
             "giveItems": [
               "mat_bs_void_ink",
@@ -2969,7 +2969,7 @@
           "dc": 16,
           "skill": "perception",
           "attribute": "wisdom",
-          "description": "Crusted along a rising basalt joint sit fragments of R'lyeh Basalt and Abyssal Brine-Salt.",
+          "description": "Crusted along a rising basalt joint are fragments of R'lyeh basalt and abyssal brine-salt, still streaming seawater.",
           "outcome": {
             "giveItems": [
               "mat_bs_rlyeh_basalt",
@@ -3092,7 +3092,7 @@
           "dc": 16,
           "skill": "investigation",
           "attribute": "intelligence",
-          "description": "Preserved inside a wax-sealed trunk lie elder-inscribed brass plates and pure Elder Amber.",
+          "description": "A wax-sealed trunk has waited centuries for hands like yours: elder-inscribed brass plates and pure Elder Amber.",
           "outcome": {
             "giveItems": [
               "mat_bs_elder_amber",

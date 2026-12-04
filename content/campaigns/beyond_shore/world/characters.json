@@ -8,7 +8,7 @@
       "locationId": "loc_bs_orne_library",
       "factionId": "faction_bs_miskatonic",
       "dialogueId": "dlg_bs_dr_armitage",
-      "description": "Silver-haired Miskatonic scholar with keen eyes behind wire spectacles, guardian of the chained Restricted Stacks and veteran of Arkham's darkest secrets.",
+      "description": "A silver-haired Miskatonic scholar whose eyes miss nothing behind wire spectacles. He guards the chained Restricted Stacks and has seen enough of Arkham's darkness to know why they are chained.",
       "equipment": {
         "body": "item_bs_trench_coat",
         "back": "item_bs_miskatonic_mantle",
@@ -41,7 +41,7 @@
       "locationId": "loc_bs_arkham_square",
       "factionId": "faction_bs_federal_bureau",
       "dialogueId": "dlg_bs_agent_malone",
-      "description": "Sharp-jawed Treasury Department operative in a rain-darkened wool overcoat, quietly assembling the federal dossier on Innsmouth smuggling and Devil Reef.",
+      "description": "A sharp-jawed Treasury operative in a rain-darkened overcoat, quietly building the federal case on Innsmouth smuggling and Devil Reef. He sleeps badly and will not say why.",
       "equipment": {
         "main_hand": "item_bs_heavy_automatic",
         "body": "item_bs_federal_vest",
@@ -74,7 +74,7 @@
       "locationId": "loc_bs_greyrock_pier",
       "factionId": "faction_bs_redhook_mariners",
       "dialogueId": "dlg_bs_captain_zadok",
-      "description": "A ninety-year-old coastal mariner whose trembling hands still splice hemp faster than men half his age. He alone remembers Obed Marsh's first midnight pact on Devil Reef.",
+      "description": "Ninety years old, and his shaking hands still splice hemp faster than men half his age. He alone remembers Obed Marsh's first midnight pact on Devil Reef, and he has been drinking to forget it ever since.",
       "equipment": {
         "body": "item_bs_oilskin_parka",
         "feet": "item_bs_deck_boots"
@@ -106,7 +106,7 @@
       "locationId": "loc_bs_akeley_farmhouse",
       "factionId": "faction_bs_miskatonic",
       "dialogueId": "dlg_bs_henry_akeley",
-      "description": "Hunched beside a humming wax-cylinder phonograph in a dim parlor, speaking in an oddly dry whisper while clutching his rifle near the shuttered window.",
+      "description": "He sits hunched beside a humming wax-cylinder phonograph in a dim parlor, whispering in an oddly dry voice, clutching his rifle and never quite looking away from the shuttered window.",
       "equipment": {
         "main_hand": "item_bs_double_shotgun",
         "body": "item_bs_trench_coat"
@@ -138,7 +138,7 @@
       "locationId": "loc_bs_arkham_square",
       "factionId": "faction_bs_miskatonic",
       "dialogueId": "dlg_bs_comp_clara",
-      "description": "Quick-witted presswoman carrying a folding Kodak camera, shorthand notebook, and a snub-nosed revolver tucked inside her trench pocket.",
+      "description": "A quick-witted newspaperwoman with a folding Kodak, a shorthand notebook and a snub-nosed revolver in her trench pocket. Somebody has to print what is happening before it is too late.",
       "equipment": {
         "main_hand": "item_bs_service_revolver",
         "body": "item_bs_trench_coat"
@@ -168,7 +168,7 @@
           "investigation": 2,
           "persuasion": 2
         },
-        "description": "Fearless Arkham reporter who spots concealed clues and lays down steady .38 covering fire."
+        "description": "A fearless Arkham reporter who spots the clue everyone else walked past, and lays down steady .38 fire when it comes for you."
       },
       "appearance": "Crisp and brisk in a belted tan trench coat with the collar turned against the autumn wind, she wears a leather-cased folding Kodak camera slung across one hip. A pencil-chewed shorthand pad peeks from her pocket beside the dull steel butt of a snub-nosed revolver."
     },
@@ -180,7 +180,7 @@
       "locationId": "loc_bs_redhook_wharf",
       "factionId": "faction_bs_redhook_mariners",
       "dialogueId": "dlg_bs_comp_marcus",
-      "description": "Broad-shouldered New Bedford whaler with salt-crusted knuckles, a barbed deck harpoon, and iron nerves forged on three oceans.",
+      "description": "A broad-shouldered New Bedford whaler with salt-split knuckles, a barbed deck harpoon and nerves forged on three oceans. He does not frighten easily, so if he ever does, run.",
       "equipment": {
         "main_hand": "item_bs_whaling_harpoon",
         "body": "item_bs_oilskin_parka",
@@ -211,7 +211,7 @@
           "athletics": 2,
           "survival": 2
         },
-        "description": "Steadfast Redhook deckhand who anchors the frontline against amphibious monsters and coastal squalls."
+        "description": "A steadfast Redhook deckhand who plants himself between you and whatever comes up out of the water, and does not move."
       },
       "appearance": "Broad-shouldered and weathered like oak decking, this veteran harpooner stands square in salt-stained storm oilskins and heavy rubber deck boots. Calloused, brine-chapped knuckles rest easily along the ash shaft of a barbed iron harpoon, his steady gaze fixed on the chop."
     },
@@ -223,7 +223,7 @@
       "locationId": "loc_bs_arkham_sanitarium",
       "factionId": "faction_bs_sanitarium",
       "dialogueId": "dlg_bs_comp_nora",
-      "description": "Cool-headed field physician trained in both surgery and psychiatric shock; carries smelling salts, scalpels, and calm clinical resolve.",
+      "description": "A cool-headed field physician trained in surgery and shell-shock alike. Smelling salts, scalpel, and a voice that can bring a person back from the edge.",
       "equipment": {
         "main_hand": "item_bs_surgical_scalpel",
         "body": "item_bs_rubber_labcoat"
@@ -253,7 +253,7 @@
           "medicine": 2,
           "perception": 2
         },
-        "description": "Calm Arkham physician who spots structural weaknesses and keeps nerves steady in cosmic terror."
+        "description": "A calm Arkham physician who finds the weak point in anything that bleeds, and keeps your nerves from coming apart when nothing else makes sense."
       },
       "appearance": "Unruffled beneath harsh corridor lamps, she wears a spotless rubberized lab coat buttoned cleanly over dark wool, her hair pinned back without a loose strand. Clipped neatly to her breast pocket sit glinting surgical shears, a narrow steel scalpel, and stoppered glass phials."
     },
@@ -265,7 +265,7 @@
       "locationId": "loc_bs_french_hill_alley",
       "factionId": "faction_bs_dreamlands_seekers",
       "dialogueId": "dlg_bs_comp_elias",
-      "description": "Pale collector of silver keys and forgotten maps who knows every brick drain beneath Arkham and walks calmly where lantern light dies.",
+      "description": "A pale collector of silver keys and forgotten maps who knows every brick drain under Arkham, and walks calmly where lantern light gives out. Too calmly, perhaps.",
       "equipment": {
         "main_hand": "item_bs_silver_swordcane",
         "back": "item_bs_dreamlands_cloak"
@@ -295,7 +295,7 @@
           "mythology_lore": 2,
           "stealth": 2
         },
-        "description": "Soft-spoken occult scout skilled in silent passage and arcane counter-measures."
+        "description": "A soft-spoken occult scout who moves without a sound and knows how to turn a ward against the thing it was meant to stop."
       },
       "appearance": "Pale and quiet as drifting chimney smoke, he moves effortlessly in a sweeping charcoal cloak worn over an impeccably tailored dark suit. Faint shadows ring his calm, observant eyes, and one gloved hand rests lightly atop the chased silver head of a slender swordcane."
     },
@@ -307,7 +307,7 @@
       "locationId": "loc_bs_bellamy_hardware",
       "factionId": "faction_bs_redhook_mariners",
       "dialogueId": "dlg_bs_bellamy",
-      "description": "Oil-smudged New England gunsmith and marine outfitter who believes solid steel, clean rifling, and dry powder solve ninety percent of life's troubles.",
+      "description": "An oil-smudged gunsmith and marine outfitter who believes solid steel, clean rifling and dry powder solve ninety percent of life's troubles. Lately he has been thinking hard about the other ten.",
       "equipment": {
         "main_hand": "item_bs_trench_shotgun",
         "body": "item_bs_trench_coat"
@@ -429,7 +429,7 @@
       "locationId": "loc_bs_millbrook_boarding",
       "factionId": "faction_bs_st_jude",
       "dialogueId": "dlg_bs_mrs_millbrook",
-      "description": "Crisp-aproned widow running Saltbridge's warmest boarding house; keeps hot clam chowder on the stove and a sharp ear for nervous guests.",
+      "description": "A widow in a crisp apron who runs Saltbridge's warmest boarding house. There is always chowder on the stove, and she hears everything a nervous guest does not mean to say.",
       "equipment": {},
       "inventory": [],
       "drachmae": 140,
@@ -488,7 +488,7 @@
       "locationId": "loc_bs_arkham_square",
       "factionId": "faction_bs_sanitarium",
       "dialogueId": "dlg_bs_dr_graves",
-      "description": "Meticulous corner pharmacist surrounded by cobalt reagent jars, brass balances, and emergency nerve tonics for coastal townsfolk.",
+      "description": "A meticulous corner pharmacist among cobalt jars and brass balances, dispensing nerve tonics to half the town and trying not to ask what has been keeping them awake.",
       "equipment": {},
       "inventory": [],
       "drachmae": 210,
@@ -597,7 +597,7 @@
       "locationId": "loc_bs_miskatonic_quad",
       "factionId": "faction_bs_dreamlands_seekers",
       "dialogueId": "dlg_bs_evelyn_corwin",
-      "description": "Poised bookbinder operating out of a quiet stone shop opposite the Quadrangle; sells sterling silver wards, vellum, and hushed occult tools.",
+      "description": "A poised bookbinder in a quiet stone shop across from the Quadrangle, selling silver wards, vellum and occult tools to customers who never give their names.",
       "equipment": {},
       "inventory": [],
       "drachmae": 230,
@@ -696,7 +696,7 @@
       "locationId": "loc_bs_redhook_wharf",
       "factionId": "faction_bs_redhook_mariners",
       "dialogueId": "dlg_bs_capt_rutherford",
-      "description": "Grizzled cod-schooner master supplying Redhook Wharf with harpoons, storm oilskins, flares, and seaworthy brass fittings.",
+      "description": "A grizzled cod-schooner master who keeps Redhook Wharf in harpoons, storm oilskins, flares and brass fittings. He has buried too many friends the sea never gave back.",
       "equipment": {
         "main_hand": "item_bs_whaling_harpoon",
         "body": "item_bs_oilskin_parka"
@@ -788,7 +788,7 @@
       "locationId": "loc_bs_pinehollow_store",
       "factionId": "faction_bs_redhook_mariners",
       "dialogueId": "dlg_bs_hiram_pike",
-      "description": "Wiry country storekeeper who stocks kerosene, hunting shells, and trail supplies while keeping a wary eye on the hills toward Dunwich.",
+      "description": "A wiry country storekeeper who stocks kerosene, shells and trail supplies, and watches the road to the Dunwich hills like he is waiting for something to come down it.",
       "equipment": {},
       "inventory": [],
       "drachmae": 165,
@@ -867,7 +867,7 @@
       "locationId": "loc_bs_northfield_yard",
       "factionId": "faction_bs_federal_bureau",
       "dialogueId": "dlg_bs_danforth_yard",
-      "description": "Gruff rail-yard boss with a steam-whistle voice; keeps blasting cordite, heavy sledges, and coffee hot for freight crews.",
+      "description": "A gruff rail-yard boss with a voice like a steam whistle, who keeps cordite, sledges and strong coffee ready for his crews and counts them twice at the end of every shift.",
       "equipment": {},
       "inventory": [],
       "drachmae": 195,
@@ -941,7 +941,7 @@
       "locationId": "loc_bs_innsmouth_square",
       "factionId": "faction_bs_redhook_mariners",
       "dialogueId": "dlg_bs_brian_omalley",
-      "description": "A bright-eyed Arkham teenager transferred to manage Innsmouth's chain grocery; he is the one sane outsider left in town and desperate to share what he has seen.",
+      "description": "A bright-eyed Arkham lad sent to manage Innsmouth's chain grocery, the one sane outsider left in town. He is terrified, he is lonely, and he is desperate to tell someone what he has seen.",
       "equipment": {},
       "inventory": [],
       "drachmae": 150,
@@ -1005,7 +1005,7 @@
       "locationId": "loc_bs_saltbridge_depot",
       "factionId": "faction_bs_redhook_mariners",
       "dialogueId": "dlg_bs_stationmaster_pierce",
-      "description": "Tired Boston & Maine night dispatcher gripping a brass lantern and sorting delayed coastal mail-bags.",
+      "description": "A worn-out Boston & Maine night dispatcher with a brass lantern, sorting delayed coastal mail and wondering why so much of it is never collected.",
       "equipment": {},
       "inventory": [],
       "drachmae": 35,
@@ -1031,7 +1031,7 @@
       "locationId": "loc_bs_st_jude_parish",
       "factionId": "faction_bs_st_jude",
       "dialogueId": "dlg_bs_father_callahan",
-      "description": "Gentle, steel-spined parish priest who tends terrified dockworkers and keeps a warded brass pendulum chiming steadily in the belfry.",
+      "description": "A gentle, steel-spined parish priest who shelters frightened dockworkers and keeps a warded brass pendulum chiming in the belfry, so they will have something steady to listen to.",
       "equipment": {
         "neck": "item_bs_st_jude_rosary"
       },
@@ -1059,7 +1059,7 @@
       "locationId": "loc_bs_arkham_sanitarium",
       "factionId": "faction_bs_sanitarium",
       "dialogueId": "dlg_bs_dr_ward",
-      "description": "Brilliant alienist who refuses to dismiss the coastal dream epidemic as mere hysteria, documenting every green-door sketch in Ward C.",
+      "description": "A brilliant alienist who refuses to call the coastal dream epidemic hysteria. She has pinned every green-door sketch in Ward C to her wall and is beginning to dream of it herself.",
       "equipment": {},
       "inventory": [],
       "drachmae": 35,
@@ -1085,7 +1085,7 @@
       "locationId": "loc_bs_miskatonic_quad",
       "factionId": "faction_bs_miskatonic",
       "dialogueId": "dlg_bs_prof_rice",
-      "description": "Dr. Armitage's pragmatic colleague in the Science Annex, pioneering hybrid devices that marry 1920s gunsmithing and chemistry to Mythos metals.",
+      "description": "Armitage's pragmatic colleague in the Science Annex, marrying 1920s gunsmithing and chemistry to metals that should not exist, because ordinary ones will not be enough.",
       "equipment": {},
       "inventory": [],
       "drachmae": 35,
@@ -1111,7 +1111,7 @@
       "locationId": "loc_bs_arkham_square",
       "factionId": "faction_bs_federal_bureau",
       "dialogueId": "dlg_bs_constable_morse",
-      "description": "Sturdy Massachusetts policeman with a billy-club and deep suspicion of coastal bootleggers creeping up from Innsmouth.",
+      "description": "A sturdy Massachusetts constable with a billy club and a deep suspicion of whatever the bootleggers bring creeping up from Innsmouth.",
       "equipment": {},
       "inventory": [],
       "drachmae": 35,
@@ -1137,7 +1137,7 @@
       "locationId": "loc_bs_harborview_light",
       "factionId": "faction_bs_redhook_mariners",
       "dialogueId": "dlg_bs_keeper_silas",
-      "description": "Solitary keeper of the granite headland beacon who watches the southern sound through cracked brass optics.",
+      "description": "The solitary keeper of the headland beacon, watching the southern sound through cracked brass optics night after night, because somebody must.",
       "equipment": {},
       "inventory": [],
       "drachmae": 35,
@@ -1163,7 +1163,7 @@
       "locationId": "loc_bs_redhook_wharf",
       "factionId": "faction_bs_redhook_mariners",
       "dialogueId": "dlg_bs_mate_brennan",
-      "description": "Salt-chapped young deckhand pacing Redhook Wharf after his brother's trawler drifted past Devil Reef in the fog.",
+      "description": "A salt-chapped young deckhand pacing Redhook Wharf since his brother's trawler drifted past Devil Reef into the fog. He still looks up every time a hull comes in.",
       "equipment": {},
       "inventory": [],
       "drachmae": 35,
@@ -1189,7 +1189,7 @@
       "locationId": "loc_bs_coldwater_cove",
       "factionId": "faction_bs_marsh_syndicate",
       "dialogueId": "dlg_bs_capt_voss",
-      "description": "Slick coastal rum-runner dealing in Marsh gold and forbidden curios for investigators willing to trade scruples for Forbidden Insight.",
+      "description": "A slick rum-runner trading in Marsh gold and forbidden curios, happy to sell any investigator what they need in exchange for a little of their soul.",
       "equipment": {
         "main_hand": "item_bs_heavy_automatic",
         "body": "item_bs_oilskin_parka"
@@ -1218,7 +1218,7 @@
       "locationId": "loc_bs_gilman_house",
       "factionId": "faction_bs_dagon_order",
       "dialogueId": "dlg_bs_gilman_clerk",
-      "description": "A stoop-necked clerk with watery unblinking eyes who writes every guest's room number in wet green ink.",
+      "description": "A stoop-necked clerk with watery, unblinking eyes, who writes every guest's room number down in wet green ink.",
       "equipment": {},
       "inventory": [],
       "drachmae": 35,
@@ -1244,7 +1244,7 @@
       "locationId": "loc_bs_esoteric_order_hall",
       "factionId": "faction_bs_dagon_order",
       "dialogueId": "dlg_bs_deaconess_selena",
-      "description": "Regal, unsettlingly ageless Innsmouth noblewoman draped in sea-green silk, testing whether outsiders dare learn the Three Oaths of Dagon.",
+      "description": "A regal, unsettlingly ageless Innsmouth noblewoman in sea-green silk, patiently testing whether an outsider dares to learn the Three Oaths of Dagon.",
       "equipment": {},
       "inventory": [],
       "drachmae": 35,
@@ -1270,7 +1270,7 @@
       "locationId": "loc_bs_alder_creek",
       "factionId": "faction_bs_redhook_mariners",
       "dialogueId": "dlg_bs_caleb_turner",
-      "description": "Square-jawed timberman keeping Alder Creek's waterwheel turning and organizing night watches against the hill-birds from Dunwich.",
+      "description": "A square-jawed timberman who keeps Alder Creek's waterwheel turning and its night watch armed against whatever the whippoorwills are calling from Dunwich.",
       "equipment": {},
       "inventory": [],
       "drachmae": 35,
@@ -1296,7 +1296,7 @@
       "locationId": "loc_bs_dunwich_village",
       "factionId": "faction_bs_dunwich_clans",
       "dialogueId": "dlg_bs_zebulon_whateley",
-      "description": "A bent, white-bearded cousin of the healthier branch of the Whateleys who quietly dreads what Wilbur's kin summoned atop Sentinel Hill.",
+      "description": "A bent, white-bearded cousin of the healthier Whateleys, who has lived too long with the knowledge of what Wilbur's side of the family called down onto Sentinel Hill.",
       "equipment": {},
       "inventory": [],
       "drachmae": 35,
@@ -1322,7 +1322,7 @@
       "locationId": "loc_bs_heath_perimeter",
       "factionId": "faction_bs_miskatonic",
       "dialogueId": "dlg_bs_dr_eli_marsh",
-      "description": "Dust-coated university scientist camped behind the Blasted Heath quarantine stakes, measuring strange purple static from the Gardner well.",
+      "description": "A dust-coated university scientist camped behind the quarantine stakes on the Blasted Heath, measuring purple static from the Gardner well and refusing to admit his hands are going grey.",
       "equipment": {},
       "inventory": [],
       "drachmae": 35,
@@ -1348,7 +1348,7 @@
       "locationId": "loc_bs_blackstone_quarry",
       "factionId": "faction_bs_redhook_mariners",
       "dialogueId": "dlg_bs_gus_kowalski",
-      "description": "Stocky quarryman nursing a bandaged shoulder after five-pointed star fossils and winged shapes chased his blasting crew off the upper ledge.",
+      "description": "A stocky quarryman nursing a bandaged shoulder, still hearing the wings that chased his blasting crew off the upper ledge after they cracked open the star-shaped fossils.",
       "equipment": {},
       "inventory": [],
       "drachmae": 35,
@@ -1374,7 +1374,7 @@
       "locationId": "loc_bs_black_woods_trail",
       "factionId": "faction_bs_redhook_mariners",
       "dialogueId": "dlg_bs_trapper_gideon",
-      "description": "Quiet hill trapper tracking giant crab-like tracks in the spruce mud toward Round Hill's sealed tin workings.",
+      "description": "A quiet hill trapper who has followed giant crab-like tracks through the spruce mud all the way to Round Hill's sealed tin workings, and wishes he had not.",
       "equipment": {},
       "inventory": [],
       "drachmae": 35,
@@ -1400,7 +1400,7 @@
       "locationId": "loc_bs_christchurch_crypt",
       "factionId": "faction_bs_pickman_circle",
       "dialogueId": "dlg_bs_pickman_pupil",
-      "description": "An eccentric charcoal artist perched calmly atop an overturned sarcophagus, trading underground secrets with the ghouls of Christchurch.",
+      "description": "An eccentric charcoal artist perched on an overturned sarcophagus, perfectly at ease among the ghouls of Christchurch and happy to trade their secrets for yours.",
       "equipment": {},
       "inventory": [],
       "drachmae": 35,
@@ -1426,7 +1426,7 @@
       "locationId": "loc_bs_st_jude_parish",
       "factionId": "faction_bs_dreamlands_seekers",
       "dialogueId": "dlg_bs_veiled_seeker",
-      "description": "A soft-spoken scholar in a grey wool shawl seeking the two parted halves of Randolph Carter's Silver Key before the Fourth Tide crests.",
+      "description": "A soft-spoken scholar in a grey wool shawl, searching for the two halves of Randolph Carter's Silver Key before the Fourth Tide takes the chance away.",
       "equipment": {},
       "inventory": [],
       "drachmae": 35,
@@ -1452,7 +1452,7 @@
       "locationId": "loc_bs_arkham_sanitarium",
       "factionId": "faction_bs_sanitarium",
       "dialogueId": "dlg_bs_mate_halvorsen",
-      "description": "A feverish Norwegian deckhand clutching charcoal stubs in Ward C, muttering endlessly about green stone doors and the yacht Alert.",
+      "description": "A feverish Norwegian deckhand in Ward C with charcoal stubs in his fists, drawing green stone doors and begging no one in particular not to open them.",
       "equipment": {},
       "inventory": [],
       "drachmae": 35,
@@ -1478,7 +1478,7 @@
       "locationId": "loc_bs_innsmouth_turnpike",
       "factionId": "faction_bs_marsh_syndicate",
       "dialogueId": "dlg_bs_cult_courier",
-      "description": "A nervous coast runner waiting beside the sagging bus-post, willing to whisper turnpike warnings for cash or clout.",
+      "description": "A nervous coast runner shifting beside the sagging bus-post, ready to whisper turnpike warnings for cash or clout and gone the moment a car slows.",
       "equipment": {},
       "inventory": [],
       "drachmae": 35,
@@ -1504,7 +1504,7 @@
       "locationId": "loc_bs_migo_outpost",
       "factionId": "faction_bs_miskatonic",
       "dialogueId": "dlg_bs_prof_hale_relay",
-      "description": "Through the tuned brass vocal horn of a gleaming nickel brain-cylinder speaks your missing mentor, miraculously lucid inside the Mi-Go vault.",
+      "description": "From the brass horn of a gleaming nickel cylinder comes a voice you would know anywhere. Your mentor is alive, perfectly lucid, and so very glad it is you.",
       "equipment": {},
       "inventory": [],
       "drachmae": 35,
@@ -1530,7 +1530,7 @@
       "locationId": "loc_bs_whispering_gallery",
       "factionId": "faction_bs_cthulhu_cult",
       "dialogueId": "dlg_bs_nyarlathotep",
-      "description": "Tall, bronze-skinned, and impeccably draped in dark linen shot through with gold dust; the Crawling Chaos smiles like a chessmaster offering a private bargain.",
+      "description": "Tall, bronze-skinned, draped in dark linen threaded with gold dust, the Crawling Chaos smiles like a chess master offering you a private bargain he already knows you will consider.",
       "equipment": {
         "neck": "item_bs_nyarlathotep_ankh"
       },
@@ -1558,7 +1558,7 @@
       "locationId": "loc_bs_star_observatory",
       "factionId": "faction_bs_dreamlands_seekers",
       "dialogueId": "dlg_bs_nodens_echo",
-      "description": "A silver-bearded figure wrapped in sea-spray and starlight atop the Astral Spire, watching mortals who dare defy Great Cthulhu and Nyarlathotep alike.",
+      "description": "A silver-bearded figure wrapped in sea spray and starlight atop the Astral Spire, watching with grave kindness the mortals who dare to stand against Great Cthulhu and Nyarlathotep alike.",
       "equipment": {},
       "inventory": [],
       "drachmae": 35,

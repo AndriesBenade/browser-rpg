@@ -12,8 +12,8 @@
       "recommendedLevel": 1,
       "restSafety": "settlement",
       "narrative": {
-        "overview": "Twin towering ramparts of dark granite flank the outer gate of Valenfrost. Pennants of the roaring white wolf snap in the freezing wind as huscarl guards scrutinize arriving merchant sleighs and travellers.",
-        "shortDescription": "The fortified threshold to the capital hold of Valenfrost."
+        "overview": "Two black granite towers frame the gate of Valenfrost, and the white wolf banners crack in the wind above you. The huscarls look you over without kindness and without cruelty, the way people look when the mountain has been shaking too long.",
+        "shortDescription": "The great gate of Valenfrost, where every traveller is weighed before they are welcomed."
       },
       "connections": [
         {
@@ -60,13 +60,13 @@
             "difficulty": 10
           },
           "successOutcome": {
-            "text": "You study the faded silver stitching on the heavy wool banner. It displays the lineage of High King Valen and his covenant with the Thunder-Father Torvald.",
+            "text": "You brush frost from the faded silver stitching. There is High King Valen's line, and his covenant with the Thunder-Father Torvald, sewn by hands that believed it would hold forever.",
             "setFlags": {
               "inspected_valen_banner": true
             }
           },
           "failureOutcome": {
-            "text": "Heavy woolen heraldry flapping against freezing stones. A huscarl gives you a stern glance.",
+            "text": "Heavy wool snaps against freezing stone. A huscarl watches you a little too long.",
             "setFlags": {
               "inspected_valen_banner": true
             }
@@ -106,8 +106,8 @@
       "recommendedLevel": 1,
       "restSafety": "sanctuary",
       "narrative": {
-        "overview": "Massive timber roof beams carved in dragon-head motifs arch over a blazing central fire-trench. Benches of scarred oak line the hall where veteran huscarls quaff juniper mead and trade tales of troll-slaying.",
-        "shortDescription": "The grand timber seat of power in Valenfrost."
+        "overview": "Dragon-headed beams arch over a long fire trench, and for the first time in days you are warm. Huscarls drink juniper mead along the scarred benches and argue about trolls, loudly, as if noise could drown out the rumbling under the floor.",
+        "shortDescription": "The timber heart of Valenfrost, where oaths are sworn and rarely forgotten."
       },
       "connections": [
         {
@@ -133,7 +133,7 @@
           "label": "Warm Hands at the Great Hearth",
           "actionType": "interact",
           "outcome": {
-            "text": "The crackling roar of dry spruce logs soothes the biting chill from your fingers. The sweet scent of burning pine resin invigorates your spirit.",
+            "text": "The spruce logs crack and spit, and slowly the cold lets go of your fingers. For a moment, resin smoke and murmured voices feel like home.",
             "modifyVitals": {
               "stamina": 8,
               "morale": 2
@@ -162,8 +162,8 @@
       "recommendedLevel": 1,
       "restSafety": "settlement",
       "narrative": {
-        "overview": "A bustling open-air stone square crowded with canvas stalls. Blacksmiths hammer glowing river-iron, furriers barter snow-fox skins, and fishmongers sell dried fjord salmon in pungent crates.",
-        "shortDescription": "The bustling commerce center of the northern hold."
+        "overview": "The square is all steam and shouting: hammers on river iron, furriers holding up snow-fox skins, crates of dried salmon stacked to the shoulder. People are buying more than they need. No one says why.",
+        "shortDescription": "Where the hold buys, sells, gossips and worries."
       },
       "connections": [
         {
@@ -194,13 +194,13 @@
             "difficulty": 11
           },
           "successOutcome": {
-            "text": "Caravan guards speak in hushed whispers about blue fires seen dancing atop Mount Wyrmfang and draugr stirring in the southern barrows.",
+            "text": "Caravan guards lean close and mutter of blue fire dancing on Wyrmfang, and of something walking in the southern barrows. One of them keeps looking over his shoulder.",
             "setFlags": {
               "heard_wyrmfang_rumour": true
             }
           },
           "failureOutcome": {
-            "text": "Merchants grumble endlessly about rising timber tolls and the bitter price of salt.",
+            "text": "The merchants grumble about timber tolls and the bitter price of salt, as if complaining could keep the mountain quiet.",
             "setFlags": {
               "heard_wyrmfang_rumour": false
             }
@@ -225,8 +225,8 @@
       "recommendedLevel": 1,
       "restSafety": "settlement",
       "narrative": {
-        "overview": "Thick billows of charcoal smoke pour from twin stone chimneys. Master smith Bjorn stands before a glowing coal forge, striking sparks from an iron broadsword blade with rhythmic clangs.",
-        "shortDescription": "The premier weaponsmith and armor workshop of Valenfrost."
+        "overview": "Charcoal smoke rolls from twin chimneys, and the ring of Bjorn's hammer carries across the whole hold. Inside, he bends over a glowing blade like a father over a sick child.",
+        "shortDescription": "Smoke, sparks and the best steel in Valenfrost."
       },
       "connections": [
         {
@@ -244,7 +244,7 @@
           "label": "Use the Workshop Anvil",
           "actionType": "interact",
           "outcome": {
-            "text": "The coals glow bright red. You feel the radiant heat ready for tempering blades and shaping shields.",
+            "text": "The coals breathe cherry red. The anvil is warm under your palm, waiting.",
             "setFlags": {
               "visited_forge": true
             }
@@ -281,7 +281,7 @@
       "recommendedLevel": 1,
       "restSafety": "settlement",
       "narrative": {
-        "overview": "Racks of ash spears, roundshields, and banded ringmail line the stone walls. Off-duty warriors spar with wooden wasters while sparring instructors bark commands.",
+        "overview": "Ash spears, round shields and oiled mail line the walls. In the yard, off-duty warriors spar with wooden swords while the drillmasters bark, because someday soon the swords will not be wooden.",
         "shortDescription": "The martial quarters of the sworn hold defenders."
       },
       "connections": [
@@ -300,7 +300,7 @@
           "label": "Examine Sparring Stances",
           "actionType": "examine",
           "outcome": {
-            "text": "You observe veteran huscarls practicing their shield-overlap technique to deflect overhead axe blows.",
+            "text": "You watch grizzled huscarls overlap their shields to turn a falling axe. Not one of them looks at the blow; they look at the man beside them.",
             "awardXP": 10
           }
         },
@@ -335,8 +335,8 @@
       "recommendedLevel": 1,
       "restSafety": "wild",
       "narrative": {
-        "overview": "Here the frozen road forks beneath enormous ancient pines heavy with snow. A weathered carved wooden wayside shrine to Skadi stands beside an overturned baggage cart.",
-        "shortDescription": "A central crossroads dividing the forest, the marshes, and the mountain pass."
+        "overview": "The frozen road forks beneath pines bowed with snow. A weathered shrine to Skadi keeps watch over an overturned baggage cart that no one has come back for.",
+        "shortDescription": "Where the frozen road splits toward forest, fen and mountain, and every direction looks lonely."
       },
       "connections": [
         {
@@ -398,7 +398,7 @@
             }
           ],
           "outcome": {
-            "text": "You place the smoked venison upon the frost-covered altar stone. A sudden breath of crisp winter air ruffles your cloak, carrying with it a sense of enduring vigor.",
+            "text": "You lay the smoked venison on the frost-pale altar. A clean breath of wind stirs your cloak, and something old and fierce seems to approve. You feel stronger.",
             "consumeItem": "item_nr_smoked_venison",
             "modifyPiety": {
               "deity": "skadi",
@@ -423,7 +423,7 @@
           "name": "Skadi's Root Hollow",
           "dc": 12,
           "skill": "perception",
-          "description": "Tucked between ancient spruce roots beside Skadi's shrine glints warm amber resin.",
+          "description": "Between spruce roots beside Skadi's shrine, a knot of amber glows like a held coal.",
           "loot": [
             "mat_nr_hearth_amber",
             "mat_nr_hardened_pine"
@@ -444,8 +444,8 @@
       "recommendedLevel": 1,
       "restSafety": "settlement",
       "narrative": {
-        "overview": "A cluster of stout log cabins tucked beneath the granite lee of a cliff. Stretched wolf hides cure on wooden frames and savory broth steams over an open fire pit.",
-        "shortDescription": "A secluded winter haven for forest trappers and guides."
+        "overview": "Log cabins huddle under a cliff's shoulder, wolf hides stiffening on their frames and broth steaming over the fire. Nobody asks your business. Somebody hands you a bowl.",
+        "shortDescription": "A winter refuge of trappers and trackers, and the smell of broth."
       },
       "connections": [
         {
@@ -471,7 +471,7 @@
           "label": "Share the Ranger's Broth",
           "actionType": "interact",
           "outcome": {
-            "text": "You take a wooden bowl of hot marrow broth from the iron kettle. Warmth returns to your numb limbs.",
+            "text": "Someone pushes a bowl of hot marrow broth into your hands without asking your name. Warmth creeps back into your legs.",
             "modifyVitals": {
               "health": 6,
               "stamina": 6
@@ -501,7 +501,7 @@
           "name": "Snow-Buried Trapper Cache",
           "dc": 12,
           "skill": "tracking",
-          "description": "A blazed pine trunk marks an abandoned winter stash wrapped in waxed deer hide.",
+          "description": "A blazed pine marks a winter stash, wrapped in waxed deer hide and never come back for.",
           "loot": [
             "mat_nr_wolf_pelt",
             "item_nr_stamina_draught"
@@ -522,8 +522,8 @@
       "recommendedLevel": 2,
       "restSafety": "forbidden",
       "narrative": {
-        "overview": "Gnawed deer bones and trampled snow litter the jagged mouth of this dark cavern. Low guttural growls echo from the gloom where the alpha white wolves nest.",
-        "shortDescription": "A dangerous predator lair hidden deep in the frozen taiga."
+        "overview": "Gnawed bones and trampled snow ring the mouth of the cave. From deep inside comes a low growl, and then, from somewhere else in the dark, another.",
+        "shortDescription": "A predator's den deep in the frozen pines. The snow here is trampled and red."
       },
       "connections": [
         {
@@ -546,7 +546,7 @@
             "difficulty": 12
           },
           "successOutcome": {
-            "text": "Beneath chewed ribcages, you find the dropped leather satchel of an unfortunate traveler.",
+            "text": "Under a cage of gnawed ribs lies a leather satchel. Someone carried it a long way. Not far enough.",
             "giveItem": "item_nr_dwarven_lockpicks",
             "awardXP": 20,
             "setFlags": {
@@ -554,7 +554,7 @@
             }
           },
           "failureOutcome": {
-            "text": "Only sharp splintered bones and frozen mud.",
+            "text": "Splintered bone, frozen mud, and the heavy smell of wolf.",
             "setFlags": {
               "searched_wolf_bones": true
             }
@@ -604,7 +604,7 @@
             "success": {
               "transcript": {
                 "speaker": "Secret Discovery",
-                "text": "Prying away three frost-locked slabs reveals an intact slate etched with Drakenseeker runes: the Ancient Frost-Truce Tablet!",
+                "text": "You pry away three frost-locked slabs, and there it lies, untouched for centuries: the Ancient Frost-Truce Tablet, cut with Drakenseeker runes. You hold it very carefully.",
                 "style": "entry-discovery"
               },
               "giveItem": "item_nr_frost_truce_tablet",
@@ -621,7 +621,7 @@
             "failure": {
               "transcript": {
                 "speaker": "Exploration",
-                "text": "Packed ice holds the cairn stones fast, though you clear away the loose scree for another try.",
+                "text": "The ice grips the cairn stones and will not give. You clear the loose scree away so you can try again.",
                 "style": "entry-prose"
               }
             }
@@ -646,8 +646,8 @@
       "recommendedLevel": 2,
       "restSafety": "restricted",
       "narrative": {
-        "overview": "Ringed by leaning megaliths encrusted with black lichen, a heavy slate slab seals the sunken threshold of an ancient burial cairn. A faint wailing draft sighs through the cracks.",
-        "shortDescription": "A haunted prehistoric tomb entrance from the First Age."
+        "overview": "Leaning stones, black with lichen, circle a sunken hollow where a slate slab seals the old cairn. A thin wind sighs through the cracks, and it sounds far too much like weeping.",
+        "shortDescription": "A tomb from the First Age, where even the snow refuses to settle."
       },
       "connections": [
         {
@@ -678,13 +678,13 @@
             "difficulty": 11
           },
           "successOutcome": {
-            "text": "The archaic script reads: 'Here slumbers Skallagrim of the Black Shield. Woe unto those who wake the restless dead.'",
+            "text": "You trace the archaic script with a numb finger: \"Here slumbers Skallagrim of the Black Shield. Woe unto those who wake the restless dead.\"",
             "setFlags": {
               "read_barrow_warning": true
             }
           },
           "failureOutcome": {
-            "text": "Weathered geometric scratches that make your scalp prickle with unease.",
+            "text": "Old scratches in the stone that make your scalp crawl, though you cannot say why.",
             "setFlags": {
               "read_barrow_warning": false
             }
@@ -730,8 +730,8 @@
       "recommendedLevel": 3,
       "restSafety": "forbidden",
       "narrative": {
-        "overview": "Subterranean vaulted stone chambers chilled to freezing. Sarcophagi of dark slate line the corridor walls, their occupants holding rusted iron greataxes in cold, skeletal hands.",
-        "shortDescription": "The perilous inner tomb of the ancient draugr chieftain."
+        "overview": "Low vaults of dark stone glitter with hoarfrost. Dead warriors slump beside their sarcophagi, rusted axes still in their hands, as if they only mean to rest a moment longer.",
+        "shortDescription": "The cold inner dark where an old chieftain waits."
       },
       "connections": [
         {
@@ -754,7 +754,7 @@
             "difficulty": 13
           },
           "successOutcome": {
-            "text": "Inside a sealed bronze urn, you discover preserved grave-goods from the ancient kings.",
+            "text": "Inside a sealed bronze urn, grave goods laid by loving hands, centuries ago.",
             "giveItem": "item_nr_silver_chalice",
             "awardXP": 25,
             "setFlags": {
@@ -762,7 +762,7 @@
             }
           },
           "failureOutcome": {
-            "text": "Only gray funeral ashes and crumbling bone dust.",
+            "text": "Grey ash and crumbled bone. Someone's whole life, small enough to blow away.",
             "setFlags": {
               "searched_crypt_urns": true
             }
@@ -789,7 +789,7 @@
           "outcome": {
             "transcript": {
               "speaker": "Barrow Sanctum",
-              "text": "As you lay Skallagrim's waraxe across his breast and speak the rites of Torvald, the cold blue grave-light softens and fades. Beside his helm rests his ancient war-horn.",
+              "text": "You lay Skallagrim's waraxe across his breast and speak Torvald's rites over him. The cold blue light softens, flickers, and goes out like a sigh. Beside his helm rests his old war horn.",
               "style": "entry-discovery"
             },
             "setFlags": {
@@ -819,8 +819,8 @@
       "recommendedLevel": 2,
       "restSafety": "settlement",
       "narrative": {
-        "overview": "Wooden walkways built upon mossy pilings span the murky green waters of the fens. Flat-bottomed skiffs bump against cedar posts, and yellow oil lanterns glimmer weakly through perpetual mist.",
-        "shortDescription": "A damp water-village of fishermen, peat-cutters, and smugglers."
+        "overview": "Mossy boardwalks wander over green fen water. Flat skiffs knock against the posts, and the lanterns glow weak and yellow in a fog that never really lifts.",
+        "shortDescription": "A village on stilts where the fog never fully lifts and nobody asks where you came from."
       },
       "connections": [
         {
@@ -859,7 +859,7 @@
             "difficulty": 11
           },
           "successOutcome": {
-            "text": "Your grappling hook pulls up a submerged crate dumped by smugglers.",
+            "text": "The grapple catches, and up comes a crate that someone very much wanted to stay drowned.",
             "giveItem": "item_nr_smoked_salmon",
             "awardXP": 15,
             "setFlags": {
@@ -867,7 +867,7 @@
             }
           },
           "failureOutcome": {
-            "text": "You dredge up only dripping riverweeds and foul-smelling peat mud.",
+            "text": "Dripping weeds and the stink of peat. The canal keeps its secrets today.",
             "setFlags": {
               "dredged_canal_crate": false
             }
@@ -886,7 +886,7 @@
           "name": "Waterlogged Piling Box",
           "dc": 12,
           "skill": "perception",
-          "description": "A chained cedar strongbox hangs beneath the third dock piling, left behind by panicked smugglers.",
+          "description": "A cedar strongbox hangs chained beneath the third piling, abandoned by smugglers in a hurry.",
           "loot": [
             "item_nr_dwarven_lockpicks",
             "item_nr_smoked_salmon"
@@ -907,8 +907,8 @@
       "recommendedLevel": 2,
       "restSafety": "settlement",
       "narrative": {
-        "overview": "A leaning two-story timber tavern smelling of fried pike, pipe tobacco, and damp wool. Shady figures in dark oilskin cloaks huddle in corner booths over copper tankards of bitter stout.",
-        "shortDescription": "The notorious watering hole and covert underworld haven."
+        "overview": "A leaning timber house breathes pike smoke, pipe weed and wet wool. Figures in oilskin hunch over copper tankards and fall quiet, just for a moment, as you come in.",
+        "shortDescription": "The warm, crooked heart of Mistglen, where secrets are traded over bitter stout."
       },
       "connections": [
         {
@@ -934,7 +934,7 @@
           "label": "Order Fen Bitter & Fried Salmon",
           "actionType": "interact",
           "outcome": {
-            "text": "A piping hot trencher of fried fish and salted greens restores your strength.",
+            "text": "A steaming trencher of fried pike and salted greens lands in front of you, and for a while nothing else matters.",
             "modifyVitals": {
               "health": 8,
               "stamina": 8
@@ -970,8 +970,8 @@
       "recommendedLevel": 2,
       "restSafety": "restricted",
       "narrative": {
-        "overview": "Beneath the tavern cellars lies a vaulted drainage cistern dating to the First Empire. Torches illuminate stolen rugs, lockbox testing stations, and the hideout of the Whispering Cabal.",
-        "shortDescription": "The covert subterranean headquarters of the thieves' guild."
+        "overview": "Beneath the tavern cellars, torchlight spreads over stolen rugs, practice locks and map tables in an old imperial cistern. Welcome to the part of Mistglen that does not exist.",
+        "shortDescription": "Beneath the cellars, where the Whispering Cabal keeps its own kind of court."
       },
       "connections": [
         {
@@ -989,7 +989,7 @@
           "label": "Examine Smuggling Waterways Map",
           "actionType": "examine",
           "outcome": {
-            "text": "A marked map outlines hidden caches along the western coast and secret routes to the Blackforge.",
+            "text": "A map marked in careful ink: caches along the western coast, and a quiet road to the Blackforge that no guard is meant to know.",
             "awardXP": 15,
             "setFlags": {
               "inspected_cabal_maps": true
@@ -1017,8 +1017,8 @@
       "recommendedLevel": 2,
       "restSafety": "wild",
       "narrative": {
-        "overview": "A precarious ribbon of submerged flagstones winding through black mire pools. Thick fog clings to the stagnant reeds where will-o-wisps flicker and marsh vipers nest.",
-        "shortDescription": "A treacherous path cutting through the heart of the bandit-infested swamp."
+        "overview": "A ribbon of half-drowned stones winds through black pools. Fog swallows the reeds, pale lights drift where no one is walking, and something ripples beside your boot.",
+        "shortDescription": "A thread of sunken stones through bandit country, and no second chances if you slip."
       },
       "connections": [
         {
@@ -1057,7 +1057,7 @@
             "difficulty": 11
           },
           "successOutcome": {
-            "text": "You harvest a handful of rare blue-glowing moss from the rotting willow stumps.",
+            "text": "Blue-glowing moss clings to the rotten willow stumps. You gather a rare handful.",
             "giveItem": "mat_nr_frost_lichen",
             "awardXP": 10,
             "setFlags": {
@@ -1065,7 +1065,7 @@
             }
           },
           "failureOutcome": {
-            "text": "You slip into the muck and recover only wet, rotting bark.",
+            "text": "Your boot sinks to the knee, and all you save is a fistful of rotting bark.",
             "modifyVitals": {
               "stamina": -2
             },
@@ -1131,8 +1131,8 @@
       "recommendedLevel": 3,
       "restSafety": "forbidden",
       "narrative": {
-        "overview": "A partially sunken imperial fortress surrounded by sharpened palisade stakes. Deserters and marauders guard crude wooden hoardings with loaded light crossbows.",
-        "shortDescription": "The fortified stronghold of the Drowned Mire Marauders."
+        "overview": "A half-sunken fortress crouches behind sharpened stakes. Men with loaded crossbows watch from patched hoardings, the look of those who have nothing left to lose.",
+        "shortDescription": "A drowned fortress where men who stopped believing in anything made their home."
       },
       "connections": [
         {
@@ -1155,13 +1155,13 @@
             "difficulty": 12
           },
           "successOutcome": {
-            "text": "You spot a rotting section of palisade stakes where you can slip past the guard sentries unnoticed.",
+            "text": "There: one stretch of stakes gone soft with rot. You could slip through, and no one would know.",
             "setFlags": {
               "scouted_redoubt_weakness": true
             }
           },
           "failureOutcome": {
-            "text": "A bandit lookout barks an alarm and looses a warning bolt into the mud!",
+            "text": "A lookout bellows the alarm, and a bolt slaps into the mud a hand's breadth from your foot!",
             "setFlags": {
               "scouted_redoubt_weakness": false
             }
@@ -1184,7 +1184,7 @@
             }
           ],
           "successOutcome": {
-            "text": "Beneath spilled tallow and stolen coin ledgers, you discover the Cabal's encrypted cipher ledger!",
+            "text": "Under spilled tallow and stolen tallies lies the Cabal's cipher ledger. You can feel how many lives hang on it.",
             "giveItem": "item_nr_elena_stolen_ledger",
             "awardXP": 30,
             "updateQuest": {
@@ -1197,7 +1197,7 @@
             }
           },
           "failureOutcome": {
-            "text": "Stained maps and useless raid tallies.",
+            "text": "Stained maps and useless raid counts.",
             "setFlags": {
               "found_stolen_ledger": false
             }
@@ -1224,7 +1224,7 @@
             "success": {
               "transcript": {
                 "speaker": "Stealth Infiltration",
-                "text": "Moving like bog-mist between torchlit patrols, you lift the cipher smuggling ledger cleanly from Malik's war-table and slip back into the reeds!",
+                "text": "You move like fog between the torches. Malik's war table, the ledger, your hand closing on it, and back into the reeds before anyone breathes.",
                 "style": "entry-discovery"
               },
               "giveItem": "item_nr_elena_stolen_ledger",
@@ -1242,7 +1242,7 @@
             "failure": {
               "transcript": {
                 "speaker": "Alert",
-                "text": "A loose duckboard creaks under your boot! You duck back into the fog before the sentries spot you.",
+                "text": "A loose duckboard shrieks under your boot. You melt back into the fog, heart pounding, before the sentries turn.",
                 "style": "entry-consequence"
               }
             }
@@ -1269,8 +1269,8 @@
       "recommendedLevel": 2,
       "restSafety": "restricted",
       "narrative": {
-        "overview": "Perched atop a mound of bleached mammoth bones, a crooked peat-roofed hut leans against a dead willow. Bundles of drying herbs and crow skulls clatter in the marsh breeze.",
-        "shortDescription": "The solitary dwelling of an ancient fen herbalist."
+        "overview": "A crooked hut sits on a mound of bleached mammoth bones, beneath a dead willow strung with herbs and crow skulls that clatter though you feel no wind.",
+        "shortDescription": "A crooked hut on bleached bones, where an old woman has been expecting you."
       },
       "connections": [
         {
@@ -1288,7 +1288,7 @@
           "label": "Inspect Alchemy Vats",
           "actionType": "examine",
           "outcome": {
-            "text": "Bubbling earthen pots exhale vapor of bog mint and juniper berries, purifying the foul air.",
+            "text": "Clay pots bubble and sigh bog mint and juniper into the air. The rot-stink retreats.",
             "awardXP": 10
           }
         },
@@ -1323,8 +1323,8 @@
       "recommendedLevel": 2,
       "restSafety": "settlement",
       "narrative": {
-        "overview": "Carved directly into the sheer granite face of Mount Grimstone, cyclopean stone dwarven statues flank the arched gateway. Heavily armored dwarf wardens with bearded axes stand vigil.",
-        "shortDescription": "The monumental portal into the subterranean domain of the Silver Kin."
+        "overview": "Colossal stone dwarves flank a gate cut into the mountain itself. The wardens beneath them do not move until they are certain you are alive and mean no harm.",
+        "shortDescription": "The mountain doors of Clan Silver-Kin, carved to make visitors feel small."
       },
       "connections": [
         {
@@ -1363,13 +1363,13 @@
             "difficulty": 11
           },
           "successOutcome": {
-            "text": "The relief depicts Clan Silver-Kin driving back an ancient frost dragon with blazing siege engines four centuries ago.",
+            "text": "The carving shows the Silver Kin driving back a frost drake with blazing siege engines, four hundred years ago. Some of the carved dwarves are not getting up.",
             "setFlags": {
               "inspected_grimstone_runes": true
             }
           },
           "failureOutcome": {
-            "text": "Chiseled dwarven runes depicting pickaxes, dragons, and great foaming ale-horns.",
+            "text": "Chiselled runes of pickaxes, dragons and foaming ale horns.",
             "setFlags": {
               "inspected_grimstone_runes": false
             }
@@ -1394,8 +1394,8 @@
       "recommendedLevel": 3,
       "restSafety": "settlement",
       "narrative": {
-        "overview": "Deep vertical shafts reverberate with the clang of silver picks and rumble of iron mine carts. Lanterns hanging from timber beams illuminate rich glittering veins of pure silver ore.",
-        "shortDescription": "The bustling silver and iron workings beneath the crags."
+        "overview": "The shafts ring with silver picks and the thunder of ore carts. Lamplight finds bright veins in the rock, beautiful enough to make men stay down too long.",
+        "shortDescription": "Where the silver sings under the pick, deep beneath the crags."
       },
       "connections": [
         {
@@ -1426,7 +1426,7 @@
             "difficulty": 11
           },
           "successOutcome": {
-            "text": "You sift through crushed rock gravel and recover a hefty nugget of unrefined silver ore.",
+            "text": "You sift the crushed gravel and find it: a heavy, bright nugget of raw silver.",
             "giveItem": "mat_nr_silver_ingot",
             "awardXP": 15,
             "setFlags": {
@@ -1434,7 +1434,7 @@
             }
           },
           "failureOutcome": {
-            "text": "Only worthless gray granite pebbles and cold water.",
+            "text": "Grey granite pebbles and water cold enough to hurt.",
             "setFlags": {
               "found_silver_nugget": false
             }
@@ -1504,7 +1504,7 @@
       "restSafety": "forbidden",
       "narrative": {
         "overview": "Warning signs painted in dwarven red runes mark the splintered timber barricade. Deep within, the smell of sulfur and damp fur warns of subterranean frost trolls who broke into the lower lodes.",
-        "shortDescription": "A dark collapsed shaft overrun by feral mountain trolls."
+        "shortDescription": "A collapsed shaft where something large now lives, and the miners no longer go."
       },
       "connections": [
         {
@@ -1527,7 +1527,7 @@
             "difficulty": 12
           },
           "successOutcome": {
-            "text": "Tucked inside an abandoned toolkit beneath the cart, you find the Overseer's lost vault key!",
+            "text": "Beneath the cart, in a toolkit its owner will not be needing again, lies the Overseer's lost vault key.",
             "giveItem": "item_nr_key_grimstone_vault",
             "awardXP": 25,
             "updateQuest": {
@@ -1540,7 +1540,7 @@
             }
           },
           "failureOutcome": {
-            "text": "Shattered rock and rusted mining picks.",
+            "text": "Shattered rock and rusted picks, left where they fell.",
             "setFlags": {
               "found_vault_key": false
             }
@@ -1552,7 +1552,7 @@
           "actionType": "combat",
           "encounterId": "enc_nr_shaft_troll",
           "targetEntityId": "creature_nr_frost_troll",
-          "narrative": "A towering mountain frost troll lumbers out from the collapsed timber supports, roaring with fury!",
+          "narrative": "The timbers groan, and out of the dark lumbers a mountain frost troll, roaring!",
           "conditions": [
             {
               "type": "flag",
@@ -1561,7 +1561,7 @@
             }
           ],
           "outcome": {
-            "text": "The mountain frost troll crashes down into the rubble. You carve a thick section of hide from the beast.",
+            "text": "The troll crashes down into the rubble and is still. You cut a thick section of its hide.",
             "giveItem": "mat_nr_frost_troll_hide",
             "awardXP": 60,
             "setFlags": {
@@ -1594,7 +1594,7 @@
       "restSafety": "sanctuary",
       "narrative": {
         "overview": "A colossal underground chamber carved around a volcanic magma channel. Waterfalls of glacial runoff quench glowing anvils where clan smiths forge armor for the high holds.",
-        "shortDescription": "The ancestral master smithy of the Silver Kin."
+        "shortDescription": "The ancestral smithy of the Silver Kin, where the mountain's own fire is put to work."
       },
       "connections": [
         {
@@ -1612,7 +1612,7 @@
           "label": "Quench Metal in Magma-Tempered Pool",
           "actionType": "interact",
           "outcome": {
-            "text": "You plunge your blade into the mineral-rich geothermal bath. The steel hisses, hardening its edge.",
+            "text": "You plunge your blade into the mineral spring. It hisses like a living thing, and comes out harder.",
             "modifyVitals": {
               "stamina": 5
             }
@@ -1653,7 +1653,7 @@
       "restSafety": "wild",
       "narrative": {
         "overview": "A dizzying narrow ledge cut into azure glacial ice, suspended above bottomless crevasses. Howling blizzards snatch away breath and the distant shriek of mountain gryphons echoes through the squall.",
-        "shortDescription": "The treacherous mountain threshold leading to the northern peaks."
+        "shortDescription": "A ledge of blue ice above bottomless dark, where the wind does its best to take you."
       },
       "connections": [
         {
@@ -1692,7 +1692,7 @@
             "difficulty": 12
           },
           "successOutcome": {
-            "text": "Wrapping your fur mantle tight, you shelter in a rock niche and find a traveler's dropped cache.",
+            "text": "You wrap your mantle tight and wedge into a niche, and there, half-buried, is a traveller's dropped cache. You hope they made it.",
             "giveItem": "item_nr_frost_resist_potion",
             "awardXP": 15,
             "setFlags": {
@@ -1700,7 +1700,7 @@
             }
           },
           "failureOutcome": {
-            "text": "The icy wind chills your marrow, sapping your stamina.",
+            "text": "The wind drives into your bones and takes your strength with it.",
             "modifyVitals": {
               "stamina": -4
             },
@@ -1741,8 +1741,8 @@
       "recommendedLevel": 3,
       "restSafety": "sanctuary",
       "narrative": {
-        "overview": "A monolithic tower carved from seamless glacial ice that never melts. Luminescent arcane crystals orbit its pinnacle, illuminating frost mages in silver robes consulting stellar charts.",
-        "shortDescription": "The sovereign sanctuary and academy of the Circle of Winter."
+        "overview": "A single spire of glacier ice rises where no spire should stand. Pale crystals circle its peak, and mages in silver pause over their star charts to watch you climb, curious and a little sad, as if they have seen many seekers come this way.",
+        "shortDescription": "A tower of ice that never melts, home to those who study the cold."
       },
       "connections": [
         {
@@ -1773,7 +1773,7 @@
             "difficulty": 12
           },
           "successOutcome": {
-            "text": "The crystal resonates with your spirit, sharpening your magical intellect and granting clarity.",
+            "text": "The crystal answers something in you. Your thoughts go clear and sharp as new ice.",
             "modifyVitals": {
               "stamina": 10,
               "morale": 2
@@ -1781,7 +1781,7 @@
             "awardXP": 20
           },
           "failureOutcome": {
-            "text": "A sharp jolt of frost numbs your fingertips.",
+            "text": "Frost bites your fingertips hard, and you snatch your hand back.",
             "modifyVitals": {
               "health": -2
             }
@@ -1808,8 +1808,8 @@
       "recommendedLevel": 3,
       "restSafety": "restricted",
       "narrative": {
-        "overview": "Towering shelves of ice hold leather-bound tomes and vellum scrolls dating to the First Age. Cold starlight pours through stained glass depicting the binding of ancient dragons.",
-        "shortDescription": "The vast historical and runic library of the northern mages."
+        "overview": "Shelves carved from ice hold books older than every hall in the North. Starlight falls through stained glass showing the binding of the great wyrm, and the silence is so deep you can hear your own heart.",
+        "shortDescription": "The frozen memory of the North, shelf upon shelf."
       },
       "connections": [
         {
@@ -1827,7 +1827,7 @@
           "label": "Study the Star-Key Manuscripts",
           "actionType": "examine",
           "outcome": {
-            "text": "You read the ancient formula of High King Valen: three star-keys forged of sky-iron are required to break the seals of Mount Wyrmfang.",
+            "text": "You find High King Valen's old formula: three star-keys of sky-iron are needed to break the seals of Mount Wyrmfang. In the margin, a different hand has written: pray no one ever wants to.",
             "awardXP": 25,
             "setFlags": {
               "learned_star_key_lore": true
@@ -1874,7 +1874,7 @@
       "recommendedLevel": 4,
       "restSafety": "restricted",
       "narrative": {
-        "overview": "Jagged obsidian ridges jut through packed ice like the teeth of a petrified behemoth. Steam vents hiss with sulfurous fumes from the caldera above, melting rime into black rivulets.",
+        "overview": "Obsidian ridges break through the ice like the teeth of something buried. Steam hisses from the vents, the air stinks of sulfur, and the ground hums under your boots. It is breathing.",
         "shortDescription": "The perilous heights approaching the volcano of the dormant wyrm."
       },
       "connections": [
@@ -1912,7 +1912,7 @@
             }
           },
           "failureOutcome": {
-            "text": "Black volcanic glass sharp enough to sever leather boots.",
+            "text": "Black volcanic glass, sharp enough to slice through boot leather.",
             "setFlags": {
               "inspected_caldera_seal": false
             }
@@ -1950,7 +1950,7 @@
       "recommendedLevel": 5,
       "restSafety": "forbidden",
       "narrative": {
-        "overview": "A colossal crater of frozen black basalt ringed by burning fumaroles. At the center lies the petrified mound of Vyr the Frost Wyrm, bound by colossal star-iron chains anchored to celestial monoliths.",
+        "overview": "A crater of frozen black basalt, ringed with smoking vents. At its heart lies a mound that is not a mound: Vyr the Frost Wyrm, chained in star-iron to monoliths that have held for four hundred years and are beginning to crack.",
         "shortDescription": "The legendary volcano summit and prison of the ancient dragon."
       },
       "connections": [
@@ -1969,7 +1969,7 @@
           "label": "Inspect the Great Star-Iron Chains",
           "actionType": "examine",
           "outcome": {
-            "text": "The massive links of star-iron hum with celestial resonance. Three runic pedestals surround the central altar, awaiting the Star-Keys.",
+            "text": "Each link of star-iron is thicker than your arm and humming. Three runic pedestals wait around the altar, empty, for the Star-Keys.",
             "setFlags": {
               "inspected_wyrm_pedestals": true
             }
@@ -1981,7 +1981,7 @@
           "actionType": "combat",
           "encounterId": "enc_nr_vyr_boss",
           "targetEntityId": "creature_nr_boss_vyr",
-          "narrative": "You slot the three Star-Keys into the celestial monoliths. Azure runes blaze along the volcanic caldera as Vyr the Frost Wyrm rears back in fury!",
+          "narrative": "You set the three Star-Keys into the monoliths. Blue runes blaze around the caldera, and beneath your feet something vast opens its eyes. Vyr rears up in fury!",
           "conditions": [
             {
               "type": "flag",
@@ -1990,7 +1990,7 @@
             }
           ],
           "outcome": {
-            "text": "The caldera basalt quakes as the Frost Wyrm is bound once more beneath celestial star-iron!",
+            "text": "The basalt quakes as the Frost Wyrm is dragged back down and bound beneath star-iron once more!",
             "awardXP": 400,
             "setFlags": {
               "vyr_defeated": true
@@ -2055,7 +2055,7 @@
             "success": {
               "transcript": {
                 "speaker": "Mount Wyrmfang",
-                "text": "You speak the true First-Age canticle learned in Frostmere Archives. All three Star-Keys blaze with tranquil azure fire, knitting the fractured monoliths shut and lulling Vyr back into millennium-deep slumber!",
+                "text": "You speak the old canticle you learned in the Frostmere archives, and your voice does not break. The three keys burn with quiet blue fire, the broken monoliths close, and Vyr's great eye drifts shut for another thousand years.",
                 "style": "entry-discovery"
               },
               "setFlags": {
@@ -2071,13 +2071,13 @@
               "awardXP": 240,
               "addJournalChronicle": {
                 "title": "The Eternal Binding Restored",
-                "text": "Rather than slaughtering the ancient wyrm, you restored High King Valen's celestial seal using Frostmere's forgotten liturgy."
+                "text": "You did not slay the ancient wyrm. You remembered how it was once sung to sleep, and sang it again."
               }
             },
             "failure": {
               "transcript": {
                 "speaker": "Mount Wyrmfang",
-                "text": "The howling caldera wind swallows the final syllable! The monoliths hum restlessly; gather your focus and try again, or draw steel against the wyrm.",
+                "text": "The wind tears your last words away! The monoliths hum, unsettled. Gather yourself and try again, or draw your steel.",
                 "style": "entry-consequence"
               }
             }

@@ -18,7 +18,7 @@
       "xpReward": 40,
       "drachmaeReward": 8,
       "lootTableId": "lt_tut_wolf",
-      "description": "A wiry coastal wolf with bramble-tangled fur prowling the Whispering Grove.",
+      "description": "A lean coastal wolf with brambles knotted in its coat, hungry and getting bolder.",
       "resistances": [
         "frost"
       ],
@@ -31,17 +31,17 @@
           "attackBonus": 3,
           "damage": "1d4+2",
           "damageType": "piercing",
-          "description": "Lunges with bramble-scarred jaws."
+          "description": "It lunges, all jaws and burrs."
         },
         {
           "name": "Raking Claw",
           "attackBonus": 3,
           "damage": "1d4+1",
           "damageType": "slashing",
-          "description": "Tears across your guard."
+          "description": "Claws rake across your guard."
         }
       ],
-      "appearance": "Lean and sinewy, this coastal wolf carries a coarse grey-brown pelt snarled with dry burrs, pine needles, and twisted bramble thorns. Pale amber eyes glint beneath a scarred muzzle as it pads low through the ferns, jaws parted in a quiet, rasping snarl."
+      "appearance": "The wolf is thinner than it ought to be, its grey-brown coat matted with burrs and thorn. It comes through the ferns without a sound until the very last moment, when you hear the low wet rasp in its throat and see the pale amber eyes already fixed on you."
     },
     {
       "id": "creature_tut_raider_shield",
@@ -61,7 +61,7 @@
       "xpReward": 45,
       "drachmaeReward": 12,
       "lootTableId": "lt_tut_raider",
-      "description": "A scrap-armored looter holding the front line with a dented buckler.",
+      "description": "A scavenger in scrap armour, hunched behind a dented buckler and not keen to die for old coins.",
       "resistances": [
         "slashing"
       ],
@@ -75,17 +75,17 @@
           "attackBonus": 3,
           "damage": "1d6+2",
           "damageType": "slashing",
-          "description": "Hacks over the rim of its dented buckler."
+          "description": "A hatchet chops over the rim of the buckler."
         },
         {
           "name": "Buckler Slam",
           "attackBonus": 3,
           "damage": "1d4+2",
           "damageType": "bludgeoning",
-          "description": "Drives its iron-rimmed shield forward."
+          "description": "The iron rim comes at your face."
         }
       ],
-      "appearance": "Crouched behind a heavily dented iron-rimmed buckler, this weathered scavenger wears mismatched strips of salted leather and scavenged chain. A notched hatchet rests cocked at shoulder height, and watchful eyes squint from beneath a battered wool cap."
+      "appearance": "He crouches behind a buckler that has stopped more than it was built to. Mismatched leather, a woollen cap pulled low, a notched hatchet held ready: this is a man who has been cold for a long time and has decided your pack is warmer than his."
     },
     {
       "id": "creature_tut_raider_slinger",
@@ -106,7 +106,7 @@
       "xpReward": 40,
       "drachmaeReward": 10,
       "lootTableId": "lt_tut_raider",
-      "description": "A nimble skirmisher peppering foes from the backline behind the Shield-Raider.",
+      "description": "A quick, nervous looter who keeps behind the shield and lets stones do the talking.",
       "vulnerabilities": [
         "piercing"
       ],
@@ -116,10 +116,10 @@
           "attackBonus": 3,
           "damage": "1d4+2",
           "damageType": "bludgeoning",
-          "description": "Whips a smooth river stone from the rear."
+          "description": "A river stone whips out from behind cover."
         }
       ],
-      "appearance": "Wiry and light on its feet, this hooded looter wears a patchwork tunic faded by salt spray and a bulging leather pouch of smooth river stones tied at the hip. A braided cord sling spins in a low, whistling blur beside a narrow, darting gaze."
+      "appearance": "A thin figure in a salt-faded tunic, the pouch at the hip heavy with smooth stones. The cord sling hums as it turns. Under the hood the eyes keep darting toward the cliff path, as if already planning which way to run if things go badly."
     },
     {
       "id": "creature_tut_beacon_sentinel",
@@ -140,7 +140,7 @@
       "xpReward": 95,
       "drachmaeReward": 25,
       "lootTableId": "lt_tut_sentinel",
-      "description": "An ancient bronze-and-stone guardian set atop Beacon Cliff to test every proving recruit.",
+      "description": "An old guardian of bronze and stone that the wardens set on the cliff to find out what you've learned.",
       "resistances": [
         "fire",
         "piercing"
@@ -159,17 +159,17 @@
           "attackBonus": 4,
           "damage": "1d8+2",
           "damageType": "bludgeoning",
-          "description": "Brings a heavy bronze gauntlet crashing down."
+          "description": "A bronze fist comes down like a falling gate."
         },
         {
           "name": "Cinder-Horn Flare",
           "attackBonus": 4,
           "damage": "1d6+2",
           "damageType": "fire",
-          "description": "Vents a scorching gust of beacon embers."
+          "description": "It exhales a gust of burning embers."
         }
       ],
-      "appearance": "Standing broad as a doorway, this ancient bronze-and-stone construct bears salt-green patina across heavy jointed plates and thick gauntlets. Curved brass horns crown its featureless helm, venting thin trails of orange sparks and drifting ash with each grinding step."
+      "appearance": "It stands as wide as a doorway, green with sea-weather, and when it moves you hear stone grinding on stone. Curved brass horns smoke above a face with no features at all. It has been waiting up here for a very long time, and it will not be the first to tire."
     }
   ]
 }

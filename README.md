@@ -1,25 +1,48 @@
 # Browser-RPG
 
-Offline-capable, browser-based modular tabletop RPG engine with four built-in campaigns:
-* **The Wayfarer's Proving: First Steps** (Compact guided tutorial adventure & engine introduction)
-* **The Northern Realms** (Nordic open-world highland fantasy)
-* **The Ashen Ledger: Frontier of the Toll** (Expansive original dark fantasy)
-* **What Remains of Vermin Black** (Atmospheric psychological horror & mystery)
+Offline-capable, browser-based modular tabletop RPG engine with five built-in campaigns:
+
+| Campaign | Tone | Currency |
+| --- | --- | --- |
+| **The Wayfarer's Proving: First Steps** | Warm, compact guided tutorial adventure | Coins |
+| **The Northern Realms** | Nordic open-world highland saga | Silver Crowns |
+| **The Ashen Ledger: Frontier of the Toll** | Expansive original dark fantasy of debt and ash | Silver Tallies |
+| **What Remains of Vermin Black** | Intimate psychological horror and mystery | Tokens |
+| **Too Far Past the Shore** | 1928 New England cosmic horror investigation | Dollars |
 
 ## Quick Start
-* **Play Offline**: Open `index.html` directly in any modern browser (all built-in campaign data and drawn maps are embedded).
-* **Play via Local Server**: Run `python server.py` and open `http://localhost:8000/index.html`.
-* **Run Automated Tests**: `npm test` (runs all 8 test suites and verifies embedded offline content sync).
-* **Sync Offline Bundle**: `npm run sync:embedded` after editing files under `content/`.
-* **Build Minified Release**: `npm install` (once), then `npm run build` to produce a compressed standalone copy in `dist/`.
-* **Deploy to Cloudflare**: `npm run deploy` (builds `dist/` and deploys static assets to Cloudflare Workers via `cf deploy ./dist`).
+
+* **Play offline:** open `index.html` in any modern browser. All campaign data and maps are embedded.
+* **Play through a local server:** run `python server.py` and open `http://localhost:8000/index.html`.
+* **Install build tools (once):** `npm install`
+
+## Everyday Commands
+
+| Command | What it does |
+| --- | --- |
+| `npm run sync:embedded` | Repack the offline bundle inside `index.html`. Run after editing anything under `content/`. |
+| `npm test` | Run all 10 test suites and verify the offline bundle matches `content/`. |
+| `npm run test:browser` | Real-browser smoke test (needs Playwright installed). |
+| `npm run build` | Minified standalone release in `dist/`, tested after building. |
+| `npm run build:web` | Smaller hosted release in `dist/` (no offline bundle, adds Cloudflare headers). |
+| `npm run deploy` | `build:web`, then deploy `dist/` to Cloudflare Workers Static Assets. |
 
 ## Folder Organization
-* `index.html` - Complete playable engine (UI, rules, combat, crafting, magic, world maps, and embedded offline campaign bundle).
-* `content/` - Modular campaign manifests, worlds, items, quests, dialogues, spells, and simplified drawn `map.svg` artwork.
-* `documentation/` - Architecture guides, content schema, authoring templates (`templates/`), and campaign planning notes (`planning/`).
-* `schemas/` - JSON Schema definitions for campaign manifests and content packs.
-* `scripts/` - Embedded content packer (`sync-embedded-content.js`), release minifier (`build-release.js`), and world generator scripts (`generator/`).
-* `src/` - Standalone engine modules (`engine/EventBus.js`).
-* `tests/` - Automated unit, behaviour, campaign, combat, magic, and Phase Two test suites.
-* `DEVELOPER_NOTES.md` - Chronological engineering hand-off log.
+
+* `index.html` - the complete game engine (UI, rules, combat, crafting, magic, maps and the embedded offline bundle).
+* `content/` - campaign manifests, world data and `map.svg` artwork. **Edit text here**, then run `npm run sync:embedded`.
+* `tests/` - unit, behaviour, campaign, combat, magic and browser tests.
+* `scripts/` - bundle packer (`sync-embedded-content.js`) and release minifier (`build-release.js`).
+* `scripts/generator/` - one-time world generators. **Re-running them overwrites hand-edited content and text.**
+* `documentation/` - architecture, content schema, authoring templates (`templates/`) and campaign planning (`planning/`).
+* `schemas/` - JSON Schemas for campaign manifests and content packs.
+* `src/` - standalone `EventBus.js` module. The game does not load it; engine events are handled inside `index.html`.
+* `DEVELOPER_NOTES.md` - chronological engineering hand-off log, newest first.
+
+## Writing Conventions
+
+* Keep every ID unchanged: saves and quests depend on them.
+* Do not use Unicode em or en dashes in content.
+* Location, creature and character `appearance` text must be at least 160 characters.
+* Match each campaign's voice (see the tone column above).
+* Mortar ingredient names can be set per campaign with `minigames.mortar.herbs` in `campaign.json`.

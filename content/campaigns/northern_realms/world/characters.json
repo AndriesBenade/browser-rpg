@@ -8,7 +8,7 @@
       "factionId": "faction_nr_frostpeak_watch",
       "isGuard": true,
       "dialogueId": "dlg_nr_gate_captain_tor",
-      "description": "A battle-scarred veteran with a graying beard, wearing heavy iron ringmail and leaning on an ash spear.",
+      "description": "A battle-worn veteran leaning on an ash spear, who has stood this gate through more winters than he cares to count and buried friends from most of them.",
       "vitals": {
         "health": 32,
         "maxHealth": 32,
@@ -40,7 +40,7 @@
       "locationId": "loc_nr_valenfrost_hall",
       "factionId": "faction_nr_frostpeak_watch",
       "dialogueId": "dlg_nr_jarl_sigurd",
-      "description": "A tall, imposing ruler draped in snowy wolf pelts, seated upon the carved throne of High King Valen.",
+      "description": "The ruler of Valenfrost, wrapped in snowy wolf pelts on High King Valen's carved throne, carrying a whole hold's fear without letting it show.",
       "vitals": {
         "health": 45,
         "maxHealth": 45,
@@ -71,7 +71,7 @@
       "locationId": "loc_nr_valenfrost_hall",
       "factionId": "faction_nr_iron_covenant",
       "dialogueId": "dlg_nr_skald_einar",
-      "description": "A charismatic poet with silver rings woven through his braided hair, carrying a pine harp.",
+      "description": "A poet with silver rings in his braids and a pine harp on his knee, who knows which songs are true and which are only kind.",
       "vitals": {
         "health": 22,
         "maxHealth": 22,
@@ -102,7 +102,7 @@
       "factionId": "faction_nr_frostpeak_watch",
       "isMerchant": true,
       "dialogueId": "dlg_nr_merchant_astrid",
-      "description": "A shrewd merchant in thick woolens, surrounded by barrels of salted fish, iron ingots, and travel kits.",
+      "description": "A shrewd trader walled in by barrels of salt fish and iron, who counts every coin twice because she has known what it is to have none.",
       "vitals": {
         "health": 20,
         "maxHealth": 20,
@@ -201,7 +201,7 @@
       "factionId": "faction_nr_frostpeak_watch",
       "isMerchant": true,
       "dialogueId": "dlg_nr_smith_bjorn",
-      "description": "A burly, soot-streaked smith whose muscular arms bear burn scars from decades at the anvil.",
+      "description": "A burly, soot-streaked smith with old burns up both arms, who talks to his steel more gently than to most people.",
       "vitals": {
         "health": 36,
         "maxHealth": 36,
@@ -260,7 +260,7 @@
       "locationId": "loc_nr_valenfrost_barracks",
       "factionId": "faction_nr_iron_covenant",
       "dialogueId": "dlg_nr_veteran_karl",
-      "description": "A veteran warrior instructor capable of joining the player as a mercenary companion.",
+      "description": "A veteran shield-master of few words and heavy blows, who will march beside you if you can earn it.",
       "vitals": {
         "health": 40,
         "maxHealth": 40,
@@ -286,7 +286,7 @@
         "joinText": "My battleaxe is yours, friend. Let us give the barrow beasts a taste of northern steel.",
         "perksText": "+2 Armour Class while traveling with Karl; shield-block support in melee combat.",
         "perks": {
-          "combatBonus": 1
+          "ac": 2
         }
       },
       "drachmae": 25,
@@ -300,7 +300,7 @@
       "factionId": "faction_nr_frostpeak_watch",
       "isMerchant": true,
       "dialogueId": "dlg_nr_trapper_ulf",
-      "description": "A lean tracker cloaked in white wolf pelts with keen amber eyes and a strung recurve bow.",
+      "description": "A lean tracker in white wolf pelts with amber eyes and a strung bow, who reads the snow like other people read faces.",
       "vitals": {
         "health": 28,
         "maxHealth": 28,
@@ -349,7 +349,7 @@
       "locationId": "loc_nr_mistglen_docks",
       "factionId": "faction_nr_whispering_cabal",
       "dialogueId": "dlg_nr_boatman_hagan",
-      "description": "A quiet, weathered boatman who poles flat-bottomed skiffs through the mist-shrouded canals.",
+      "description": "A quiet, weathered boatman who poles the misty canals and has pulled more than one drowned stranger out of them.",
       "vitals": {
         "health": 24,
         "maxHealth": 24,
@@ -378,7 +378,7 @@
       "factionId": "faction_nr_whispering_cabal",
       "isMerchant": true,
       "dialogueId": "dlg_nr_innkeeper_mira",
-      "description": "A shrewd innkeeper who hears every rumor carried down the canals and sells strong fen ale.",
+      "description": "A sharp-eyed innkeeper who hears every secret that floats down the canals, and keeps far more than she sells.",
       "vitals": {
         "health": 20,
         "maxHealth": 20,
@@ -425,7 +425,7 @@
       "locationId": "loc_nr_cabal_cistern",
       "factionId": "faction_nr_whispering_cabal",
       "dialogueId": "dlg_nr_cabal_leader_valeria",
-      "description": "A poised rogue in midnight-blue velvet and supple leather, twirling a polished stiletto.",
+      "description": "A poised rogue in midnight velvet, spinning a polished stiletto and smiling as though she already knows how this ends.",
       "vitals": {
         "health": 34,
         "maxHealth": 34,
@@ -456,7 +456,7 @@
       "locationId": "loc_nr_bandit_redoubt",
       "factionId": "faction_nr_fen_bandits",
       "dialogueId": "dlg_nr_bandit_captain_malik",
-      "description": "A hulking deserter in dented ringmail with cold dead eyes, wielding a barbed broadsword.",
+      "description": "A hulking deserter in dented mail with a barbed broadsword, who stopped believing in anything the day he walked away.",
       "vitals": {
         "health": 42,
         "maxHealth": 42,
@@ -490,7 +490,7 @@
       "factionId": "faction_nr_whispering_cabal",
       "isMerchant": true,
       "dialogueId": "dlg_nr_bog_witch_morrigan",
-      "description": "An ancient crone wrapped in crow feathers whose milky blind eyes see through the thickest mists.",
+      "description": "An ancient crone wrapped in crow feathers, whose milk-white eyes see further through the fog than yours ever will.",
       "vitals": {
         "health": 26,
         "maxHealth": 26,
@@ -543,7 +543,7 @@
       "factionId": "faction_nr_silver_kin",
       "isGuard": true,
       "dialogueId": "dlg_nr_dwarf_warden_durn",
-      "description": "A broad-shouldered dwarf in burnished scale armor clutching a heavy silver-crested tower shield.",
+      "description": "A broad dwarf in burnished scale, planted behind a silver-crested shield like a part of the mountain itself.",
       "vitals": {
         "health": 40,
         "maxHealth": 40,
@@ -573,7 +573,7 @@
       "locationId": "loc_nr_grimstone_delve",
       "factionId": "faction_nr_silver_kin",
       "dialogueId": "dlg_nr_dwarf_overseer_thrain",
-      "description": "A gruff mining engineer checking ore manifests with a soot-stained parchment and copper calipers.",
+      "description": "A gruff mine engineer with soot on his parchments, who knows the name of every man still working below.",
       "vitals": {
         "health": 34,
         "maxHealth": 34,
@@ -603,7 +603,7 @@
       "factionId": "faction_nr_silver_kin",
       "isMerchant": true,
       "dialogueId": "dlg_nr_blackforge_master_helga",
-      "description": "A legendary dwarf smith whose silver beard is bound with gold clasps, standing over roaring magma hearths.",
+      "description": "A legendary dwarf smith with gold clasps in her silver beard, standing over the magma hearth her mothers kept before her.",
       "vitals": {
         "health": 42,
         "maxHealth": 42,
@@ -666,7 +666,7 @@
       "locationId": "loc_nr_spire_frostmere",
       "factionId": "faction_nr_circle_of_winter",
       "dialogueId": "dlg_nr_archmage_kallan",
-      "description": "An austere elven mage draped in silver and ermine robes, his staff topped with a pulsing sapphire.",
+      "description": "An austere elven magister in silver and ermine, who has watched human kingdoms rise and crumble and learned to speak softly about both.",
       "vitals": {
         "health": 38,
         "maxHealth": 38,
@@ -698,7 +698,7 @@
       "factionId": "faction_nr_circle_of_winter",
       "isMerchant": true,
       "dialogueId": "dlg_nr_librarian_freya",
-      "description": "A scholarly archivist surrounded by ancient dragon scrolls and frozen star charts.",
+      "description": "A scholar among dragon scrolls and frozen star charts, so glad of a living visitor that she forgets to hide it.",
       "vitals": {
         "health": 22,
         "maxHealth": 22,

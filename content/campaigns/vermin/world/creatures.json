@@ -17,7 +17,7 @@
       ],
       "fearless": true,
       "alertness": 12,
-      "description": "Coarse stained cloth suspended in mid-air at human height with nobody standing beneath it. It exudes a toxic emission that causes blurred vision and a sinking feeling underfoot.",
+      "description": "Coarse stained cloth hanging at the height of a face, with nothing under it. Its sour breath blurs your sight and makes the floor feel soft.",
       "actions": [
         {
           "name": "Toxic Emanation",
@@ -80,7 +80,7 @@
       },
       "armorClass": 14,
       "alertness": 14,
-      "description": "A dark humanoid silhouette that sprints from behind doorways at breakneck speed, colliding violently before vanishing into unlit corners.",
+      "description": "A dark shape that bursts from behind doorways, collides hard and is gone before you can turn your head.",
       "actions": [
         {
           "name": "Sudden Lunge",
@@ -140,7 +140,7 @@
         "poisoned"
       ],
       "alertness": 10,
-      "description": "A dense cloud of swirling dust and fire embers hovering in the hallway, accompanied by an eerie tune that refuses to lose tempo.",
+      "description": "A churning cloud of ash and sparks that hums a little tune, off key, and never once misses the beat.",
       "actions": [
         {
           "name": "Ash Burst",

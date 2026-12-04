@@ -3787,6 +3787,58 @@ const plain = (v) => JSON.parse(JSON.stringify(v));
     assert.strictEqual(goodReport.errors.length, 0, 'Validator passes when required item is obtainable upstream: ' + goodReport.errors.join('; '));
   });
 
+  await test('Content fields: feature descriptions, feature and companion skill bonuses, creation health perks', async () => {
+    const env = createSandbox();
+    const engine = await bootEngine(env);
+    await startCampaign(env, engine, 'campaign_beyond_shore');
+    const p = engine.state.player;
+    const cls = engine.getCampaignClasses().find(c => (c.classFeatures || []).some(f => f.effect && f.effect.skillBonus && (f.level || 1) === 1));
+    p.class = cls.id; p.level = 1;
+    const feature = cls.classFeatures.find(f => f.effect && f.effect.skillBonus && (f.level || 1) === 1);
+    assert.ok(engine.getUnlockedClassFeatures().every(f => f.desc), 'every unlocked feature has display text');
+    const [skill, bonus] = Object.entries(feature.effect.skillBonus)[0];
+    assert.ok(engine.getFeatureCheckBonus(skill, 'wisdom') >= bonus, 'feature skillBonus applies to checks');
+    const before = engine.getFeatureCheckBonus('medicine', 'wisdom');
+    engine.state.worldState.companions = [{ id: 'npc_bs_comp_nora', joinedAtMinutes: 0 }];
+    assert.strictEqual(engine.getFeatureCheckBonus('medicine', 'wisdom'), before + 2, 'companion skillBonus applies');
+    await startCampaign(env, engine, 'campaign_northern_realms', { trait: 'trait_nr_iron_blood' });
+    const hero = engine.state.player;
+    assert.strictEqual(hero.vitals.maxHealth, 20 + engine.getModifier(hero.attributes.endurance) * 2 + 5, '+5 Maximum Health trait is kept');
+  });
+
+  await test('Content fields: minigame actions, search text, arrival narration, weather states and mastery rules', async () => {
+    const env = createSandbox();
+    const engine = await bootEngine(env);
+    await startCampaign(env, engine, 'campaign_tutorial');
+    assert.strictEqual(engine.resolveActionHandlerType({ minigame: 'forge' }), 'minigame');
+    await startCampaign(env, engine, 'campaign_beyond_shore');
+    assert.deepStrictEqual(Object.keys(engine.getWeatherDefs()), ['clear', 'fog', 'rain', 'storm']);
+    assert.strictEqual(engine.getWeatherDefs().fog.ambush, 2);
+    assert.strictEqual(engine.getD20Rules().rt.threshold, 10);
+    assert.strictEqual(engine.getD20Rules().rt.minimum, 7);
+    const lines = [];
+    engine.logTranscript = (speaker, text) => lines.push(text);
+    const loc = { id: 'loc_probe', narrative: { overview: 'A', firstVisit: 'B', subsequentVisit: 'C' } };
+    engine.narrateArrival(loc);
+    engine.narrateArrival(loc);
+    assert.deepStrictEqual(lines, ['A', 'B', 'C']);
+  });
+
+  await test('Content fields: essential characters, death beats, deity favour, hero names and lock reasons', async () => {
+    const env = createSandbox();
+    const engine = await bootEngine(env);
+    await startCampaign(env, engine, 'campaign_vermin');
+    const blocked = engine.engageNpc('npc_vb_the_witness');
+    assert.ok(blocked && blocked.blocked, 'essential characters cannot be attacked');
+    engine.handleNpcDeath('npc_vb_the_father');
+    assert.strictEqual(engine.state.worldState.flags.father_echo_dismissed, true);
+    await startCampaign(env, engine, 'campaign_northern_realms');
+    const before = engine.getPiety('deity_skadi_the_frostmaiden');
+    engine.applyActionOutcome({ modifyPiety: { deity: 'skadi', amount: 2 } });
+    assert.strictEqual(engine.getPiety('deity_skadi_the_frostmaiden'), before + 2);
+    assert.strictEqual(engine.cleanHeroName('<img src=x onerror=alert(1)>Ada'), 'img src=x onerror=alert(1)Ada');
+  });
+
   // ---------------------------------------------------------------------------
   const failed = results.filter(r => !r.ok);
   console.log('\n=================================================================');

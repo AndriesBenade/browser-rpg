@@ -8,7 +8,7 @@
       "disposition": -10,
       "faction": "faction_vb_the_echoes",
       "dialogueTreeId": "dialogue_vb_the_witness",
-      "description": "A hooded figure standing motionlessly in the corner of the two-door antechamber, pointing toward the blood-red Roman numerals on the wall.",
+      "description": "A hooded figure standing motionless in the corner of the two-door room, pointing at the red numerals as though you owe them an explanation.",
       "attributes": {
         "strength": 8,
         "agility": 10,
@@ -28,7 +28,7 @@
       "disposition": -40,
       "faction": "faction_vb_the_remembered",
       "dialogueTreeId": "dialogue_vb_the_father",
-      "description": "A disheveled man clutching a crumpled dispatch notice. He pacing restlessly in the clinic lobby, desperately repeating that his booked ride never arrived.",
+      "description": "A dishevelled man clutching a crumpled dispatch notice, pacing the clinic lobby and saying over and over that his car never came.",
       "attributes": {
         "strength": 11,
         "agility": 10,
@@ -50,7 +50,7 @@
         },
         "addJournalChronicle": {
           "title": "The Father's Dissolution",
-          "text": "The distressed father vanished into cold mist, still clutching the phantom dispatch notice."
+          "text": "The frantic father dissolves into cold mist, still holding a dispatch notice that will never be answered."
         }
       },
       "appearance": "Sweat sheen clings to the pale brow of a gaunt man in a rumpled, ill-fitting overcoat whose collar stands crookedly turned up. He paces tight, frantic loops over the clinic tile, knuckles white around a crushed paper dispatch notice while his bloodshot eyes flick endlessly toward the door."
@@ -63,7 +63,7 @@
       "disposition": 0,
       "faction": "faction_vb_the_architecture",
       "dialogueTreeId": "dialogue_vb_the_archivist",
-      "description": "A seated bureaucratic silhouette whose spectacles reflect shifting fluorescent lights. It methodically files patient commitments into iron drawers.",
+      "description": "A seated, drab figure whose spectacles catch the buzzing light, filing people away into iron drawers one stamp at a time.",
       "attributes": {
         "strength": 10,
         "agility": 10,
@@ -83,7 +83,7 @@
       "disposition": -20,
       "faction": "faction_vb_the_remembered",
       "dialogueTreeId": "dialogue_vb_the_girl",
-      "description": "A pale, translucent young woman standing at the edge of the abyss, weeping softly into her hands.",
+      "description": "A pale, faint young woman at the edge of the drop, crying into her hands without any hope of being heard.",
       "attributes": {
         "strength": 6,
         "agility": 10,
@@ -103,7 +103,7 @@
       "disposition": -15,
       "faction": "faction_vb_the_remembered",
       "dialogueTreeId": "dialogue_vb_the_intern",
-      "description": "A young clinical orderly standing rigidly at attention beside the examination doors, awaiting Vermin's bell chime with blank obedience.",
+      "description": "A young orderly standing rigid beside the examination doors, waiting for your bell with a face scrubbed completely empty.",
       "attributes": {
         "strength": 14,
         "agility": 11,
@@ -123,7 +123,7 @@
       "disposition": -5,
       "faction": "faction_vb_the_remembered",
       "dialogueTreeId": "dialogue_vb_receptionist",
-      "description": "A weary receptionist seated behind a glass intake partition, sorting complaints about confusing business signs and missed appointments.",
+      "description": "A tired receptionist behind a glass partition, sorting complaints about a confusing sign and missed appointments, and smiling at none of them.",
       "attributes": {
         "strength": 9,
         "agility": 10,

@@ -38,15 +38,15 @@
           "id": "act_tut_spar_post",
           "label": "Practice Stance at Sparring Post",
           "category": "interact",
-          "description": "Test your timing in the Courtyard Sparring Brace minigame.",
+          "description": "Square up to the post and learn to keep your feet when something hits you.",
           "minigame": "shield_clash"
         }
       ],
       "hiddenSpots": [],
       "narrative": {
-        "overview": "Flagstones worn smooth by generations of travelers ring a warm stone hearth. Warden Halrik oversees recruits beneath the emerald-and-gold banner while Quartermaster Sera tends the supply awning."
+        "overview": "Warm light, worn flagstones, the smell of broth: the courtyard hearth is where every proving starts and where it forgives you for stumbling. Warden Halrik watches from beneath the green-and-gold banner while Quartermaster Sera ties down her awning against the wind."
       },
-      "appearance": "Broad flagstones worn glassy by booted feet circle a low stone hearth that sends pine smoke curling into the salt breeze. Overhead, emerald-and-gold Wayfarer banners snap from iron brackets while warm oil lanterns sway above canvas supply awnings and scarred wooden sparring posts."
+      "appearance": "Flagstones polished by generations of nervous boots ring a low stone hearth, and pine smoke leans away on the salt breeze. Green-and-gold banners crack overhead, lanterns swing above canvas awnings, and the sparring posts are so scarred they look soft."
     },
     {
       "id": "loc_tut_forge_terrace",
@@ -81,14 +81,14 @@
           "id": "act_tut_forge_practice",
           "label": "Work the Ember Terrace Anvil",
           "category": "interact",
-          "description": "Practice hammer timing at the forge anvil minigame.",
+          "description": "Take up the hammer and find the rhythm of the anvil.",
           "minigame": "forge"
         },
         {
           "id": "act_tut_mortar_herb",
           "category": "Optional Practice",
           "title": "Compound Remedies at Herbal Rack",
-          "desc": "Practice balancing Sunleaf and ember-sap in the Wayfarer Mortar minigame.",
+          "desc": "Grind sunleaf and ember-sap until they become something that heals.",
           "badge": "Minigame",
           "type": "secondary-action",
           "handlerType": "minigame",
@@ -97,9 +97,9 @@
       ],
       "hiddenSpots": [],
       "narrative": {
-        "overview": "Open-air stone anvils, herbal drying racks, and brass caliper benches overlook the sea. Artisan Brann keeps the crucible embers glowing for recruits learning crafting and field combinations."
+        "overview": "Heat rolls off the open forges while the sea wind tries to steal it. Herb racks creak, brass calipers shine on the benches, and Artisan Brann looks up, delighted, as though you are exactly the visitor he was hoping for."
       },
-      "appearance": "Set on a windswept shelf above the surf, open-air stone anvils and glowing coal hearths radiate dry heat against the coastal chill. Bundles of sunleaf sway from timber drying racks beside benches lined with brass calipers, oil-stained hammers, and iron crucibles humming over banked embers."
+      "appearance": "A windswept shelf above the surf, alive with coal glow and hammer-ring. Bundles of sunleaf sway from timber racks, benches hold calipers and oil-dark hammers, and squat iron crucibles mutter over banked embers while spray tastes of salt on your lips."
     },
     {
       "id": "loc_tut_whisper_grove",
@@ -129,14 +129,14 @@
           "id": "act_tut_shrine_cast",
           "label": "Cast Travel-Lots at Wayfarer Shrine",
           "category": "shrine",
-          "description": "Make a small gesture at the shrine to try the Wayfarer Bone-Cast minigame.",
+          "description": "Shake the lots at the shrine, the way travelers have before every long road.",
           "minigame": "astragaloi"
         },
         {
           "id": "act_tut_forage_grove",
           "label": "Stalk & Forage Sunleaf Trail",
           "category": "explore",
-          "description": "Move quietly along the pine creek to gather herbs via the stalking minigame.",
+          "description": "Hold your breath, wait for the wind, and creep along the creek to gather herbs.",
           "minigame": "stalk"
         }
       ],
@@ -145,7 +145,7 @@
           "id": "hs_tut_warden_signet",
           "name": "Hollow Cedar Root Cache",
           "dc": 10,
-          "text": "Tucked inside a dry cedar root hollow wrapped in oiled canvas lies the Signet of the First Warden!",
+          "text": "Deep in a hollow cedar root, wrapped in oiled canvas against decades of rain, lies a signet ring. Someone hid it here hoping it would be found by someone who looked carefully. That was you: the Signet of the First Warden.",
           "outcome": {
             "giveItem": "item_tut_first_warden_signet",
             "awardXP": 35
@@ -153,9 +153,9 @@
         }
       ],
       "narrative": {
-        "overview": "Tall coastal pines sway above a mossy stream and a lantern-carved roadside shrine. Sunleaf grows thick along the creek banks, though wolf tracks wind through the bracken."
+        "overview": "Pines close overhead and the courtyard noise falls away. A creek chatters past a little lantern-carved shrine, sunleaf grows thick along the banks, and in the soft mud, fresher than you would like, are the tracks of a wolf."
       },
-      "appearance": "Tall coastal pines lean inward over a mossy creek, their needles sighing steadily in the sea wind as dappled sunlight shifts across wet ferns. Beside a worn trail stands a lantern-carved stone shrine crusted with lichen, while fresh paw prints thread quietly through the damp bracken."
+      "appearance": "Tall coastal pines lean over a mossy creek, sighing with the sea wind while light slides across wet ferns. A lichen-crusted stone shrine, carved with a lantern, waits beside the trail, and fresh paw prints cross the mud, very quiet and very close."
     },
     {
       "id": "loc_tut_watch_ruins",
@@ -190,7 +190,7 @@
           "id": "act_tut_inspect_arch",
           "label": "Examine the Rune-Carved Archway",
           "category": "explore",
-          "description": "Inspect the ancient inscription to solve the Watchtower riddle.",
+          "description": "Read the old runes and answer what the stone is asking.",
           "conditions": [
             {
               "type": "flag",
@@ -204,7 +204,7 @@
           "id": "act_tut_glyph_ruins",
           "category": "Optional Practice",
           "title": "Echo the Watchtower Runes",
-          "desc": "Match the sequence of ancient Wayfarer runes to salvage resonant crafting catalysts.",
+          "desc": "Watch the runes light, then give them back in order.",
           "badge": "Minigame",
           "type": "secondary-action",
           "handlerType": "minigame",
@@ -216,7 +216,7 @@
           "id": "hs_tut_ruin_pouch",
           "name": "Loose Masonry Niche",
           "dc": 11,
-          "text": "Behind a loose keystone you find a pouch of fresh Sunleaf and Ember Resin.",
+          "text": "A keystone shifts under your fingers. Behind it, dry and safe, someone once tucked away a pouch of sunleaf and ember resin and never came back for it.",
           "outcome": {
             "giveItem": "mat_tut_ember_resin",
             "awardXP": 20
@@ -224,9 +224,9 @@
         }
       ],
       "narrative": {
-        "overview": "Weathered grey stone walls frame a broken watchtower overlooking the eastern reefs. A rune-carved archway stands intact beside an ironbound chest, while scavengers lurk among the rubble."
+        "overview": "The broken tower stares out over the reefs. Its rune-carved archway still stands, an ironbound chest still waits, and somewhere among the fallen stones, someone is trying very hard not to be heard."
       },
-      "appearance": "Salt-pitted grey walls rise jaggedly above the eastern reefs, framing a roofless tower where wind whistles through arrow slits and tumbled masonry. Near a weathered archway etched with old Wayfarer markings, tufts of sea grass push between cracked stones and shadows pool behind broken columns."
+      "appearance": "Salt-pitted walls rise ragged above the eastern reefs, and the wind moans through arrow slits in a tower that has lost its roof. Sea grass pushes between cracked stones by an old carved archway, and the shadows behind the fallen columns do not all look empty."
     },
     {
       "id": "loc_tut_beacon_cliff",
@@ -256,7 +256,7 @@
           "id": "act_tut_light_beacon",
           "label": "Ignite the Wayfarer Beacon",
           "category": "interact",
-          "description": "Strike the Consecrated Beacon Flint to kindle the great coastal brazier.",
+          "description": "Strike the consecrated flint and wake the great brazier.",
           "conditions": [
             {
               "type": "flag",
@@ -276,7 +276,7 @@
             "awardXP": 75,
             "transcript": {
               "speaker": "Wayfarer Beacon",
-              "text": "Bright emerald-gold fire roars upward from the cliff brazier, visible across the entire Proving Isle! Return to Warden Halrik in the Courtyard to claim your Charter.",
+              "text": "The flame leaps up green and gold, roaring, and for the first time in a long while the whole of Proving Isle can see it. Somewhere below, someone cheers. Go back to Halrik in the courtyard and claim your charter.",
               "style": "entry-discovery"
             }
           }
@@ -285,7 +285,7 @@
           "id": "act_tut_pendulum_beacon",
           "category": "Optional Practice",
           "title": "Calibrate the Coastal Beacon Lens",
-          "desc": "Tune the bronze pendulum mirrors to earn crafting materials and sharp focus.",
+          "desc": "Ease the bronze mirrors into place until the beam runs true.",
           "badge": "Minigame",
           "type": "secondary-action",
           "handlerType": "minigame",
@@ -294,9 +294,9 @@
       ],
       "hiddenSpots": [],
       "narrative": {
-        "overview": "Sea wind whips across a flat limestone promontory where a great iron signal brazier overlooks the Wayfarer Sea. Lighting this beacon marks the final step of every recruit's proving."
+        "overview": "Nothing but wind, white spray and the iron brazier at the edge of the world. Every Wayfarer who ever left this island stood on this spot and lit this fire. Today it is your turn."
       },
-      "appearance": "White spray drifts up the sheer edge of a flat limestone promontory where steady sea gales flatten the coastal grass. At the brink rises a massive riveted iron brazier flanked by angled bronze mirror mounts, looking out over the slate-blue swells of the Wayfarer Sea."
+      "appearance": "The limestone headland ends in a sheer drop where gales press the grass flat and spray drifts up from the swell. A great riveted iron brazier waits at the brink between angled bronze mirrors, facing a slate-blue sea that goes on further than you can believe."
     }
   ]
 }

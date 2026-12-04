@@ -8,6 +8,33 @@
 
 ## 📜 Chronological AI & Developer Hand-Off Log
 
+### Session 72 - 2026-12-04 (Review & Cloudflare Production Publish of Session 71)
+* **Collaborator / Model**: User & Antigravity
+* **Review & Verification**:
+  * Audited all Session 71 changes across `index.html`, `scripts/build-release.js`, `tests/behaviour_tests.js`, `README.md`, and all 5 campaigns' world JSON files: confirmed zero regressions, zero Unicode em dashes, uniform CRLF on `index.html`, all 302 `appearance` hover paragraphs preserved, and the Cloudflare Web Analytics beacon intact in hosted `--web` builds.
+  * Passed all **10 source test suites** + embedded sync (`136` files) via `npm test`, passed all **9 minified dist suites** (`npm run build`), and published live to Cloudflare Workers (`https://browser-rpg.forfriends-abrm.workers.dev`).
+
+### Session 71 - 2026-12-04 (Bug Review, Player-Facing Text Pass, Cleanup)
+* **Collaborator / Model**: User & Claude
+* **Content-field bugs fixed in `index.html`** (authored data the engine silently ignored): class feature aliases (`desc`, `rangedAttack`), feature and companion `skillBonus`, `action.minigame`, `failOutcome`, hidden-spot `text`, arrival narration (`visitedLocations`, handled by `migrateState`), `weather.states`, `d20Rules.reliableTalentMin`/`masteryRank`, `survival.hoursPerHunger`, deity `key` aliases and piety, morale restore, `isEssential` NPCs, NPC `onDeath` flags and chronicle, crafting `baseAcBonus`, NPC `moralPreference` objects, `unpickableReason`, creation `maxHealth`/`maxStamina` perks, creature coin floor.
+* **Other fixes**: hardcoded drachmae/Greek wording no longer appears in non-Greek campaigns (rewards, rest and sanctuary text, minigames, feats, critical results, NPC death, character screens); hero name cleanup; dialogue XP keys and quoting; locked dialogue standing label.
+* **Content data fixes**: Northern Realms Karl perks; NR and Vermin deity keys; Tutorial Pippin companion data and silver trait; Ashen Orla merchant stock; Beyond Shore time-of-day keys; Beyond Shore Prof. Hale continuity (intro said "Nathaniel", found drowned; the rest of the story has Gordon Hale, vanished and alive) and start month 11 to match its November text; Vermin trait perk text.
+* **Text pass**: all five campaigns reviewed. Flat, mechanical or repeated descriptions rewritten in each campaign's voice; text that was already strong was left. Vermin Black's graphic passages were deliberately not changed. IDs, names, clues, answers and mechanics are unchanged.
+* **New content option**: `minigames.mortar.herbs` renames the mortar ingredients per campaign.
+* **Cleanup**: unused CSS rules and three unused methods removed; README rewritten (five campaigns, ten suites, writing conventions).
+* **Tests**: three "Content fields" tests added to `tests/behaviour_tests.js`. All 10 suites, the sync check, the browser smoke test (source and `--web` build) and the standalone `build --check` pass.
+* **Known, not changed**: material `statModifiers`, `requiredMaterialCategories`, lantern `lightSource` and background `dialoguePerk` are authored but not implemented; `src/engine/EventBus.js` is not loaded by the game; `scripts/generator/` would overwrite edited text if rerun; `behaviour_tests.js` is killed (out of memory) when run against a `--web` build, before and after this session. Not deployed, not committed.
+
+### Session 70 - 2026-12-03 (Cloudflare Web Analytics Unique Visitor & Pageview Tracking)
+* **Collaborator / Model**: User & Antigravity
+* **Cloudflare Web Analytics (RUM) Site**:
+  * Created privacy-first, cookieless Cloudflare Web Analytics site for `browser-rpg.forfriends-abrm.workers.dev` (`site_tag`: `97b2c6d2a4034154a5d91a3aa8833306`, `site_token`: `fb4dd33975454a5c9d1150fd59f69570`).
+* **Build Pipeline (`scripts/build-release.js`)**:
+  * Injected Cloudflare's official `<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"..."}'></script>` before `</body>` **only in hosted `--web` builds** (`npm run build:web` / `npm run deploy`), configurable via `CF_WEB_ANALYTICS_TOKEN`.
+  * Source `index.html` and standalone offline builds (`npm run build`) remain 100% free of external network calls.
+* **Verification & Live Deploy**:
+  * Verified standalone `npm run build` omits the beacon and passes all 9 minified dist suites, verified `npm run deploy` injects the beacon cleanly into the hosted build and deployed live to `https://browser-rpg.forfriends-abrm.workers.dev`, and verified the live HTML serves the beacon tag cleanly.
+
 ### Session 69 - 2026-12-03 (Companion Dialogue Bug: Clara Could Not Take the Marsh Ledger)
 * **Collaborator / Model**: User & Antigravity (diagnosed from real player save `rpg_save_beyond_shore_Rocco (3).json`)
 * **Root Cause**: `getNpcsAt()` correctly hides recruited companions from a location's NPC list, but the Speak with action was only generated from that list. A recruited companion therefore had no way to be talked to, so `dlg_bs_comp_clara` turn-in `turnin_press` (`quest_bs_side_06_press_story`) was unreachable once Clara joined the party.

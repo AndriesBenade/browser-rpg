@@ -23,8 +23,8 @@
         }
       ],
       "narrative": {
-        "subsequentVisit": "The room is bare, cold, and quiet. Whenever the lights pop and reality resets, you find yourself standing precisely where you first woke.",
-        "overview": "You wake upon a bare floor in an empty room with a single closed door. On the floor lies a single document. You pick it up. It is an identity document with your own photograph: Vermin Black."
+        "subsequentVisit": "The room is bare, cold and quiet. Every time the lights pop and the world resets, your cheek is on the same floorboard, as if it has been keeping your place.",
+        "overview": "You wake on a bare floor in an empty room with one closed door. Your mouth tastes of pennies. There is a single document beside your hand. You pick it up before you decide to. It is an identity card with your own photograph, and under it, a name: Vermin Black."
       },
       "presentItems": [
         "item_vb_identity_document"
@@ -69,7 +69,7 @@
             "success": {
               "transcript": {
                 "speaker": "Discovery",
-                "text": "Name: Vermin Black. The signature and face match without contradiction. You are yourself.",
+                "text": "Name: Vermin Black. The signature is yours. The face is yours. Nothing contradicts anything. You are yourself, and that should be a relief.",
                 "style": "entry-discovery"
               },
               "setFlags": {
@@ -86,7 +86,7 @@
             "failure": {
               "transcript": {
                 "speaker": "Thought",
-                "text": "The letters blur momentarily, but the photograph is unmistakably your own.",
+                "text": "The letters swim for a moment, but the photograph does not. It is you, looking straight out, waiting for you to agree.",
                 "style": "entry-prose"
               },
               "setFlags": {
@@ -115,7 +115,7 @@
           "outcome": {
             "transcript": {
               "speaker": "Ending I - Lucid Awakening",
-              "text": "The black alloy key turns without resistance. Beyond the waking door there is no whirring projector, no coarse rag, and no painted numeral - only cold, unforgiving morning daylight and the sound of a distant siren. You step across the threshold knowing exactly who Vermin Black is, and for the first time, the lights do not pop.",
+              "text": "The black key turns without resisting, as though it has been waiting for you to stop fighting it. Past the door there is no projector, no rag, no painted numeral. Only cold, unforgiving morning light, and far off, a siren. You step across the threshold knowing exactly who Vermin Black is, every name of it, and for the first time the lights do not pop.",
               "style": "entry-discovery"
             },
             "setFlags": {
@@ -230,8 +230,8 @@
         }
       ],
       "narrative": {
-        "subsequentVisit": "The hum of the projector motor reverberates against the bare plaster walls. Shadows stretch across the floor.",
-        "overview": "The room is dark. An old silent film projector sits on a table in the center, whirring softly without projecting an image. On the floor beside the tripod rests a lit brass lantern."
+        "subsequentVisit": "The projector motor hums against the bare plaster. The shadows stretch a little further than the lamp should allow.",
+        "overview": "The room is dark. An old film projector sits on a table, whirring softly and showing nothing at all. Beside its legs a brass lantern burns, lit by someone who expected you."
       },
       "presentItems": [
         "item_vb_lantern"
@@ -266,7 +266,7 @@
             "success": {
               "transcript": {
                 "speaker": "Discovery",
-                "text": "The projector has no film loaded, yet its shutter clicks continuously at 24 frames per second.",
+                "text": "There is no film loaded, yet the shutter keeps clicking, twenty-four frames a second. It is counting something.",
                 "style": "entry-discovery"
               },
               "setFlags": {
@@ -277,7 +277,7 @@
             "failure": {
               "transcript": {
                 "speaker": "Observation",
-                "text": "The shutter clicks rhythmically in the dark.",
+                "text": "The shutter clicks in the dark. You find yourself breathing in time with it.",
                 "style": "entry-prose"
               },
               "setFlags": {
@@ -299,7 +299,7 @@
           "outcome": {
             "transcript": {
               "speaker": "Case File #000",
-              "text": "The celluloid catches with a sharp click. Grainy frames flicker across the plaster: your own gloved hand drafting floorplans of an empty waking room, a chairless table, and a green armchair. Beside the lens rests a cold black alloy ring.",
+              "text": "The celluloid catches with a snap. Grainy light crawls across the plaster: your own gloved hand, drawing floor plans. An empty waking room. A table with no chairs. A green armchair. You watch yourself pause, think, and add another door. Beside the lens lies a cold ring of black metal.",
               "style": "entry-discovery"
             },
             "setFlags": {
@@ -378,8 +378,8 @@
         }
       ],
       "narrative": {
-        "subsequentVisit": "The air here remains heavy and chilled. The outline of a newly revealed door stands clearly against the wall.",
-        "overview": "A cold draft carries a sickly sweet, toxic emission. In the center of the passage, a coarse rag hangs suspended in mid-air as if an invisible person stood beneath it. In the corner sits a small bottle of pain-killing elixir."
+        "subsequentVisit": "The air is still heavy and cold. The outline of the new door stands clear against the wall, as if it was always there and you were slow.",
+        "overview": "A cold draught brings a sweet, sick smell. In the middle of the passage a coarse rag hangs in the air at the height of a face, as though someone stands beneath it, very patiently. In the corner sits a small bottle of pain elixir."
       },
       "presentItems": [
         "item_vb_med_bottle",
@@ -410,7 +410,7 @@
           "outcome": {
             "transcript": {
               "speaker": "Medication",
-              "text": "You uncork the bottle and swallow the bitter elixir. The throbbing ache behind your temples subsides and the shifting room steadies into focus. A closed door appears ahead.",
+              "text": "You swallow the bitter elixir. The throbbing behind your eyes loosens, the room stops swimming, and ahead of you, where there was only wall, there is a closed door.",
               "style": "entry-discovery"
             },
             "setFlags": {
@@ -472,8 +472,8 @@
         }
       ],
       "narrative": {
-        "subsequentVisit": "The long hallway stretches forward quietly. The carpet muffles your footsteps.",
-        "overview": "You stand at the threshold of a long hallway covered in faded floral carpet. A loose paper rests upon the rug. A human-like entity darts across the dividing archway and vanishes into thin air."
+        "subsequentVisit": "The long hallway stretches on, quiet. The floral carpet swallows your steps, and you cannot help listening for others.",
+        "overview": "A long hallway with faded floral carpet. A loose page lies on the rug. Something shaped like a person darts across the archway and is simply gone, and the carpet where it ran lies perfectly flat."
       },
       "presentItems": [
         "item_vb_journal_pets"
@@ -564,8 +564,8 @@
         }
       ],
       "narrative": {
-        "subsequentVisit": "The dead end alcove is silent. Ash dust clings to the plaster molding.",
-        "overview": "A dead end. Where the cloud of ash and embers collapsed, an ornate wind-up music box sits in dead silence upon the floorboards."
+        "subsequentVisit": "The dead-end alcove is quiet. Grey ash clings to the mouldings like it is holding on.",
+        "overview": "A dead end. Where the cloud of ash and embers fell, a little wind-up music box sits on the floor, perfectly silent, as if it is waiting for permission."
       },
       "presentItems": [
         "item_vb_music_box"
@@ -659,8 +659,8 @@
         }
       ],
       "narrative": {
-        "subsequentVisit": "The central antechamber remains the axis of the space. The Roman numerals on the plaster wall mark your progress through the rooms.",
-        "overview": "You enter a square room with two closed doors. On the central wall, freshly daubed in wet crimson fluid, is a Roman numeral: IX. Below it is written in neat script: 'Nine.'"
+        "subsequentVisit": "The central room is the axis of everything. The numerals on the wall keep your score whether you look or not.",
+        "overview": "A square room with two closed doors. On the wall, still wet, someone has painted a crimson Roman numeral: IX. Below it, in neat handwriting you almost recognise: Nine."
       },
       "presentNPCs": [
         "npc_vb_the_witness"
@@ -748,7 +748,7 @@
             "success": {
               "transcript": {
                 "speaker": "The Final Verdict",
-                "text": "The wet paint smells of iron and antiseptic. You trace the sequence with steady eyes: every numeral corresponds to a room you once sealed away in memory.",
+                "text": "The paint smells of iron and antiseptic. You follow the sequence with a steady eye, and understand: every numeral is a room you once sealed away so you would not have to remember it.",
                 "style": "entry-discovery"
               },
               "setFlags": {
@@ -767,7 +767,7 @@
             "failure": {
               "transcript": {
                 "speaker": "The Final Verdict",
-                "text": "A bulb overhead hums louder until your teeth ache. The crimson strokes seem to shift whenever you blink, yet you refuse to step back.",
+                "text": "The bulb overhead whines until your teeth ache. The strokes move when you blink. You make yourself not step back.",
                 "style": "entry-prose"
               },
               "setFlags": {
@@ -826,8 +826,8 @@
         }
       ],
       "narrative": {
-        "subsequentVisit": "The kitchen is quiet. The hum of an unpowered refrigerator vibrates faintly through the tile floor.",
-        "overview": "You step into a dark kitchen. A long countertop stands in the gloom. An entity sprints past the refrigerator door and vanishes into shadow. On the kitchen table lies a 35mm film reel."
+        "subsequentVisit": "The kitchen is quiet. An unpowered refrigerator hums through the floor tiles and up into your ankles.",
+        "overview": "A dark kitchen, a long counter. Something sprints past the refrigerator and folds into shadow. On the table sits a reel of 35mm film, set down neatly, the way you set things down."
       },
       "presentItems": [
         "item_vb_film_reel"
@@ -862,7 +862,7 @@
             "success": {
               "transcript": {
                 "speaker": "Discovery",
-                "text": "The light pops loudly, casting the room into pitch black before blazing back on. A wall has vanished, revealing a dining room with three mirrors!",
+                "text": "The switch pops like a knuckle. Black, then blinding. One wall is simply no longer there, and beyond it waits a dining room with three mirrors.",
                 "style": "entry-discovery"
               },
               "setFlags": {
@@ -873,7 +873,7 @@
             "failure": {
               "transcript": {
                 "speaker": "Observation",
-                "text": "The switch sparks, and after a moment of darkness, the adjoining wall dissolves into a dining room.",
+                "text": "The switch spits sparks. In the second of dark, the wall quietly gives up, and a dining room stands where it was.",
                 "style": "entry-prose"
               },
               "setFlags": {
@@ -927,8 +927,8 @@
         }
       ],
       "narrative": {
-        "subsequentVisit": "The green tablecloth hangs down to the floorboards. The three wall mirrors reflect your solitary, clinical silhouette.",
-        "overview": "A long mahogany dining table covered in a green tablecloth sits in the center of the room. Curiously, there are no chairs whatsoever. Along the wall hang three large ornate mirrors."
+        "subsequentVisit": "The green tablecloth falls to the floor. Three mirrors hold your solitary, composed figure, three times over.",
+        "overview": "A long mahogany table in a green cloth fills the middle of the room. There are no chairs. None. On the wall hang three large, ornate mirrors, angled so that whatever sat here would have to watch itself."
       },
       "hiddenSpots": [
         {
@@ -999,8 +999,8 @@
         }
       ],
       "narrative": {
-        "subsequentVisit": "The smell of aged varnish and cedar paneling fills the small chamber.",
-        "overview": "A small, well-lit room covered entirely in dark wooden paneling. At first glance it appears to be a dead end, until you close the entry door and notice an open gap above the ceiling continuing around a left corner."
+        "subsequentVisit": "The small room smells of old varnish and cedar, like the inside of a closet you were shut in once.",
+        "overview": "A small, bright room panelled entirely in dark wood. It looks like a dead end until you close the door behind you and see, high up, a gap running off round a corner, as if the room wanted you to look up."
       },
       "hiddenSpots": [
         {
@@ -1070,8 +1070,8 @@
         }
       ],
       "narrative": {
-        "subsequentVisit": "The paneled corridors branch left and right with disorienting geometric precision.",
-        "overview": "You stand staring down a long, branching corridor with multiple paths. The lights pop and return without alteration. One way in, one way out. You are inside a maze."
+        "subsequentVisit": "The panelled corridors branch left and right with a precision that makes your head hurt.",
+        "overview": "A long branching corridor. The lights pop and return and nothing changes, which is worse. One way in, one way out. You are inside a maze, and you suspect you know who built it."
       },
       "hiddenSpots": [
         {
@@ -1111,8 +1111,8 @@
         }
       ],
       "narrative": {
-        "subsequentVisit": "The small rectangular dead end sits motionless in the dim light.",
-        "overview": "You follow the right branch into a small rectangular room. When you turn around, the hallway you entered from is gone - replaced by a solid blank wall."
+        "subsequentVisit": "The little dead end sits motionless in the dim light, and so do you.",
+        "overview": "You take the right branch into a small square room. When you turn, the corridor you came from is gone. There is only blank wall, smooth as if it had never opened."
       },
       "hiddenSpots": [
         {
@@ -1202,8 +1202,8 @@
         }
       ],
       "narrative": {
-        "subsequentVisit": "The zig-zag corridor turns sharply through the wood-paneled gloom.",
-        "overview": "A strange zig-zag path turns sharply through blind right-angle corners. As you navigate the angles, vivid memories of the clinic reception and deceived patients flood your mind."
+        "subsequentVisit": "The corridor turns sharply, again and again, through the panelled gloom.",
+        "overview": "A zigzag of blind corners. At each turn something comes back: a reception bell, a signature line, a woman asking when she could go home, and your own voice, kind, saying soon."
       },
       "hiddenSpots": [
         {
@@ -1263,8 +1263,8 @@
         }
       ],
       "narrative": {
-        "subsequentVisit": "The exit chamber stands quiet. The door opens cleanly back into the central room.",
-        "overview": "You emerge from the zig-zag turns into a small chamber with a single wooden door. Beyond this door, you can hear the faint hum of the two-door antechamber."
+        "subsequentVisit": "The chamber is still. The door opens cleanly back to the central room, as if satisfied with you for now.",
+        "overview": "You come out of the zigzag into a small chamber with a single wooden door. Beyond it you can hear the faint hum of the two-door room. Home, something suggests. You do not like the word."
       },
       "presentItems": [
         "item_vb_iron_key_a"
@@ -1458,7 +1458,7 @@
         }
       ],
       "narrative": {
-        "subsequentVisit": "The vast dissection chamber stands silent. The corner door leads back to the antechamber.",
+        "subsequentVisit": "The long chamber is silent. The corner door leads back to the central room, and you find you want to leave quickly.",
         "overview": "The enlarged expanse of the room stretches into cold shadow. More blood-covered walls and surgical debris. In the center rests a heavy key stamped with the letter B."
       },
       "presentItems": [
@@ -1553,8 +1553,8 @@
         }
       ],
       "narrative": {
-        "subsequentVisit": "The green armchair rests upon the floorboards like an empty throne awaiting an occupant.",
-        "overview": "Just visible in the dim light ahead sits a single armchair upholstered in rich green fabric with an ornate golden wooden frame. It faces away from you toward three closed doors."
+        "subsequentVisit": "The green armchair waits in the middle of the boards like an empty throne.",
+        "overview": "Ahead in the dim light sits a single armchair, deep green, framed in gilded wood. It faces away from you, toward three closed doors. You cannot tell whether anyone is in it, and you do not want to walk round to find out."
       },
       "hiddenSpots": [
         {
@@ -1586,7 +1586,7 @@
             "success": {
               "transcript": {
                 "speaker": "Discovery",
-                "text": "The upholstery is pristine. Carved into the golden armrest are tiny Roman numerals counting from IX to zero. The door to the clinic lobby unlocks.",
+                "text": "The upholstery is spotless. Scratched into the golden armrest, tiny numerals count from IX down to nothing. Somewhere a latch gives: the door to the clinic lobby is open.",
                 "style": "entry-discovery"
               },
               "setFlags": {
@@ -1597,7 +1597,7 @@
             "failure": {
               "transcript": {
                 "speaker": "Observation",
-                "text": "The chair smells faintly of antiseptic and leather.",
+                "text": "The chair smells faintly of antiseptic and leather. It smells like an office. Yours.",
                 "style": "entry-prose"
               },
               "setFlags": {
@@ -1641,8 +1641,8 @@
         }
       ],
       "narrative": {
-        "subsequentVisit": "The reception lobby hums with sterile fluorescent light. Orderlies stand silently by the frosted glass doors.",
-        "overview": "Fluorescent tubes hum overhead, illuminating an institutional reception lobby. Behind the desk sits the receptionist, while an agitated man in a rumpled suit paces nervously clutching a dispatch notice."
+        "subsequentVisit": "The reception lobby hums with flat white light. Orderlies stand without moving beside the frosted glass doors.",
+        "overview": "Fluorescent tubes buzz over an institutional reception. A receptionist sits behind the desk, smiling without effort, while a man in a rumpled suit paces with a dispatch notice crushed in his fist, saying a name over and over."
       },
       "presentNPCs": [
         "npc_vb_the_father",
@@ -1687,8 +1687,8 @@
         }
       ],
       "narrative": {
-        "subsequentVisit": "The filing room smells of dry paper, ink, and iron drawers.",
-        "overview": "Floor-to-ceiling olive-drab iron filing cabinets line the walls. Behind a desk stacked high with manila folders sits the Archivist, methodically stamping patient commitment forms."
+        "subsequentVisit": "The filing room smells of dry paper, ink and cold iron drawers.",
+        "overview": "Olive-green filing cabinets climb every wall. Behind a desk heaped with folders the Archivist stamps commitment forms, one, then the next, then the next, without ever once looking at a name."
       },
       "presentNPCs": [
         "npc_vb_the_archivist"
@@ -1738,7 +1738,7 @@
             "success": {
               "transcript": {
                 "speaker": "Clinical Archive",
-                "text": "Page after page bears the same deceptive complaint header over binding self-admission clauses. You pocket a signed copy and a clean laboratory vial tucked inside the binder.",
+                "text": "Page after page: the same friendly complaint heading, and under it, the clauses that let them keep you. You take a signed copy and a clean vial tucked into the binder.",
                 "style": "entry-discovery"
               },
               "setFlags": {
@@ -1757,7 +1757,7 @@
             "failure": {
               "transcript": {
                 "speaker": "Clinical Archive",
-                "text": "The ink smudges under the fluorescent hum, yet your own neat signature at the bottom of every intake page is unmistakable.",
+                "text": "The ink smudges under the hum of the lights, but the neat signature at the foot of every page is clear. It is yours.",
                 "style": "entry-prose"
               },
               "setFlags": {
@@ -1800,7 +1800,7 @@
         }
       ],
       "narrative": {
-        "subsequentVisit": "The porcelain bathtub stands cold and hollow under the single dangling bulb.",
+        "subsequentVisit": "The porcelain tub sits cold and hollow beneath one hanging bulb.",
         "overview": "White subway tiles line the cold room. In the center sits an enameled clawfoot bathtub stained with rusty brown streaks. On the edge of the sink rests a handwritten diary and an open medicine cabinet."
       },
       "presentItems": [
@@ -1960,8 +1960,8 @@
         }
       ],
       "narrative": {
-        "subsequentVisit": "The mirror hall hums with optical dissonance. Your reflection mimics your every motion perfectly once more.",
-        "overview": "A gallery lined with cracked, full-length mirrors. Your reflection walks independently across several panes, holding razors and contracts while regarding you with cold curiosity."
+        "subsequentVisit": "The mirror hall hums with a wrongness you feel in your eyes. For now your reflection is behaving.",
+        "overview": "A gallery of cracked, full-length mirrors. In several of them your reflection walks on its own, carrying razors and contracts, and looks at you with polite, clinical interest."
       },
       "presentItems": [
         "item_vb_void_crystal"
@@ -2006,7 +2006,7 @@
             "success": {
               "transcript": {
                 "speaker": "Lucid Reflection",
-                "text": "Every shard shows a different room you have walked tonight. One reflection does not blink; beneath its frame you pry loose a gleaming Clarity Crystal.",
+                "text": "Every shard holds a different room you walked through tonight. One reflection does not blink. Beneath its frame you prise loose a clear crystal.",
                 "style": "entry-discovery"
               },
               "setFlags": {
@@ -2023,7 +2023,7 @@
             "failure": {
               "transcript": {
                 "speaker": "Fractured Reflection",
-                "text": "A crack runs suddenly across the silver glass, splitting your smile in two. Cold detachment rushes in to fill the silence.",
+                "text": "A crack runs down the glass and cuts your smile in two. Something cold and calm pours in to fill the quiet.",
                 "style": "entry-prose"
               },
               "setFlags": {
@@ -2074,8 +2074,8 @@
         }
       ],
       "narrative": {
-        "subsequentVisit": "The cold wind of the void rises from the drop. Ahead stands the massive double door leading to the final judgment.",
-        "overview": "The corridor floor drops away into an infinite, starless abyss. At the precipice stands the translucent figure of a young woman, weeping softly into her hands."
+        "subsequentVisit": "Cold air breathes up from the drop. Ahead stands the great double door to whatever is waiting to judge you.",
+        "overview": "The floor of the corridor falls away into a black without stars. At the edge stands the faint figure of a young woman, crying quietly into her hands, as if she has been doing it for a very long time and does not expect anyone to ask why."
       },
       "presentNPCs": [
         "npc_vb_the_girl"
@@ -2177,8 +2177,8 @@
         }
       ],
       "narrative": {
-        "subsequentVisit": "The amphitheater is silent. The entity has dissolved. At the far end of the hall, a solitary door stands open, leading back into the empty room where you first awoke.",
-        "overview": "An immense, windowless amphitheater lined with empty benches. Crimson numerals burn on all four walls: IX through I, descending to zero. In the center rests the green armchair, surrounded by swirling ash."
+        "subsequentVisit": "The amphitheatre is silent. The thing is gone. At the far end a single door stands open, leading back to the empty room where you first woke.",
+        "overview": "A vast, windowless amphitheatre of empty benches. Numerals burn on all four walls, IX down to I and then nothing. In the middle, in a slow swirl of ash, waits the green armchair. It has been saved for you."
       },
       "hiddenSpots": [
         {
@@ -2210,7 +2210,7 @@
             "success": {
               "transcript": {
                 "speaker": "The Verdict",
-                "text": "You sit upon the green fabric. The crimson numerals flare blinding white. The room screams as the collective weight of your deeds condenses into physical form!",
+                "text": "You sit. The numerals flare white. The room screams, and everything you have ever done gathers itself up, takes a shape, and looks at you.",
                 "style": "entry-discovery"
               },
               "setFlags": {
@@ -2227,7 +2227,7 @@
             "failure": {
               "transcript": {
                 "speaker": "The Verdict",
-                "text": "You sit upon the chair. The room assembles its reckoning.",
+                "text": "You sit down. The room begins, carefully, to assemble its case.",
                 "style": "entry-prose"
               },
               "setFlags": {
